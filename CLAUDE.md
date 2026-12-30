@@ -6,3 +6,14 @@
 - For the widget, change `widget/src/`, then run `widget/src/build.py`. `widget.js` has to stay under 64 KB, which is why the word list is packed. `widget/src/test.py <check.mjs>` runs all 300 words through the widget checker.
 - The widget reads `paintings/words/NNN.jpg` at a fixed commit. Keep that commit in the history: don't squash or rewrite it.
 - This repository is public. Keep out private links, keys and server addresses.
+
+## Tracking changes
+
+Every change to the app or the widget is kept here, so that `main` always matches what is live.
+
+1. Get the newest `main` before you start.
+2. Make the change in the sources, build, and run the checks.
+3. Save the new version of the app or the widget.
+4. Commit the sources and the built files together, with a message that says in plain words what changed for the person using it, and push to `main`.
+
+To undo a change, use `git revert`, build again and save. Never rewrite the history of `main`.
