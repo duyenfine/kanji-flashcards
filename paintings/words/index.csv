@@ -1,0 +1,301 @@
+file,word,kana,romaji,meaning
+001.jpg,家族,かぞく,kazoku,family
+002.jpg,頭,あたま,atama,head
+003.jpg,ご飯,ごはん,gohan,"cooked rice, meal"
+004.jpg,家,いえ,ie,"house, home"
+005.jpg,店,みせ,mise,"store, shop"
+006.jpg,バス,,basu,bus
+007.jpg,空,そら,sora,sky
+008.jpg,朝,あさ,asa,morning
+009.jpg,宿題,しゅくだい,shukudai,homework
+010.jpg,飲む,のむ,nomu,to drink
+011.jpg,する,,suru,to do
+012.jpg,言う,いう,iu,to say
+013.jpg,新しい,あたらしい,atarashii,new
+014.jpg,おいしい,,oishii,delicious
+015.jpg,おはようございます,,ohayō gozaimasu,good morning
+016.jpg,私,わたし,watashi,"I, me"
+017.jpg,顔,かお,kao,face
+018.jpg,パン,,pan,bread
+019.jpg,部屋,へや,heya,room
+020.jpg,病院,びょういん,byōin,hospital
+021.jpg,飛行機,ひこうき,hikōki,airplane
+022.jpg,雪,ゆき,yuki,snow
+023.jpg,昼,ひる,hiru,"noon, daytime"
+024.jpg,授業,じゅぎょう,jugyō,"class, lesson"
+025.jpg,起きる,おきる,okiru,"to get up, to wake up"
+026.jpg,ある,,aru,"to exist, to have (things)"
+027.jpg,勉強する,べんきょうする,benkyō suru,to study
+028.jpg,古い,ふるい,furui,old (things)
+029.jpg,甘い,あまい,amai,sweet
+030.jpg,こんにちは,,konnichiwa,"hello, good afternoon"
+031.jpg,両親,りょうしん,ryōshin,parents
+032.jpg,目,め,me,eye
+033.jpg,卵,たまご,tamago,egg
+034.jpg,ドア,,doa,door
+035.jpg,郵便局,ゆうびんきょく,yūbinkyoku,post office
+036.jpg,タクシー,,takushī,taxi
+037.jpg,風,かぜ,kaze,wind
+038.jpg,夜,よる,yoru,night
+039.jpg,教室,きょうしつ,kyōshitsu,classroom
+040.jpg,寝る,ねる,neru,"to sleep, to go to bed"
+041.jpg,いる,,iru,"to exist, to be (people, animals)"
+042.jpg,教える,おしえる,oshieru,"to teach, to tell"
+043.jpg,いい,,ii,good
+044.jpg,辛い,からい,karai,"spicy, hot"
+045.jpg,こんばんは,,konbanwa,good evening
+046.jpg,お兄さん,おにいさん,oniisan,older brother
+047.jpg,口,くち,kuchi,mouth
+048.jpg,肉,にく,niku,meat
+049.jpg,窓,まど,mado,window
+050.jpg,公園,こうえん,kōen,park
+051.jpg,切符,きっぷ,kippu,ticket
+052.jpg,海,うみ,umi,"ocean, sea"
+053.jpg,夕方,ゆうがた,yūgata,early evening
+054.jpg,テスト,,tesuto,test
+055.jpg,作る,つくる,tsukuru,to make
+056.jpg,帰る,かえる,kaeru,"to go home, to return"
+057.jpg,習う,ならう,narau,to learn (from a teacher)
+058.jpg,悪い,わるい,warui,bad
+059.jpg,暑い,あつい,atsui,hot (weather)
+060.jpg,ありがとうございます,,arigatō gozaimasu,thank you
+061.jpg,お姉さん,おねえさん,oneesan,older sister
+062.jpg,鼻,はな,hana,nose
+063.jpg,魚,さかな,sakana,fish
+064.jpg,机,つくえ,tsukue,desk
+065.jpg,レストラン,,resutoran,restaurant
+066.jpg,地図,ちず,chizu,map
+067.jpg,花,はな,hana,flower
+068.jpg,明日,あした,ashita,tomorrow
+069.jpg,質問,しつもん,shitsumon,question
+070.jpg,洗う,あらう,arau,to wash
+071.jpg,歩く,あるく,aruku,to walk
+072.jpg,覚える,おぼえる,oboeru,"to memorize, to learn"
+073.jpg,安い,やすい,yasui,cheap
+074.jpg,寒い,さむい,samui,cold (weather)
+075.jpg,すみません,,sumimasen,"excuse me, I'm sorry"
+076.jpg,弟,おとうと,otōto,younger brother
+077.jpg,歯,は,ha,"tooth, teeth"
+078.jpg,野菜,やさい,yasai,vegetables
+079.jpg,いす,,isu,chair
+080.jpg,喫茶店,きっさてん,kissaten,café
+081.jpg,道,みち,michi,"road, way"
+082.jpg,犬,いぬ,inu,dog
+083.jpg,昨日,きのう,kinō,yesterday
+084.jpg,言葉,ことば,kotoba,"word, language"
+085.jpg,着る,きる,kiru,"to wear, to put on"
+086.jpg,走る,はしる,hashiru,to run
+087.jpg,忘れる,わすれる,wasureru,to forget
+088.jpg,短い,みじかい,mijikai,short (length)
+089.jpg,暖かい,あたたかい,atatakai,warm
+090.jpg,お願いします,おねがいします,onegai shimasu,please
+091.jpg,妹,いもうと,imōto,younger sister
+092.jpg,おなか,,onaka,"stomach, belly"
+093.jpg,果物,くだもの,kudamono,fruit
+094.jpg,テレビ,,terebi,TV
+095.jpg,デパート,,depāto,department store
+096.jpg,橋,はし,hashi,bridge
+097.jpg,猫,ねこ,neko,cat
+098.jpg,今朝,けさ,kesa,this morning
+099.jpg,漢字,かんじ,kanji,kanji
+100.jpg,脱ぐ,ぬぐ,nugu,"to take off (clothes, shoes)"
+101.jpg,乗る,のる,noru,"to get on, to ride"
+102.jpg,知る,しる,shiru,"to know, to find out"
+103.jpg,重い,おもい,omoi,heavy
+104.jpg,涼しい,すずしい,suzushii,"cool, refreshing"
+105.jpg,はい,,hai,yes
+106.jpg,医者,いしゃ,isha,doctor
+107.jpg,足,あし,ashi,"foot, leg"
+108.jpg,りんご,,ringo,apple
+109.jpg,冷蔵庫,れいぞうこ,reizōko,refrigerator
+110.jpg,スーパー,,sūpā,supermarket
+111.jpg,隣,となり,tonari,"next to, next door"
+112.jpg,動物,どうぶつ,dōbutsu,animal
+113.jpg,今晩,こんばん,konban,tonight
+114.jpg,紙,かみ,kami,paper
+115.jpg,開ける,あける,akeru,to open
+116.jpg,降りる,おりる,oriru,to get off
+117.jpg,あげる,,ageru,to give
+118.jpg,明るい,あかるい,akarui,bright
+119.jpg,冷たい,つめたい,tsumetai,cold (to the touch)
+120.jpg,いいえ,,iie,no
+121.jpg,みなさん,,minasan,everyone
+122.jpg,病気,びょうき,byōki,"illness, sick"
+123.jpg,お茶,おちゃ,ocha,tea
+124.jpg,お風呂,おふろ,ofuro,bath
+125.jpg,ホテル,,hoteru,hotel
+126.jpg,近く,ちかく,chikaku,nearby
+127.jpg,春,はる,haru,spring
+128.jpg,あさって,,asatte,the day after tomorrow
+129.jpg,鉛筆,えんぴつ,enpitsu,pencil
+130.jpg,閉める,しめる,shimeru,to close
+131.jpg,座る,すわる,suwaru,to sit
+132.jpg,もらう,,morau,"to receive, to get"
+133.jpg,暗い,くらい,kurai,dark
+134.jpg,楽しい,たのしい,tanoshii,"fun, enjoyable"
+135.jpg,とても,,totemo,very
+136.jpg,あなた,,anata,you
+137.jpg,薬,くすり,kusuri,medicine
+138.jpg,コーヒー,,kōhī,coffee
+139.jpg,トイレ,,toire,"toilet, restroom"
+140.jpg,映画館,えいがかん,eigakan,movie theater
+141.jpg,まっすぐ,,massugu,straight ahead
+142.jpg,夏,なつ,natsu,summer
+143.jpg,今週,こんしゅう,konshū,this week
+144.jpg,ペン,,pen,pen
+145.jpg,つける,,tsukeru,to turn on
+146.jpg,立つ,たつ,tatsu,to stand
+147.jpg,貸す,かす,kasu,to lend
+148.jpg,赤い,あかい,akai,red
+149.jpg,忙しい,いそがしい,isogashii,busy
+150.jpg,少し,すこし,sukoshi,a little
+151.jpg,友達,ともだち,tomodachi,friend
+152.jpg,服,ふく,fuku,clothes
+153.jpg,牛乳,ぎゅうにゅう,gyūnyū,milk
+154.jpg,台所,だいどころ,daidokoro,kitchen
+155.jpg,交番,こうばん,kōban,police box
+156.jpg,電車,でんしゃ,densha,train
+157.jpg,秋,あき,aki,"autumn, fall"
+158.jpg,去年,きょねん,kyonen,last year
+159.jpg,ノート,,nōto,notebook
+160.jpg,消す,けす,kesu,"to turn off, to erase"
+161.jpg,待つ,まつ,matsu,to wait
+162.jpg,借りる,かりる,kariru,to borrow
+163.jpg,青い,あおい,aoi,blue
+164.jpg,難しい,むずかしい,muzukashii,difficult
+165.jpg,たくさん,,takusan,"a lot, many"
+166.jpg,子ども,こども,kodomo,child
+167.jpg,靴,くつ,kutsu,shoes
+168.jpg,お酒,おさけ,osake,"alcohol, sake"
+169.jpg,庭,にわ,niwa,"garden, yard"
+170.jpg,駅,えき,eki,station
+171.jpg,車,くるま,kuruma,car
+172.jpg,冬,ふゆ,fuyu,winter
+173.jpg,誕生日,たんじょうび,tanjōbi,birthday
+174.jpg,手紙,てがみ,tegami,letter
+175.jpg,掃除する,そうじする,sōji suru,to clean
+176.jpg,着く,つく,tsuku,to arrive
+177.jpg,撮る,とる,toru,to take (a photo)
+178.jpg,早い,はやい,hayai,early
+179.jpg,痛い,いたい,itai,"painful, sore"
+180.jpg,もう,,mō,already
+181.jpg,お母さん,おかあさん,okāsan,mother
+182.jpg,帽子,ぼうし,bōshi,"hat, cap"
+183.jpg,料理,りょうり,ryōri,"cooking, dish"
+184.jpg,階段,かいだん,kaidan,stairs
+185.jpg,町,まち,machi,town
+186.jpg,自転車,じてんしゃ,jitensha,bicycle
+187.jpg,晴れ,はれ,hare,sunny weather
+188.jpg,今,いま,ima,now
+189.jpg,仕事,しごと,shigoto,"work, job"
+190.jpg,洗濯する,せんたくする,sentaku suru,to do laundry
+191.jpg,泳ぐ,およぐ,oyogu,to swim
+192.jpg,始まる,はじまる,hajimaru,"to begin, to start"
+193.jpg,遠い,とおい,tōi,far
+194.jpg,かわいい,,kawaii,cute
+195.jpg,まだ,,mada,"still, not yet"
+196.jpg,お父さん,おとうさん,otōsan,father
+197.jpg,眼鏡,めがね,megane,glasses
+198.jpg,お弁当,おべんとう,obentō,boxed lunch
+199.jpg,かぎ,,kagi,key
+200.jpg,建物,たてもの,tatemono,building
+201.jpg,地下鉄,ちかてつ,chikatetsu,subway
+202.jpg,曇り,くもり,kumori,cloudy weather
+203.jpg,今日,きょう,kyō,today
+204.jpg,会社,かいしゃ,kaisha,"company, office"
+205.jpg,住む,すむ,sumu,to live (in a place)
+206.jpg,遊ぶ,あそぶ,asobu,"to play, to hang out"
+207.jpg,終わる,おわる,owaru,"to end, to finish"
+208.jpg,きれい,,kirei,"pretty, clean"
+209.jpg,好き,すき,suki,"to like, favorite"
+210.jpg,いつも,,itsumo,always
+211.jpg,男の人,おとこのひと,otoko no hito,man
+212.jpg,傘,かさ,kasa,umbrella
+213.jpg,お菓子,おかし,okashi,"sweets, snacks"
+214.jpg,写真,しゃしん,shashin,photo
+215.jpg,図書館,としょかん,toshokan,library
+216.jpg,旅行,りょこう,ryokō,"trip, travel"
+217.jpg,鳥,とり,tori,bird
+218.jpg,毎日,まいにち,mainichi,every day
+219.jpg,本,ほん,hon,book
+220.jpg,使う,つかう,tsukau,to use
+221.jpg,働く,はたらく,hataraku,to work
+222.jpg,見る,みる,miru,"to see, to watch, to look"
+223.jpg,静か,しずか,shizuka,quiet
+224.jpg,嫌い,きらい,kirai,"to dislike, to hate"
+225.jpg,よく,,yoku,"often, well"
+226.jpg,女の人,おんなのひと,onna no hito,woman
+227.jpg,シャツ,,shatsu,shirt
+228.jpg,砂糖,さとう,satō,sugar
+229.jpg,箱,はこ,hako,box
+230.jpg,学校,がっこう,gakkō,school
+231.jpg,右,みぎ,migi,right
+232.jpg,木,き,ki,tree
+233.jpg,時間,じかん,jikan,"time, hour"
+234.jpg,辞書,じしょ,jisho,dictionary
+235.jpg,買う,かう,kau,to buy
+236.jpg,会う,あう,au,to meet
+237.jpg,聞く,きく,kiku,"to listen, to hear, to ask"
+238.jpg,大きい,おおきい,ōkii,big
+239.jpg,大丈夫,だいじょうぶ,daijōbu,"all right, OK"
+240.jpg,時々,ときどき,tokidoki,sometimes
+241.jpg,男の子,おとこのこ,otoko no ko,boy
+242.jpg,かばん,,kaban,bag
+243.jpg,朝ご飯,あさごはん,asagohan,breakfast
+244.jpg,皿,さら,sara,"plate, dish"
+245.jpg,銀行,ぎんこう,ginkō,bank
+246.jpg,左,ひだり,hidari,left
+247.jpg,天気,てんき,tenki,weather
+248.jpg,来週,らいしゅう,raishū,next week
+249.jpg,新聞,しんぶん,shinbun,newspaper
+250.jpg,売る,うる,uru,to sell
+251.jpg,行く,いく,iku,to go
+252.jpg,話す,はなす,hanasu,"to speak, to talk"
+253.jpg,小さい,ちいさい,chiisai,small
+254.jpg,暇,ひま,hima,"free, not busy"
+255.jpg,一緒に,いっしょに,issho ni,together
+256.jpg,女の子,おんなのこ,onna no ko,girl
+257.jpg,手,て,te,hand
+258.jpg,昼ご飯,ひるごはん,hirugohan,lunch
+259.jpg,はし,,hashi,chopsticks
+260.jpg,国,くに,kuni,country
+261.jpg,前,まえ,mae,"front, before"
+262.jpg,雨,あめ,ame,rain
+263.jpg,先週,せんしゅう,senshū,last week
+264.jpg,英語,えいご,eigo,English
+265.jpg,切る,きる,kiru,to cut
+266.jpg,来る,くる,kuru,to come
+267.jpg,読む,よむ,yomu,to read
+268.jpg,高い,たかい,takai,"high, tall, expensive"
+269.jpg,面白い,おもしろい,omoshiroi,"interesting, funny"
+270.jpg,ちょっと,,chotto,"a little, a moment"
+271.jpg,先生,せんせい,sensei,teacher
+272.jpg,耳,みみ,mimi,ear
+273.jpg,晩ご飯,ばんごはん,bangohan,dinner
+274.jpg,電気,でんき,denki,"electricity, light"
+275.jpg,入口,いりぐち,iriguchi,entrance
+276.jpg,後ろ,うしろ,ushiro,"behind, back"
+277.jpg,山,やま,yama,mountain
+278.jpg,来年,らいねん,rainen,next year
+279.jpg,日本語,にほんご,nihongo,Japanese language
+280.jpg,食べる,たべる,taberu,to eat
+281.jpg,入る,はいる,hairu,"to enter, to go in"
+282.jpg,書く,かく,kaku,to write
+283.jpg,長い,ながい,nagai,long
+284.jpg,上手,じょうず,jōzu,"good at, skillful"
+285.jpg,全部,ぜんぶ,zenbu,"all, everything"
+286.jpg,学生,がくせい,gakusei,student
+287.jpg,お金,おかね,okane,money
+288.jpg,水,みず,mizu,water
+289.jpg,電話,でんわ,denwa,"telephone, call"
+290.jpg,出口,でぐち,deguchi,exit
+291.jpg,中,なか,naka,"inside, middle"
+292.jpg,川,かわ,kawa,river
+293.jpg,夏休み,なつやすみ,natsuyasumi,summer vacation
+294.jpg,名前,なまえ,namae,name
+295.jpg,休む,やすむ,yasumu,"to rest, to take time off"
+296.jpg,出る,でる,deru,"to leave, to go out"
+297.jpg,分かる,わかる,wakaru,to understand
+298.jpg,白い,しろい,shiroi,white
+299.jpg,元気,げんき,genki,"well, energetic"
+300.jpg,でも,,demo,"but, however"
