@@ -1,0 +1,61 @@
+file,pattern,meaning
+gp00.webp,AはBです,A is B
+gp01.webp,〜じゃありません,Is not
+gp02.webp,〜か,Question marker
+gp03.webp,AのB,"Of, 's"
+gp04.webp,〜も,"Also, too"
+gp05.webp,これ・この,"This, that (こ・そ・あ・ど)"
+gp06.webp,何・だれ・どこ・いつ,"What, who, where, when"
+gp07.webp,〜ね・〜よ,…isn't it? · …you know
+gp08.webp,〜を,Object marker
+gp09.webp,〜に (time),"At, on, in (a time)"
+gp10.webp,〜へ・〜に,To (a place)
+gp11.webp,〜で,"At, in · by means of"
+gp12.webp,〜と,And · with
+gp13.webp,〜や〜など,"A, B and so on"
+gp14.webp,〜から〜まで,From … to …
+gp15.webp,〜があります・います,There is · to have
+gp16.webp,〜つ・〜人・〜本,Counting things
+gp17.webp,〜ます・〜ません,Polite verb · not
+gp18.webp,〜ました・〜ませんでした,Did · did not
+gp19.webp,〜ましょう,Let's · shall I?
+gp20.webp,〜ませんか,Won't you …? · Would you like to …?
+gp21.webp,〜たい,Want to do
+gp22.webp,〜がほしい,Want (a thing)
+gp23.webp,〜に行きます,Go to do
+gp24.webp,〜をください,Please give me …
+gp25.webp,〜て、〜,And then
+gp26.webp,〜てください,Please do
+gp27.webp,〜ないでください,Please don't
+gp28.webp,〜ています,Is doing · a lasting state
+gp29.webp,〜てもいいです,May · it's OK to
+gp30.webp,〜てはいけません,Must not
+gp31.webp,〜てから,After doing
+gp32.webp,もう・まだ,Already · not yet
+gp33.webp,〜だ,Is (plain)
+gp34.webp,〜ない,Not (plain)
+gp35.webp,〜た,Did (plain)
+gp36.webp,〜なければなりません,Must · have to
+gp37.webp,〜たり〜たりします,Do things like A and B
+gp38.webp,〜前に,Before
+gp39.webp,〜た後で,After
+gp40.webp,〜とき,When …
+gp41.webp,〜ながら,While doing
+gp42.webp,〜が好き・きらい,Like · dislike
+gp43.webp,〜が上手・下手,Good at · bad at
+gp44.webp,〜ができます,Can do
+gp45.webp,〜い・〜くない,い-adjectives
+gp46.webp,〜な・〜じゃない,な-adjectives
+gp47.webp,〜かった・〜でした,Adjectives in the past
+gp48.webp,〜くて・〜で,And (joining descriptions)
+gp49.webp,〜くなる・〜になる,Become
+gp50.webp,〜く・〜に,Adverbs from adjectives
+gp51.webp,AはBより〜,A is more … than B
+gp52.webp,どちらが・〜のほうが,Which is more … · B is more …
+gp53.webp,〜で一番,The most … (of a group)
+gp54.webp,〜から,"Because, so"
+gp55.webp,〜が、〜,But
+gp56.webp,あまり・ぜんぜん〜ない,Not very · not at all
+gp57.webp,何も・だれも〜ない,Nothing · nobody
+gp58.webp,〜でしょう,Probably · …right?
+gp59.webp,どうして・どう・どんな,Why · how · what kind of
