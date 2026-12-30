@@ -1,0 +1,300 @@
+家族|かぞく|kazoku|noun|family|家族は四人です。=Kazoku wa yonin desu.=There are four people in my family.^日曜日は家族と公園へ行きます。=Nichiyōbi wa kazoku to kōen e ikimasu.=On Sundays I go to the park with my family.
+頭|あたま|atama|noun|head|頭が痛いです。=Atama ga itai desu.=My head hurts.^山田さんは頭がいいです。=Yamada-san wa atama ga ii desu.=Yamada is smart.
+ご飯|ごはん|gohan|noun|cooked rice, meal|毎朝ご飯を食べます。=Maiasa gohan o tabemasu.=I eat rice every morning.^一緒にご飯を食べませんか。=Issho ni gohan o tabemasen ka.=Would you like to have a meal together?
+家|いえ|ie|noun|house, home|私の家は駅から近いです。=Watashi no ie wa eki kara chikai desu.=My house is close to the station.^六時に家へ帰ります。=Rokuji ni ie e kaerimasu.=I go home at six.
+店|みせ|mise|noun|store, shop|この店は安いです。=Kono mise wa yasui desu.=This store is cheap.^あの店で傘を買いました。=Ano mise de kasa o kaimashita.=I bought an umbrella at that shop.
+バス||basu|noun|bus|バスで学校へ行きます。=Basu de gakkō e ikimasu.=I go to school by bus.^バスがまだ来ません。=Basu ga mada kimasen.=The bus hasn't come yet.
+空|そら|sora|noun|sky|空が青いです。=Sora ga aoi desu.=The sky is blue.^鳥が空を飛んでいます。=Tori ga sora o tonde imasu.=Birds are flying in the sky.
+朝|あさ|asa|noun|morning|朝は七時に起きます。=Asa wa shichiji ni okimasu.=In the morning I get up at seven.^日曜日の朝は静かです。=Nichiyōbi no asa wa shizuka desu.=Sunday mornings are quiet.
+宿題|しゅくだい|shukudai|noun|homework|宿題はもうしましたか。=Shukudai wa mō shimashita ka.=Have you done your homework yet?^今日は宿題がたくさんあります。=Kyō wa shukudai ga takusan arimasu.=I have a lot of homework today.
+飲む|のむ|nomu|う verb|to drink|毎朝コーヒーを飲みます。=Maiasa kōhī o nomimasu.=I drink coffee every morning.^水を飲んでください。=Mizu o nonde kudasai.=Please drink some water.
+する||suru|verb|to do|日曜日にテニスをします。=Nichiyōbi ni tenisu o shimasu.=I play tennis on Sundays.^宿題をしました。=Shukudai o shimashita.=I did my homework.
+言う|いう|iu|う verb|to say|もう一度言ってください。=Mō ichido itte kudasai.=Please say it once more.^先生は何と言いましたか。=Sensei wa nan to iimashita ka.=What did the teacher say?
+新しい|あたらしい|atarashii|い adjective|new|新しい靴を買いました。=Atarashii kutsu o kaimashita.=I bought new shoes.^この建物は新しいです。=Kono tatemono wa atarashii desu.=This building is new.
+おいしい||oishii|い adjective|delicious|このパンはおいしいです。=Kono pan wa oishii desu.=This bread is delicious.^おいしい魚を食べました。=Oishii sakana o tabemashita.=I ate some delicious fish.
+おはようございます||ohayō gozaimasu|phrase|good morning|先生、おはようございます。=Sensei, ohayō gozaimasu.=Good morning, teacher.^おはようございます。今日は寒いですね。=Ohayō gozaimasu. Kyō wa samui desu ne.=Good morning. It's cold today, isn't it?
+私|わたし|watashi|noun|I, me|私は学生です。=Watashi wa gakusei desu.=I am a student.^これは私の本です。=Kore wa watashi no hon desu.=This is my book.
+顔|かお|kao|noun|face|朝、顔を洗います。=Asa, kao o araimasu.=I wash my face in the morning.^赤ちゃんの顔は丸いです。=Akachan no kao wa marui desu.=The baby's face is round.
+パン||pan|noun|bread|朝はパンとコーヒーです。=Asa wa pan to kōhī desu.=In the morning I have bread and coffee.^駅の前にパンの店があります。=Eki no mae ni pan no mise ga arimasu.=There's a bread shop in front of the station.
+部屋|へや|heya|noun|room|この部屋は広いです。=Kono heya wa hiroi desu.=This room is big.^弟の部屋はきれいじゃないです。=Otōto no heya wa kirei ja nai desu.=My younger brother's room isn't clean.
+病院|びょういん|byōin|noun|hospital|病院で薬をもらいました。=Byōin de kusuri o moraimashita.=I got medicine at the hospital.^病院は九時からです。=Byōin wa kuji kara desu.=The hospital opens at nine.
+飛行機|ひこうき|hikōki|noun|airplane|飛行機で北海道へ行きます。=Hikōki de Hokkaidō e ikimasu.=I'm going to Hokkaido by plane.^飛行機は速いです。=Hikōki wa hayai desu.=Airplanes are fast.
+雪|ゆき|yuki|noun|snow|雪が降っています。=Yuki ga futte imasu.=It's snowing.^山に雪があります。=Yama ni yuki ga arimasu.=There's snow on the mountain.
+昼|ひる|hiru|noun|noon, daytime|昼は暑いです。=Hiru wa atsui desu.=It's hot during the day.^昼まで寝ていました。=Hiru made nete imashita.=I was asleep until noon.
+授業|じゅぎょう|jugyō|noun|class, lesson|授業は九時からです。=Jugyō wa kuji kara desu.=Class starts at nine.^日本語の授業は楽しいです。=Nihongo no jugyō wa tanoshii desu.=Japanese class is fun.
+起きる|おきる|okiru|る verb|to get up, to wake up|毎朝六時に起きます。=Maiasa rokuji ni okimasu.=I get up at six every morning.^今日は九時に起きました。=Kyō wa kuji ni okimashita.=I got up at nine today.
+ある||aru|う verb|to exist, to have (things)|机の上に本があります。=Tsukue no ue ni hon ga arimasu.=There's a book on the desk.^時間がありません。=Jikan ga arimasen.=I don't have time.
+勉強する|べんきょうする|benkyō suru|する verb|to study|毎晩日本語を勉強します。=Maiban Nihongo o benkyō shimasu.=I study Japanese every night.^図書館で勉強しています。=Toshokan de benkyō shite imasu.=I'm studying at the library.
+古い|ふるい|furui|い adjective|old (things)|古い写真を見ました。=Furui shashin o mimashita.=I looked at old photos.^この時計はとても古いです。=Kono tokei wa totemo furui desu.=This clock is very old.
+甘い|あまい|amai|い adjective|sweet|このお菓子は甘いです。=Kono okashi wa amai desu.=These sweets are sweet.^甘いコーヒーが好きです。=Amai kōhī ga suki desu.=I like sweet coffee.
+こんにちは||konnichiwa|phrase|hello, good afternoon|こんにちは。お元気ですか。=Konnichiwa. Ogenki desu ka.=Hello. How are you?^みなさん、こんにちは。=Minasan, konnichiwa.=Hello, everyone.
+両親|りょうしん|ryōshin|noun|parents|両親は京都に住んでいます。=Ryōshin wa Kyōto ni sunde imasu.=My parents live in Kyoto.^週末に両親と食事をしました。=Shūmatsu ni ryōshin to shokuji o shimashita.=I had a meal with my parents on the weekend.
+目|め|me|noun|eye|目が痛いです。=Me ga itai desu.=My eyes hurt.^あの犬は目が大きいです。=Ano inu wa me ga ōkii desu.=That dog has big eyes.
+卵|たまご|tamago|noun|egg|冷蔵庫に卵がありますか。=Reizōko ni tamago ga arimasu ka.=Are there any eggs in the fridge?^卵を二つ使います。=Tamago o futatsu tsukaimasu.=You use two eggs.
+ドア||doa|noun|door|ドアを閉めてください。=Doa o shimete kudasai.=Please close the door.^ドアの前に犬がいます。=Doa no mae ni inu ga imasu.=There's a dog in front of the door.
+郵便局|ゆうびんきょく|yūbinkyoku|noun|post office|郵便局で切手を買います。=Yūbinkyoku de kitte o kaimasu.=I buy stamps at the post office.^郵便局は銀行の隣です。=Yūbinkyoku wa ginkō no tonari desu.=The post office is next to the bank.
+タクシー||takushī|noun|taxi|駅からタクシーに乗りました。=Eki kara takushī ni norimashita.=I took a taxi from the station.^タクシーは高いから、歩きます。=Takushī wa takai kara, arukimasu.=Taxis are expensive, so I'll walk.
+風|かぜ|kaze|noun|wind|今日は風が強いです。=Kyō wa kaze ga tsuyoi desu.=The wind is strong today.^窓から涼しい風が入ります。=Mado kara suzushii kaze ga hairimasu.=A cool breeze comes in through the window.
+夜|よる|yoru|noun|night|夜、本を読みます。=Yoru, hon o yomimasu.=I read books at night.^冬は夜が長いです。=Fuyu wa yoru ga nagai desu.=Nights are long in winter.
+教室|きょうしつ|kyōshitsu|noun|classroom|教室に学生がいます。=Kyōshitsu ni gakusei ga imasu.=There are students in the classroom.^教室で食べてはいけません。=Kyōshitsu de tabete wa ikemasen.=You must not eat in the classroom.
+寝る|ねる|neru|る verb|to sleep, to go to bed|十一時に寝ます。=Jūichiji ni nemasu.=I go to bed at eleven.^きのうは早く寝ました。=Kinō wa hayaku nemashita.=I went to bed early yesterday.
+いる||iru|る verb|to exist, to be (people, animals)|庭に猫がいます。=Niwa ni neko ga imasu.=There's a cat in the garden.^兄が二人います。=Ani ga futari imasu.=I have two older brothers.
+教える|おしえる|oshieru|る verb|to teach, to tell|兄は英語を教えています。=Ani wa eigo o oshiete imasu.=My older brother teaches English.^名前を教えてください。=Namae o oshiete kudasai.=Please tell me your name.
+いい||ii|い adjective|good|今日は天気がいいです。=Kyō wa tenki ga ii desu.=The weather is good today.^これはいい本ですね。=Kore wa ii hon desu ne.=This is a good book, isn't it?
+辛い|からい|karai|い adjective|spicy, hot|この料理は辛いです。=Kono ryōri wa karai desu.=This dish is spicy.^辛いカレーを食べました。=Karai karē o tabemashita.=I ate a spicy curry.
+こんばんは||konbanwa|phrase|good evening|こんばんは。寒いですね。=Konbanwa. Samui desu ne.=Good evening. It's cold, isn't it?^田中さん、こんばんは。=Tanaka-san, konbanwa.=Good evening, Tanaka.
+お兄さん|おにいさん|oniisan|noun|older brother|お兄さんは背が高いですね。=Oniisan wa se ga takai desu ne.=Your older brother is tall, isn't he?^田中さんのお兄さんは医者です。=Tanaka-san no oniisan wa isha desu.=Tanaka's older brother is a doctor.
+口|くち|kuchi|noun|mouth|口を開けてください。=Kuchi o akete kudasai.=Please open your mouth.^猫の口は小さいです。=Neko no kuchi wa chiisai desu.=A cat's mouth is small.
+肉|にく|niku|noun|meat|肉と魚とどちらが好きですか。=Niku to sakana to dochira ga suki desu ka.=Which do you like better, meat or fish?^スーパーで肉を買いました。=Sūpā de niku o kaimashita.=I bought meat at the supermarket.
+窓|まど|mado|noun|window|窓を開けてもいいですか。=Mado o akete mo ii desu ka.=May I open the window?^窓から海が見えます。=Mado kara umi ga miemasu.=You can see the ocean from the window.
+公園|こうえん|kōen|noun|park|公園を散歩します。=Kōen o sanpo shimasu.=I take a walk in the park.^この公園は静かですね。=Kono kōen wa shizuka desu ne.=This park is quiet, isn't it?
+切符|きっぷ|kippu|noun|ticket|切符を二枚ください。=Kippu o nimai kudasai.=Two tickets, please.^ここで切符を買います。=Koko de kippu o kaimasu.=You buy tickets here.
+海|うみ|umi|noun|ocean, sea|夏は海で泳ぎます。=Natsu wa umi de oyogimasu.=I swim in the ocean in summer.^海が見たいです。=Umi ga mitai desu.=I want to see the ocean.
+夕方|ゆうがた|yūgata|noun|early evening|夕方に雨が降りました。=Yūgata ni ame ga furimashita.=It rained in the early evening.^夕方まで公園で遊びました。=Yūgata made kōen de asobimashita.=We played in the park until early evening.
+テスト||tesuto|noun|test|明日、漢字のテストがあります。=Ashita, kanji no tesuto ga arimasu.=There's a kanji test tomorrow.^テストは難しかったです。=Tesuto wa muzukashikatta desu.=The test was hard.
+作る|つくる|tsukuru|う verb|to make|晩ご飯を作ります。=Bangohan o tsukurimasu.=I'm going to make dinner.^母がケーキを作りました。=Haha ga kēki o tsukurimashita.=My mother made a cake.
+帰る|かえる|kaeru|う verb|to go home, to return|六時に家へ帰ります。=Rokuji ni ie e kaerimasu.=I go home at six.^もう国へ帰りました。=Mō kuni e kaerimashita.=He already went back to his country.
+習う|ならう|narau|う verb|to learn (from a teacher)|ピアノを習っています。=Piano o naratte imasu.=I'm learning the piano.^先生に漢字を習いました。=Sensei ni kanji o naraimashita.=I learned kanji from my teacher.
+悪い|わるい|warui|い adjective|bad|今日は天気が悪いです。=Kyō wa tenki ga warui desu.=The weather is bad today.^たばこは体に悪いです。=Tabako wa karada ni warui desu.=Smoking is bad for you.
+暑い|あつい|atsui|い adjective|hot (weather)|今日は暑いですね。=Kyō wa atsui desu ne.=It's hot today, isn't it?^暑いから、水を飲みます。=Atsui kara, mizu o nomimasu.=It's hot, so I'll drink some water.
+ありがとうございます||arigatō gozaimasu|phrase|thank you|本をありがとうございます。=Hon o arigatō gozaimasu.=Thank you for the book.^先生、ありがとうございます。=Sensei, arigatō gozaimasu.=Thank you, teacher.
+お姉さん|おねえさん|oneesan|noun|older sister|お姉さんは何歳ですか。=Oneesan wa nansai desu ka.=How old is your older sister?^友達のお姉さんは歌が上手です。=Tomodachi no oneesan wa uta ga jōzu desu.=My friend's older sister is good at singing.
+鼻|はな|hana|noun|nose|象は鼻が長いです。=Zō wa hana ga nagai desu.=Elephants have long noses.^寒いから、鼻が赤いです。=Samui kara, hana ga akai desu.=My nose is red because it's cold.
+魚|さかな|sakana|noun|fish|川に魚がいます。=Kawa ni sakana ga imasu.=There are fish in the river.^魚の料理が好きです。=Sakana no ryōri ga suki desu.=I like fish dishes.
+机|つくえ|tsukue|noun|desk|本は机の上にあります。=Hon wa tsukue no ue ni arimasu.=The book is on the desk.^この机は父が作りました。=Kono tsukue wa chichi ga tsukurimashita.=My father made this desk.
+レストラン||resutoran|noun|restaurant|駅の近くのレストランで食べました。=Eki no chikaku no resutoran de tabemashita.=We ate at a restaurant near the station.^このレストランは高いです。=Kono resutoran wa takai desu.=This restaurant is expensive.
+地図|ちず|chizu|noun|map|地図を見ながら歩きます。=Chizu o minagara arukimasu.=I walk while looking at a map.^駅で地図をもらいました。=Eki de chizu o moraimashita.=I got a map at the station.
+花|はな|hana|noun|flower|きれいな花ですね。=Kirei na hana desu ne.=What pretty flowers.^母に花をあげました。=Haha ni hana o agemashita.=I gave my mother flowers.
+明日|あした|ashita|noun|tomorrow|明日は休みです。=Ashita wa yasumi desu.=I'm off tomorrow.^明日の朝、会いましょう。=Ashita no asa, aimashō.=Let's meet tomorrow morning.
+質問|しつもん|shitsumon|noun|question|質問がありますか。=Shitsumon ga arimasu ka.=Do you have any questions?^先生に質問をしました。=Sensei ni shitsumon o shimashita.=I asked the teacher a question.
+洗う|あらう|arau|う verb|to wash|手を洗ってください。=Te o aratte kudasai.=Please wash your hands.^朝、顔を洗います。=Asa, kao o araimasu.=I wash my face in the morning.
+歩く|あるく|aruku|う verb|to walk|駅まで歩きます。=Eki made arukimasu.=I walk to the station.^公園を歩いています。=Kōen o aruite imasu.=I'm walking in the park.
+覚える|おぼえる|oboeru|る verb|to memorize, to learn|毎日言葉を十個覚えます。=Mainichi kotoba o jukko oboemasu.=I learn ten words every day.^この漢字を覚えてください。=Kono kanji o oboete kudasai.=Please memorize this kanji.
+安い|やすい|yasui|い adjective|cheap|この店は安いです。=Kono mise wa yasui desu.=This store is cheap.^安いかばんを買いました。=Yasui kaban o kaimashita.=I bought a cheap bag.
+寒い|さむい|samui|い adjective|cold (weather)|冬は寒いです。=Fuyu wa samui desu.=Winter is cold.^寒いから、窓を閉めてください。=Samui kara, mado o shimete kudasai.=It's cold, so please close the window.
+すみません||sumimasen|phrase|excuse me, I'm sorry|すみません、駅はどこですか。=Sumimasen, eki wa doko desu ka.=Excuse me, where is the station?^遅くなって、すみません。=Osoku natte, sumimasen.=I'm sorry I'm late.
+弟|おとうと|otōto|noun|younger brother|弟は小学生です。=Otōto wa shōgakusei desu.=My younger brother is in elementary school.^弟とサッカーをします。=Otōto to sakkā o shimasu.=I play soccer with my younger brother.
+歯|は|ha|noun|tooth, teeth|寝る前に歯を磨きます。=Neru mae ni ha o migakimasu.=I brush my teeth before bed.^きのうから歯が痛いです。=Kinō kara ha ga itai desu.=My tooth has hurt since yesterday.
+野菜|やさい|yasai|noun|vegetables|野菜をたくさん食べてください。=Yasai o takusan tabete kudasai.=Please eat a lot of vegetables.^庭で野菜を作っています。=Niwa de yasai o tsukutte imasu.=I'm growing vegetables in the garden.
+いす||isu|noun|chair|このいすに座ってください。=Kono isu ni suwatte kudasai.=Please sit on this chair.^部屋にいすが四つあります。=Heya ni isu ga yottsu arimasu.=There are four chairs in the room.
+喫茶店|きっさてん|kissaten|noun|café|喫茶店で友達に会います。=Kissaten de tomodachi ni aimasu.=I'm meeting a friend at a café.^静かな喫茶店が好きです。=Shizuka na kissaten ga suki desu.=I like quiet cafés.
+道|みち|michi|noun|road, way|道が分かりません。=Michi ga wakarimasen.=I don't know the way.^この道をまっすぐ行ってください。=Kono michi o massugu itte kudasai.=Please go straight down this road.
+犬|いぬ|inu|noun|dog|犬と散歩します。=Inu to sanpo shimasu.=I take a walk with my dog.^家に犬が二匹います。=Ie ni inu ga nihiki imasu.=We have two dogs at home.
+昨日|きのう|kinō|noun|yesterday|昨日は雨でした。=Kinō wa ame deshita.=It was rainy yesterday.^昨日、何をしましたか。=Kinō, nani o shimashita ka.=What did you do yesterday?
+言葉|ことば|kotoba|noun|word, language|この言葉の意味は何ですか。=Kono kotoba no imi wa nan desu ka.=What does this word mean?^新しい言葉を覚えます。=Atarashii kotoba o oboemasu.=I learn new words.
+着る|きる|kiru|る verb|to wear, to put on|赤い着物を着ます。=Akai kimono o kimasu.=I'm going to wear a red kimono.^白いシャツを着ています。=Shiroi shatsu o kite imasu.=I'm wearing a white shirt.
+走る|はしる|hashiru|う verb|to run|毎朝公園を走ります。=Maiasa kōen o hashirimasu.=I run in the park every morning.^ここで走ってはいけません。=Koko de hashitte wa ikemasen.=You must not run here.
+忘れる|わすれる|wasureru|る verb|to forget|宿題を忘れました。=Shukudai o wasuremashita.=I forgot my homework.^名前を忘れないでください。=Namae o wasurenaide kudasai.=Please don't forget my name.
+短い|みじかい|mijikai|い adjective|short (length)|髪が短いです。=Kami ga mijikai desu.=My hair is short.^短い手紙を書きました。=Mijikai tegami o kakimashita.=I wrote a short letter.
+暖かい|あたたかい|atatakai|い adjective|warm|今日は暖かいです。=Kyō wa atatakai desu.=It's warm today.^暖かい部屋で寝ました。=Atatakai heya de nemashita.=I slept in a warm room.
+お願いします|おねがいします|onegai shimasu|phrase|please|コーヒーをお願いします。=Kōhī o onegai shimasu.=A coffee, please.^掃除をお願いします。=Sōji o onegai shimasu.=Please do the cleaning.
+妹|いもうと|imōto|noun|younger sister|妹は七歳です。=Imōto wa nanasai desu.=My younger sister is seven.^妹にお菓子をあげました。=Imōto ni okashi o agemashita.=I gave my younger sister some sweets.
+おなか||onaka|noun|stomach, belly|おなかがすきました。=Onaka ga sukimashita.=I'm hungry.^おなかが痛いから、休みます。=Onaka ga itai kara, yasumimasu.=My stomach hurts, so I'm staying home.
+果物|くだもの|kudamono|noun|fruit|果物は何が一番好きですか。=Kudamono wa nani ga ichiban suki desu ka.=Of all fruit, what do you like best?^食事の後で果物を食べます。=Shokuji no ato de kudamono o tabemasu.=I eat fruit after meals.
+テレビ||terebi|noun|TV|毎晩テレビを見ます。=Maiban terebi o mimasu.=I watch TV every night.^このテレビは古いです。=Kono terebi wa furui desu.=This TV is old.
+デパート||depāto|noun|department store|デパートで靴を買いました。=Depāto de kutsu o kaimashita.=I bought shoes at a department store.^日曜日のデパートは人が多いです。=Nichiyōbi no depāto wa hito ga ōi desu.=The department store is crowded on Sundays.
+橋|はし|hashi|noun|bridge|橋を渡ってください。=Hashi o watatte kudasai.=Please cross the bridge.^あの橋は長いです。=Ano hashi wa nagai desu.=That bridge is long.
+猫|ねこ|neko|noun|cat|猫が好きです。=Neko ga suki desu.=I like cats.^いすの下に猫がいます。=Isu no shita ni neko ga imasu.=There's a cat under the chair.
+今朝|けさ|kesa|noun|this morning|今朝、六時に起きました。=Kesa, rokuji ni okimashita.=I got up at six this morning.^今朝は寒かったです。=Kesa wa samukatta desu.=It was cold this morning.
+漢字|かんじ|kanji|noun|kanji|漢字を読むことができます。=Kanji o yomu koto ga dekimasu.=I can read kanji.^この漢字は難しいです。=Kono kanji wa muzukashii desu.=This kanji is difficult.
+脱ぐ|ぬぐ|nugu|う verb|to take off (clothes, shoes)|ここで靴を脱いでください。=Koko de kutsu o nuide kudasai.=Please take off your shoes here.^暑いから、コートを脱ぎました。=Atsui kara, kōto o nugimashita.=It was hot, so I took off my coat.
+乗る|のる|noru|う verb|to get on, to ride|駅でバスに乗ります。=Eki de basu ni norimasu.=I get on the bus at the station.^電車に乗って、京都へ行きました。=Densha ni notte, Kyōto e ikimashita.=I took the train to Kyoto.
+知る|しる|shiru|う verb|to know, to find out|あの人を知っていますか。=Ano hito o shitte imasu ka.=Do you know that person?^電話番号を知りません。=Denwabangō o shirimasen.=I don't know the phone number.
+重い|おもい|omoi|い adjective|heavy|このかばんは重いです。=Kono kaban wa omoi desu.=This bag is heavy.^重い箱を持ちました。=Omoi hako o mochimashita.=I carried a heavy box.
+涼しい|すずしい|suzushii|い adjective|cool, refreshing|秋は涼しいです。=Aki wa suzushii desu.=Autumn is cool.^涼しい風が入ります。=Suzushii kaze ga hairimasu.=A cool breeze is coming in.
+はい||hai|phrase|yes|はい、学生です。=Hai, gakusei desu.=Yes, I'm a student.^はい、分かりました。=Hai, wakarimashita.=Yes, I understand.
+医者|いしゃ|isha|noun|doctor|父は医者です。=Chichi wa isha desu.=My father is a doctor.^頭が痛いから、医者に行きます。=Atama ga itai kara, isha ni ikimasu.=My head hurts, so I'm going to the doctor.
+足|あし|ashi|noun|foot, leg|足が痛いから、歩きたくないです。=Ashi ga itai kara, arukitakunai desu.=My feet hurt, so I don't want to walk.^兄は足が長いです。=Ani wa ashi ga nagai desu.=My older brother has long legs.
+りんご||ringo|noun|apple|りんごを三つください。=Ringo o mittsu kudasai.=Three apples, please.^このりんごは甘いです。=Kono ringo wa amai desu.=This apple is sweet.
+冷蔵庫|れいぞうこ|reizōko|noun|refrigerator|冷蔵庫に牛乳があります。=Reizōko ni gyūnyū ga arimasu.=There's milk in the refrigerator.^大きい冷蔵庫がほしいです。=Ōkii reizōko ga hoshii desu.=I want a big refrigerator.
+スーパー||sūpā|noun|supermarket|スーパーで牛乳を買います。=Sūpā de gyūnyū o kaimasu.=I'll buy milk at the supermarket.^このスーパーは十時までです。=Kono sūpā wa jūji made desu.=This supermarket is open until ten.
+隣|となり|tonari|noun|next to, next door|銀行の隣にあります。=Ginkō no tonari ni arimasu.=It's next to the bank.^隣の人は親切です。=Tonari no hito wa shinsetsu desu.=My next-door neighbor is kind.
+動物|どうぶつ|dōbutsu|noun|animal|どんな動物が好きですか。=Donna dōbutsu ga suki desu ka.=What kind of animals do you like?^山にいろいろな動物がいます。=Yama ni iroiro na dōbutsu ga imasu.=There are all kinds of animals in the mountains.
+今晩|こんばん|konban|noun|tonight|今晩、一緒に食べませんか。=Konban, issho ni tabemasen ka.=Would you like to eat together tonight?^今晩、テレビを見ます。=Konban, terebi o mimasu.=I'm going to watch TV tonight.
+紙|かみ|kami|noun|paper|紙に名前を書いてください。=Kami ni namae o kaite kudasai.=Please write your name on the paper.^白い紙が三枚あります。=Shiroi kami ga sanmai arimasu.=There are three sheets of white paper.
+開ける|あける|akeru|る verb|to open|窓を開けてください。=Mado o akete kudasai.=Please open the window.^朝、店を開けます。=Asa, mise o akemasu.=I open the shop in the morning.
+降りる|おりる|oriru|る verb|to get off|次の駅で降ります。=Tsugi no eki de orimasu.=I get off at the next station.^ここでバスを降りてください。=Koko de basu o orite kudasai.=Please get off the bus here.
+あげる||ageru|る verb|to give|妹に本をあげました。=Imōto ni hon o agemashita.=I gave my younger sister a book.^友達にプレゼントをあげます。=Tomodachi ni purezento o agemasu.=I'm going to give my friend a present.
+明るい|あかるい|akarui|い adjective|bright|この部屋は明るいです。=Kono heya wa akarui desu.=This room is bright.^外はまだ明るいです。=Soto wa mada akarui desu.=It's still light outside.
+冷たい|つめたい|tsumetai|い adjective|cold (to the touch)|この水は冷たいです。=Kono mizu wa tsumetai desu.=This water is cold.^冷たいお茶をください。=Tsumetai ocha o kudasai.=Some cold tea, please.
+いいえ||iie|phrase|no|いいえ、学生じゃありません。=Iie, gakusei ja arimasen.=No, I'm not a student.^いいえ、まだです。=Iie, mada desu.=No, not yet.
+みなさん||minasan|noun|everyone|みなさん、おはようございます。=Minasan, ohayō gozaimasu.=Good morning, everyone.^みなさんは学生ですか。=Minasan wa gakusei desu ka.=Are you all students?
+病気|びょうき|byōki|noun|illness, sick|妹は病気です。=Imōto wa byōki desu.=My younger sister is sick.^病気の人がたくさんいます。=Byōki no hito ga takusan imasu.=There are many sick people.
+お茶|おちゃ|ocha|noun|tea|温かいお茶を飲みます。=Atatakai ocha o nomimasu.=I drink hot tea.^お茶はいかがですか。=Ocha wa ikaga desu ka.=Would you like some tea?
+お風呂|おふろ|ofuro|noun|bath|毎晩お風呂に入ります。=Maiban ofuro ni hairimasu.=I take a bath every night.^お風呂は熱いです。=Ofuro wa atsui desu.=The bath is hot.
+ホテル||hoteru|noun|hotel|海の近くのホテルがいいです。=Umi no chikaku no hoteru ga ii desu.=I'd like a hotel near the ocean.^ホテルの部屋は広かったです。=Hoteru no heya wa hirokatta desu.=The hotel room was big.
+近く|ちかく|chikaku|noun|nearby|家の近くに公園があります。=Ie no chikaku ni kōen ga arimasu.=There's a park near my house.^この近くに病院はありますか。=Kono chikaku ni byōin wa arimasu ka.=Is there a hospital near here?
+春|はる|haru|noun|spring|春は花がきれいです。=Haru wa hana ga kirei desu.=The flowers are pretty in spring.^春に日本へ行きます。=Haru ni Nihon e ikimasu.=I'm going to Japan in spring.
+あさって||asatte|noun|the day after tomorrow|あさって、国へ帰ります。=Asatte, kuni e kaerimasu.=I'm going home the day after tomorrow.^テストはあさってです。=Tesuto wa asatte desu.=The test is the day after tomorrow.
+鉛筆|えんぴつ|enpitsu|noun|pencil|鉛筆で書いてください。=Enpitsu de kaite kudasai.=Please write in pencil.^鉛筆を五本買いました。=Enpitsu o gohon kaimashita.=I bought five pencils.
+閉める|しめる|shimeru|る verb|to close|ドアを閉めてください。=Doa o shimete kudasai.=Please close the door.^寒いから、窓を閉めました。=Samui kara, mado o shimemashita.=It was cold, so I closed the window.
+座る|すわる|suwaru|う verb|to sit|ここに座ってもいいですか。=Koko ni suwatte mo ii desu ka.=May I sit here?^いすに座りました。=Isu ni suwarimashita.=I sat on the chair.
+もらう||morau|う verb|to receive, to get|父に時計をもらいました。=Chichi ni tokei o moraimashita.=I got a watch from my father.^駅で地図をもらいます。=Eki de chizu o moraimasu.=I'll get a map at the station.
+暗い|くらい|kurai|い adjective|dark|もう外は暗いです。=Mō soto wa kurai desu.=It's already dark outside.^暗い道を歩きました。=Kurai michi o arukimashita.=I walked down a dark road.
+楽しい|たのしい|tanoshii|い adjective|fun, enjoyable|旅行は楽しいです。=Ryokō wa tanoshii desu.=Traveling is fun.^日本語の授業は楽しいです。=Nihongo no jugyō wa tanoshii desu.=Japanese class is fun.
+とても||totemo|adverb|very|この花はとてもきれいです。=Kono hana wa totemo kirei desu.=This flower is very pretty.^今日はとても暑いです。=Kyō wa totemo atsui desu.=It's very hot today.
+あなた||anata|noun|you|あなたの名前は何ですか。=Anata no namae wa nan desu ka.=What is your name?^これはあなたのかばんですか。=Kore wa anata no kaban desu ka.=Is this your bag?
+薬|くすり|kusuri|noun|medicine|この薬を飲んでください。=Kono kusuri o nonde kudasai.=Please take this medicine.^薬は食事の後で飲みます。=Kusuri wa shokuji no ato de nomimasu.=You take the medicine after a meal.
+コーヒー||kōhī|noun|coffee|コーヒーに砂糖を入れます。=Kōhī ni satō o iremasu.=I put sugar in my coffee.^喫茶店でコーヒーを飲みました。=Kissaten de kōhī o nomimashita.=I drank coffee at a café.
+トイレ||toire|noun|toilet, restroom|トイレはどこですか。=Toire wa doko desu ka.=Where is the restroom?^トイレは二階にあります。=Toire wa nikai ni arimasu.=The restroom is on the second floor.
+映画館|えいがかん|eigakan|noun|movie theater|映画館の前で待っています。=Eigakan no mae de matte imasu.=I'm waiting in front of the movie theater.^友達と映画館へ行きました。=Tomodachi to eigakan e ikimashita.=I went to the movie theater with a friend.
+まっすぐ||massugu|adverb|straight ahead|まっすぐ行ってください。=Massugu itte kudasai.=Please go straight.^この道をまっすぐ歩きます。=Kono michi o massugu arukimasu.=I walk straight down this road.
+夏|なつ|natsu|noun|summer|夏は暑いです。=Natsu wa atsui desu.=Summer is hot.^夏の海が好きです。=Natsu no umi ga suki desu.=I like the ocean in summer.
+今週|こんしゅう|konshū|noun|this week|今週は忙しいです。=Konshū wa isogashii desu.=I'm busy this week.^今週の土曜日に会いましょう。=Konshū no doyōbi ni aimashō.=Let's meet this Saturday.
+ペン||pen|noun|pen|ペンを貸してください。=Pen o kashite kudasai.=Please lend me a pen.^この青いペンは私のです。=Kono aoi pen wa watashi no desu.=This blue pen is mine.
+つける||tsukeru|る verb|to turn on|電気をつけてください。=Denki o tsukete kudasai.=Please turn on the light.^テレビをつけます。=Terebi o tsukemasu.=I'm going to turn on the TV.
+立つ|たつ|tatsu|う verb|to stand|立ってください。=Tatte kudasai.=Please stand up.^駅の前に立っています。=Eki no mae ni tatte imasu.=I'm standing in front of the station.
+貸す|かす|kasu|う verb|to lend|辞書を貸してください。=Jisho o kashite kudasai.=Please lend me your dictionary.^友達にお金を貸しました。=Tomodachi ni okane o kashimashita.=I lent my friend some money.
+赤い|あかい|akai|い adjective|red|赤い花が好きです。=Akai hana ga suki desu.=I like red flowers.^りんごは赤いです。=Ringo wa akai desu.=Apples are red.
+忙しい|いそがしい|isogashii|い adjective|busy|今週はとても忙しいです。=Konshū wa totemo isogashii desu.=I'm very busy this week.^父はいつも忙しいです。=Chichi wa itsumo isogashii desu.=My father is always busy.
+少し|すこし|sukoshi|adverb|a little|日本語を少し話します。=Nihongo o sukoshi hanashimasu.=I speak a little Japanese.^塩を少し入れてください。=Shio o sukoshi irete kudasai.=Please add a little salt.
+友達|ともだち|tomodachi|noun|friend|友達と映画を見ました。=Tomodachi to eiga o mimashita.=I watched a movie with a friend.^日本人の友達がいます。=Nihonjin no tomodachi ga imasu.=I have a Japanese friend.
+服|ふく|fuku|noun|clothes|新しい服を買いました。=Atarashii fuku o kaimashita.=I bought new clothes.^この服はとてもきれいです。=Kono fuku wa totemo kirei desu.=These clothes are very pretty.
+牛乳|ぎゅうにゅう|gyūnyū|noun|milk|毎朝牛乳を飲みます。=Maiasa gyūnyū o nomimasu.=I drink milk every morning.^猫が牛乳を飲んでいます。=Neko ga gyūnyū o nonde imasu.=The cat is drinking milk.
+台所|だいどころ|daidokoro|noun|kitchen|母は台所にいます。=Haha wa daidokoro ni imasu.=My mother is in the kitchen.^台所で料理をします。=Daidokoro de ryōri o shimasu.=I cook in the kitchen.
+交番|こうばん|kōban|noun|police box|交番で道を聞きました。=Kōban de michi o kikimashita.=I asked for directions at the police box.^駅の前に交番があります。=Eki no mae ni kōban ga arimasu.=There's a police box in front of the station.
+電車|でんしゃ|densha|noun|train|電車で会社へ行きます。=Densha de kaisha e ikimasu.=I go to work by train.^電車の中で本を読みます。=Densha no naka de hon o yomimasu.=I read books on the train.
+秋|あき|aki|noun|autumn, fall|秋は涼しいです。=Aki wa suzushii desu.=Autumn is cool.^日本の秋はきれいです。=Nihon no aki wa kirei desu.=Autumn in Japan is beautiful.
+去年|きょねん|kyonen|noun|last year|去年、日本へ行きました。=Kyonen, Nihon e ikimashita.=I went to Japan last year.^去年の冬は寒かったです。=Kyonen no fuyu wa samukatta desu.=Last winter was cold.
+ノート||nōto|noun|notebook|ノートに漢字を書きます。=Nōto ni kanji o kakimasu.=I write kanji in my notebook.^ノートを忘れました。=Nōto o wasuremashita.=I forgot my notebook.
+消す|けす|kesu|う verb|to turn off, to erase|電気を消してください。=Denki o keshite kudasai.=Please turn off the light.^寝る前にテレビを消します。=Neru mae ni terebi o keshimasu.=I turn off the TV before bed.
+待つ|まつ|matsu|う verb|to wait|少し待ってください。=Sukoshi matte kudasai.=Please wait a moment.^駅で一時間待ちました。=Eki de ichijikan machimashita.=I waited at the station for an hour.
+借りる|かりる|kariru|る verb|to borrow|図書館で本を借ります。=Toshokan de hon o karimasu.=I borrow books from the library.^兄に車を借りました。=Ani ni kuruma o karimashita.=I borrowed a car from my older brother.
+青い|あおい|aoi|い adjective|blue|空が青いです。=Sora ga aoi desu.=The sky is blue.^青いシャツを着ています。=Aoi shatsu o kite imasu.=I'm wearing a blue shirt.
+難しい|むずかしい|muzukashii|い adjective|difficult|漢字は難しいです。=Kanji wa muzukashii desu.=Kanji is difficult.^難しいテストでした。=Muzukashii tesuto deshita.=It was a difficult test.
+たくさん||takusan|adverb|a lot, many|本がたくさんあります。=Hon ga takusan arimasu.=There are a lot of books.^きのうたくさん食べました。=Kinō takusan tabemashita.=I ate a lot yesterday.
+子ども|こども|kodomo|noun|child|子どもが公園で遊んでいます。=Kodomo ga kōen de asonde imasu.=Children are playing in the park.^子どもが二人います。=Kodomo ga futari imasu.=I have two children.
+靴|くつ|kutsu|noun|shoes|ここで靴を脱いでください。=Koko de kutsu o nuide kudasai.=Please take off your shoes here.^この靴は少し大きいです。=Kono kutsu wa sukoshi ōkii desu.=These shoes are a little big.
+お酒|おさけ|osake|noun|alcohol, sake|父はお酒が好きです。=Chichi wa osake ga suki desu.=My father likes to drink.^私はお酒を飲みません。=Watashi wa osake o nomimasen.=I don't drink alcohol.
+庭|にわ|niwa|noun|garden, yard|庭に花がたくさんあります。=Niwa ni hana ga takusan arimasu.=There are many flowers in the garden.^犬が庭で遊んでいます。=Inu ga niwa de asonde imasu.=The dog is playing in the yard.
+駅|えき|eki|noun|station|駅まで歩きます。=Eki made arukimasu.=I walk to the station.^次の駅で降りてください。=Tsugi no eki de orite kudasai.=Please get off at the next station.
+車|くるま|kuruma|noun|car|父は車が好きです。=Chichi wa kuruma ga suki desu.=My father likes cars.^車で海へ行きました。=Kuruma de umi e ikimashita.=We went to the ocean by car.
+冬|ふゆ|fuyu|noun|winter|冬は雪が降ります。=Fuyu wa yuki ga furimasu.=It snows in winter.^寒いから、冬は好きじゃないです。=Samui kara, fuyu wa suki ja nai desu.=I don't like winter because it's cold.
+誕生日|たんじょうび|tanjōbi|noun|birthday|誕生日はいつですか。=Tanjōbi wa itsu desu ka.=When is your birthday?^今日は母の誕生日です。=Kyō wa haha no tanjōbi desu.=Today is my mother's birthday.
+手紙|てがみ|tegami|noun|letter|友達に手紙を書きました。=Tomodachi ni tegami o kakimashita.=I wrote a letter to a friend.^母から手紙が来ました。=Haha kara tegami ga kimashita.=A letter came from my mother.
+掃除する|そうじする|sōji suru|する verb|to clean|部屋を掃除します。=Heya o sōji shimasu.=I'm going to clean my room.^日曜日に家を掃除しました。=Nichiyōbi ni ie o sōji shimashita.=I cleaned the house on Sunday.
+着く|つく|tsuku|う verb|to arrive|電車は九時に着きます。=Densha wa kuji ni tsukimasu.=The train arrives at nine.^今、駅に着きました。=Ima, eki ni tsukimashita.=I just arrived at the station.
+撮る|とる|toru|う verb|to take (a photo)|写真を撮ってもいいですか。=Shashin o totte mo ii desu ka.=May I take a photo?^海で写真を撮りました。=Umi de shashin o torimashita.=I took photos at the ocean.
+早い|はやい|hayai|い adjective|early|父は朝が早いです。=Chichi wa asa ga hayai desu.=My father gets up early.^まだ時間が早いです。=Mada jikan ga hayai desu.=It's still early.
+痛い|いたい|itai|い adjective|painful, sore|頭が痛いです。=Atama ga itai desu.=My head hurts.^歯が痛いから、歯医者に行きます。=Ha ga itai kara, haisha ni ikimasu.=My tooth hurts, so I'm going to the dentist.
+もう||mō|adverb|already|宿題はもうしました。=Shukudai wa mō shimashita.=I've already done my homework.^電車はもう行きました。=Densha wa mō ikimashita.=The train has already left.
+お母さん|おかあさん|okāsan|noun|mother|お母さんはお元気ですか。=Okāsan wa ogenki desu ka.=Is your mother well?^お母さんの料理はおいしいです。=Okāsan no ryōri wa oishii desu.=Mom's cooking is delicious.
+帽子|ぼうし|bōshi|noun|hat, cap|夏は帽子をかぶります。=Natsu wa bōshi o kaburimasu.=I wear a hat in summer.^その白い帽子はいくらですか。=Sono shiroi bōshi wa ikura desu ka.=How much is that white hat?
+料理|りょうり|ryōri|noun|cooking, dish|母は料理が上手です。=Haha wa ryōri ga jōzu desu.=My mother is good at cooking.^日本の料理はおいしいです。=Nihon no ryōri wa oishii desu.=Japanese food is delicious.
+階段|かいだん|kaidan|noun|stairs|階段で三階へ行きます。=Kaidan de sangai e ikimasu.=I take the stairs to the third floor.^階段は右にあります。=Kaidan wa migi ni arimasu.=The stairs are on the right.
+町|まち|machi|noun|town|この町は静かです。=Kono machi wa shizuka desu.=This town is quiet.^小さい町に住んでいます。=Chiisai machi ni sunde imasu.=I live in a small town.
+自転車|じてんしゃ|jitensha|noun|bicycle|自転車に乗ることができます。=Jitensha ni noru koto ga dekimasu.=I can ride a bicycle.^自転車で買い物に行きます。=Jitensha de kaimono ni ikimasu.=I go shopping by bicycle.
+晴れ|はれ|hare|noun|sunny weather|明日は晴れです。=Ashita wa hare desu.=It will be sunny tomorrow.^晴れの日に洗濯をします。=Hare no hi ni sentaku o shimasu.=I do laundry on sunny days.
+今|いま|ima|noun|now|今、何時ですか。=Ima, nanji desu ka.=What time is it now?^今、東京に住んでいます。=Ima, Tōkyō ni sunde imasu.=I live in Tokyo now.
+仕事|しごと|shigoto|noun|work, job|仕事は五時までです。=Shigoto wa goji made desu.=Work goes until five.^どんな仕事をしていますか。=Donna shigoto o shite imasu ka.=What kind of work do you do?
+洗濯する|せんたくする|sentaku suru|する verb|to do laundry|週末に洗濯します。=Shūmatsu ni sentaku shimasu.=I do laundry on the weekend.^服を洗濯してください。=Fuku o sentaku shite kudasai.=Please wash the clothes.
+泳ぐ|およぐ|oyogu|う verb|to swim|夏は海で泳ぎます。=Natsu wa umi de oyogimasu.=I swim in the ocean in summer.^今日は泳ぎたくないです。=Kyō wa oyogitakunai desu.=I don't want to swim today.
+始まる|はじまる|hajimaru|う verb|to begin, to start|授業は九時に始まります。=Jugyō wa kuji ni hajimarimasu.=Class starts at nine.^映画がもう始まりました。=Eiga ga mō hajimarimashita.=The movie has already started.
+遠い|とおい|tōi|い adjective|far|学校は家から遠いです。=Gakkō wa ie kara tōi desu.=The school is far from my house.^遠い国へ行きたいです。=Tōi kuni e ikitai desu.=I want to go to a faraway country.
+かわいい||kawaii|い adjective|cute|この犬はかわいいです。=Kono inu wa kawaii desu.=This dog is cute.^かわいい帽子ですね。=Kawaii bōshi desu ne.=That's a cute hat.
+まだ||mada|adverb|still, not yet|弟はまだ寝ています。=Otōto wa mada nete imasu.=My younger brother is still asleep.^昼ご飯をまだ食べていません。=Hirugohan o mada tabete imasen.=I haven't eaten lunch yet.
+お父さん|おとうさん|otōsan|noun|father|お父さんの仕事は何ですか。=Otōsan no shigoto wa nan desu ka.=What does your father do for work?^お父さんは今、会社にいます。=Otōsan wa ima, kaisha ni imasu.=Dad is at the office now.
+眼鏡|めがね|megane|noun|glasses|父は眼鏡をかけています。=Chichi wa megane o kakete imasu.=My father wears glasses.^私の眼鏡はどこですか。=Watashi no megane wa doko desu ka.=Where are my glasses?
+お弁当|おべんとう|obentō|noun|boxed lunch|公園でお弁当を食べました。=Kōen de obentō o tabemashita.=I ate a boxed lunch in the park.^毎朝お弁当を作ります。=Maiasa obentō o tsukurimasu.=I make a boxed lunch every morning.
+かぎ||kagi|noun|key|かぎはどこですか。=Kagi wa doko desu ka.=Where is the key?^ドアのかぎを忘れました。=Doa no kagi o wasuremashita.=I forgot the door key.
+建物|たてもの|tatemono|noun|building|あの高い建物は何ですか。=Ano takai tatemono wa nan desu ka.=What is that tall building?^この建物は古いです。=Kono tatemono wa furui desu.=This building is old.
+地下鉄|ちかてつ|chikatetsu|noun|subway|地下鉄は便利です。=Chikatetsu wa benri desu.=The subway is convenient.^東京で地下鉄に乗りました。=Tōkyō de chikatetsu ni norimashita.=I took the subway in Tokyo.
+曇り|くもり|kumori|noun|cloudy weather|今日は曇りです。=Kyō wa kumori desu.=It's cloudy today.^朝は曇りでした。=Asa wa kumori deshita.=It was cloudy in the morning.
+今日|きょう|kyō|noun|today|今日は月曜日です。=Kyō wa getsuyōbi desu.=Today is Monday.^今日は暑いですね。=Kyō wa atsui desu ne.=It's hot today, isn't it?
+会社|かいしゃ|kaisha|noun|company, office|電車で会社へ行きます。=Densha de kaisha e ikimasu.=I go to the office by train.^父の会社は大きいです。=Chichi no kaisha wa ōkii desu.=My father's company is big.
+住む|すむ|sumu|う verb|to live (in a place)|東京に住んでいます。=Tōkyō ni sunde imasu.=I live in Tokyo.^海の近くに住みたいです。=Umi no chikaku ni sumitai desu.=I want to live near the ocean.
+遊ぶ|あそぶ|asobu|う verb|to play, to hang out|子どもが公園で遊んでいます。=Kodomo ga kōen de asonde imasu.=Children are playing in the park.^週末に友達と遊びます。=Shūmatsu ni tomodachi to asobimasu.=I hang out with my friends on weekends.
+終わる|おわる|owaru|う verb|to end, to finish|仕事は五時に終わります。=Shigoto wa goji ni owarimasu.=Work ends at five.^宿題が終わりました。=Shukudai ga owarimashita.=I finished my homework.
+きれい||kirei|な adjective|pretty, clean|この花はきれいですね。=Kono hana wa kirei desu ne.=This flower is pretty, isn't it?^部屋がきれいになりました。=Heya ga kirei ni narimashita.=The room got clean.
+好き|すき|suki|な adjective|to like, favorite|私は魚が好きです。=Watashi wa sakana ga suki desu.=I like fish.^好きな食べ物は何ですか。=Suki na tabemono wa nan desu ka.=What is your favorite food?
+いつも||itsumo|adverb|always|いつも七時に起きます。=Itsumo shichiji ni okimasu.=I always get up at seven.^母はいつも忙しいです。=Haha wa itsumo isogashii desu.=My mother is always busy.
+男の人|おとこのひと|otoko no hito|noun|man|あの男の人はだれですか。=Ano otoko no hito wa dare desu ka.=Who is that man?^駅の前に男の人がいます。=Eki no mae ni otoko no hito ga imasu.=There is a man in front of the station.
+傘|かさ|kasa|noun|umbrella|雨だから、傘を持っていきます。=Ame da kara, kasa o motte ikimasu.=It's raining, so I'm taking an umbrella.^電車に傘を忘れました。=Densha ni kasa o wasuremashita.=I left my umbrella on the train.
+お菓子|おかし|okashi|noun|sweets, snacks|お菓子を食べてもいいですか。=Okashi o tabete mo ii desu ka.=May I eat some sweets?^祖母にお菓子をもらいました。=Sobo ni okashi o moraimashita.=I got sweets from my grandmother.
+写真|しゃしん|shashin|noun|photo|これは家族の写真です。=Kore wa kazoku no shashin desu.=This is a photo of my family.^写真を見せてください。=Shashin o misete kudasai.=Please show me the photo.
+図書館|としょかん|toshokan|noun|library|図書館で勉強します。=Toshokan de benkyō shimasu.=I study at the library.^図書館の本を借りました。=Toshokan no hon o karimashita.=I borrowed a library book.
+旅行|りょこう|ryokō|noun|trip, travel|夏に旅行がしたいです。=Natsu ni ryokō ga shitai desu.=I want to take a trip in summer.^旅行はどうでしたか。=Ryokō wa dō deshita ka.=How was your trip?
+鳥|とり|tori|noun|bird|鳥が飛んでいます。=Tori ga tonde imasu.=A bird is flying.^あの白い鳥は何ですか。=Ano shiroi tori wa nan desu ka.=What is that white bird?
+毎日|まいにち|mainichi|noun|every day|毎日日本語を勉強します。=Mainichi Nihongo o benkyō shimasu.=I study Japanese every day.^毎日七時に起きます。=Mainichi shichiji ni okimasu.=I get up at seven every day.
+本|ほん|hon|noun|book|本を読むのが好きです。=Hon o yomu no ga suki desu.=I like reading books.^この本は面白いです。=Kono hon wa omoshiroi desu.=This book is interesting.
+使う|つかう|tsukau|う verb|to use|はしを使います。=Hashi o tsukaimasu.=I use chopsticks.^このペンを使ってもいいですか。=Kono pen o tsukatte mo ii desu ka.=May I use this pen?
+働く|はたらく|hataraku|う verb|to work|銀行で働いています。=Ginkō de hataraite imasu.=I work at a bank.^今日は八時まで働きます。=Kyō wa hachiji made hatarakimasu.=I'm working until eight today.
+見る|みる|miru|る verb|to see, to watch, to look|毎晩テレビを見ます。=Maiban terebi o mimasu.=I watch TV every night.^この写真を見てください。=Kono shashin o mite kudasai.=Please look at this photo.
+静か|しずか|shizuka|な adjective|quiet|図書館は静かです。=Toshokan wa shizuka desu.=The library is quiet.^静かな町に住みたいです。=Shizuka na machi ni sumitai desu.=I want to live in a quiet town.
+嫌い|きらい|kirai|な adjective|to dislike, to hate|弟は野菜が嫌いです。=Otōto wa yasai ga kirai desu.=My younger brother hates vegetables.^嫌いな食べ物はありますか。=Kirai na tabemono wa arimasu ka.=Is there any food you dislike?
+よく||yoku|adverb|often, well|よく映画を見ます。=Yoku eiga o mimasu.=I often watch movies.^きのうはよく寝ました。=Kinō wa yoku nemashita.=I slept well yesterday.
+女の人|おんなのひと|onna no hito|noun|woman|赤い服の女の人は先生です。=Akai fuku no onna no hito wa sensei desu.=The woman in red is a teacher.^女の人が道を聞きました。=Onna no hito ga michi o kikimashita.=A woman asked for directions.
+シャツ||shatsu|noun|shirt|白いシャツを着ています。=Shiroi shatsu o kite imasu.=I'm wearing a white shirt.^このシャツは安かったです。=Kono shatsu wa yasukatta desu.=This shirt was cheap.
+砂糖|さとう|satō|noun|sugar|砂糖をください。=Satō o kudasai.=Sugar, please.^この料理に砂糖を使いました。=Kono ryōri ni satō o tsukaimashita.=I used sugar in this dish.
+箱|はこ|hako|noun|box|この箱は軽いです。=Kono hako wa karui desu.=This box is light.^箱の中に何がありますか。=Hako no naka ni nani ga arimasu ka.=What's in the box?
+学校|がっこう|gakkō|noun|school|学校は八時半からです。=Gakkō wa hachijihan kara desu.=School starts at eight thirty.^弟はバスで学校へ行きます。=Otōto wa basu de gakkō e ikimasu.=My younger brother goes to school by bus.
+右|みぎ|migi|noun|right|右に曲がってください。=Migi ni magatte kudasai.=Please turn right.^右の手が痛いです。=Migi no te ga itai desu.=My right hand hurts.
+木|き|ki|noun|tree|庭に大きい木があります。=Niwa ni ōkii ki ga arimasu.=There's a big tree in the garden.^木の下で休みます。=Ki no shita de yasumimasu.=I rest under a tree.
+時間|じかん|jikan|noun|time, hour|時間がありません。=Jikan ga arimasen.=I don't have time.^まだ時間があります。=Mada jikan ga arimasu.=We still have time.
+辞書|じしょ|jisho|noun|dictionary|辞書を使ってもいいですか。=Jisho o tsukatte mo ii desu ka.=May I use a dictionary?^電車に辞書を忘れました。=Densha ni jisho o wasuremashita.=I left my dictionary on the train.
+買う|かう|kau|う verb|to buy|スーパーで肉を買います。=Sūpā de niku o kaimasu.=I'm going to buy meat at the supermarket.^きのう新しい靴を買いました。=Kinō atarashii kutsu o kaimashita.=I bought new shoes yesterday.
+会う|あう|au|う verb|to meet|駅で友達に会います。=Eki de tomodachi ni aimasu.=I'm meeting a friend at the station.^きのう先生に会いました。=Kinō sensei ni aimashita.=I met my teacher yesterday.
+聞く|きく|kiku|う verb|to listen, to hear, to ask|毎日音楽を聞きます。=Mainichi ongaku o kikimasu.=I listen to music every day.^先生に聞いてください。=Sensei ni kiite kudasai.=Please ask the teacher.
+大きい|おおきい|ōkii|い adjective|big|あの犬は大きいです。=Ano inu wa ōkii desu.=That dog is big.^大きいかばんがほしいです。=Ōkii kaban ga hoshii desu.=I want a big bag.
+大丈夫|だいじょうぶ|daijōbu|な adjective|all right, OK|もう大丈夫です。=Mō daijōbu desu.=I'm all right now.^水曜日は大丈夫ですか。=Suiyōbi wa daijōbu desu ka.=Is Wednesday OK?
+時々|ときどき|tokidoki|adverb|sometimes|時々公園を走ります。=Tokidoki kōen o hashirimasu.=I sometimes run in the park.^父は時々料理をします。=Chichi wa tokidoki ryōri o shimasu.=My father sometimes cooks.
+男の子|おとこのこ|otoko no ko|noun|boy|男の子が走っています。=Otoko no ko ga hashitte imasu.=A boy is running.^あの男の子は私の弟です。=Ano otoko no ko wa watashi no otōto desu.=That boy is my younger brother.
+かばん||kaban|noun|bag|かばんに本が三冊あります。=Kaban ni hon ga sansatsu arimasu.=There are three books in the bag.^重いかばんですね。=Omoi kaban desu ne.=That's a heavy bag, isn't it?
+朝ご飯|あさごはん|asagohan|noun|breakfast|朝ご飯は何時ですか。=Asagohan wa nanji desu ka.=What time is breakfast?^今日は朝ご飯を食べませんでした。=Kyō wa asagohan o tabemasen deshita.=I didn't eat breakfast today.
+皿|さら|sara|noun|plate, dish|皿を洗います。=Sara o araimasu.=I wash the dishes.^白い皿を五枚買いました。=Shiroi sara o gomai kaimashita.=I bought five white plates.
+銀行|ぎんこう|ginkō|noun|bank|銀行は三時までです。=Ginkō wa sanji made desu.=The bank is open until three.^父は銀行で働いています。=Chichi wa ginkō de hataraite imasu.=My father works at a bank.
+左|ひだり|hidari|noun|left|左の道を行ってください。=Hidari no michi o itte kudasai.=Please take the road on the left.^銀行は駅の左です。=Ginkō wa eki no hidari desu.=The bank is to the left of the station.
+天気|てんき|tenki|noun|weather|今日はいい天気ですね。=Kyō wa ii tenki desu ne.=Nice weather today, isn't it?^明日の天気はどうですか。=Ashita no tenki wa dō desu ka.=How will the weather be tomorrow?
+来週|らいしゅう|raishū|noun|next week|来週、テストがあります。=Raishū, tesuto ga arimasu.=There's a test next week.^来週の水曜日は暇ですか。=Raishū no suiyōbi wa hima desu ka.=Are you free next Wednesday?
+新聞|しんぶん|shinbun|noun|newspaper|毎朝新聞を読みます。=Maiasa shinbun o yomimasu.=I read the newspaper every morning.^これは今日の新聞です。=Kore wa kyō no shinbun desu.=This is today's newspaper.
+売る|うる|uru|う verb|to sell|この店は花を売っています。=Kono mise wa hana o utte imasu.=This shop sells flowers.^古い車を売りました。=Furui kuruma o urimashita.=I sold my old car.
+行く|いく|iku|う verb|to go|明日、京都へ行きます。=Ashita, Kyōto e ikimasu.=I'm going to Kyoto tomorrow.^海へ行きたいです。=Umi e ikitai desu.=I want to go to the ocean.
+話す|はなす|hanasu|う verb|to speak, to talk|日本語を話します。=Nihongo o hanashimasu.=I speak Japanese.^友達と電話で話しました。=Tomodachi to denwa de hanashimashita.=I talked with a friend on the phone.
+小さい|ちいさい|chiisai|い adjective|small|この部屋は小さいです。=Kono heya wa chiisai desu.=This room is small.^小さい猫がいます。=Chiisai neko ga imasu.=There's a little cat.
+暇|ひま|hima|な adjective|free, not busy|明日は暇ですか。=Ashita wa hima desu ka.=Are you free tomorrow?^暇な時、本を読みます。=Hima na toki, hon o yomimasu.=I read when I have free time.
+一緒に|いっしょに|issho ni|adverb|together|一緒に帰りましょう。=Issho ni kaerimashō.=Let's go home together.^友達と一緒に勉強します。=Tomodachi to issho ni benkyō shimasu.=I study together with a friend.
+女の子|おんなのこ|onna no ko|noun|girl|女の子が三人います。=Onna no ko ga sannin imasu.=There are three girls.^小さい女の子が歌を歌っています。=Chiisai onna no ko ga uta o utatte imasu.=A little girl is singing a song.
+手|て|te|noun|hand|手を洗ってください。=Te o aratte kudasai.=Please wash your hands.^母の手は温かいです。=Haha no te wa atatakai desu.=My mother's hands are warm.
+昼ご飯|ひるごはん|hirugohan|noun|lunch|十二時に昼ご飯を食べます。=Jūniji ni hirugohan o tabemasu.=I eat lunch at twelve.^昼ご飯はそばでした。=Hirugohan wa soba deshita.=Lunch was soba.
+はし||hashi|noun|chopsticks|はしで食べます。=Hashi de tabemasu.=I eat with chopsticks.^はしを使うのは難しいですか。=Hashi o tsukau no wa muzukashii desu ka.=Is it hard to use chopsticks?
+国|くに|kuni|noun|country|お国はどちらですか。=Okuni wa dochira desu ka.=What country are you from?^いろいろな国へ行きたいです。=Iroiro na kuni e ikitai desu.=I want to go to all kinds of countries.
+前|まえ|mae|noun|front, before|家の前に車があります。=Ie no mae ni kuruma ga arimasu.=There's a car in front of the house.^一週間前に来ました。=Isshūkan mae ni kimashita.=I came a week ago.
+雨|あめ|ame|noun|rain|雨が降っています。=Ame ga futte imasu.=It's raining.^きのうは雨でした。=Kinō wa ame deshita.=It rained yesterday.
+先週|せんしゅう|senshū|noun|last week|先週、映画を見ました。=Senshū, eiga o mimashita.=I watched a movie last week.^先週は休みでした。=Senshū wa yasumi deshita.=I was off last week.
+英語|えいご|eigo|noun|English|英語を話すことができます。=Eigo o hanasu koto ga dekimasu.=I can speak English.^英語で書いてください。=Eigo de kaite kudasai.=Please write it in English.
+切る|きる|kiru|う verb|to cut|紙を切ります。=Kami o kirimasu.=I'm going to cut the paper.^野菜を小さく切ってください。=Yasai o chiisaku kitte kudasai.=Please cut the vegetables small.
+来る|くる|kuru|verb|to come|友達が家に来ます。=Tomodachi ga ie ni kimasu.=A friend is coming to my house.^日本へ来ました。=Nihon e kimashita.=I came to Japan.
+読む|よむ|yomu|う verb|to read|寝る前に本を読みます。=Neru mae ni hon o yomimasu.=I read a book before bed.^この手紙を読んでください。=Kono tegami o yonde kudasai.=Please read this letter.
+高い|たかい|takai|い adjective|high, tall, expensive|あの山は高いです。=Ano yama wa takai desu.=That mountain is high.^このレストランは高いです。=Kono resutoran wa takai desu.=This restaurant is expensive.
+面白い|おもしろい|omoshiroi|い adjective|interesting, funny|この本は面白いです。=Kono hon wa omoshiroi desu.=This book is interesting.^面白い映画を見ました。=Omoshiroi eiga o mimashita.=I watched an interesting movie.
+ちょっと||chotto|adverb|a little, a moment|ちょっと待ってください。=Chotto matte kudasai.=Please wait a moment.^今日はちょっと寒いです。=Kyō wa chotto samui desu.=It's a little cold today.
+先生|せんせい|sensei|noun|teacher|母は英語の先生です。=Haha wa eigo no sensei desu.=My mother is an English teacher.^先生に質問しました。=Sensei ni shitsumon shimashita.=I asked the teacher a question.
+耳|みみ|mimi|noun|ear|うさぎは耳が長いです。=Usagi wa mimi ga nagai desu.=Rabbits have long ears.^祖父は耳がよくないです。=Sofu wa mimi ga yokunai desu.=My grandfather's hearing isn't good.
+晩ご飯|ばんごはん|bangohan|noun|dinner|晩ご飯の後でテレビを見ます。=Bangohan no ato de terebi o mimasu.=I watch TV after dinner.^今日の晩ご飯は魚です。=Kyō no bangohan wa sakana desu.=Tonight's dinner is fish.
+電気|でんき|denki|noun|electricity, light|電気を消してください。=Denki o keshite kudasai.=Please turn off the light.^部屋の電気がついています。=Heya no denki ga tsuite imasu.=The light in the room is on.
+入口|いりぐち|iriguchi|noun|entrance|入口はあそこです。=Iriguchi wa asoko desu.=The entrance is over there.^公園の入口で会いましょう。=Kōen no iriguchi de aimashō.=Let's meet at the park entrance.
+後ろ|うしろ|ushiro|noun|behind, back|いすの後ろに猫がいます。=Isu no ushiro ni neko ga imasu.=There's a cat behind the chair.^後ろの人は聞こえますか。=Ushiro no hito wa kikoemasu ka.=Can the people in the back hear?
+山|やま|yama|noun|mountain|山に登ります。=Yama ni noborimasu.=I climb mountains.^あの山は高いです。=Ano yama wa takai desu.=That mountain is high.
+来年|らいねん|rainen|noun|next year|来年、結婚します。=Rainen, kekkon shimasu.=I'm getting married next year.^来年は大学生です。=Rainen wa daigakusei desu.=I'll be a university student next year.
+日本語|にほんご|nihongo|noun|Japanese language|日本語は面白いです。=Nihongo wa omoshiroi desu.=Japanese is interesting.^日本語の先生はだれですか。=Nihongo no sensei wa dare desu ka.=Who is your Japanese teacher?
+食べる|たべる|taberu|る verb|to eat|毎朝パンを食べます。=Maiasa pan o tabemasu.=I eat bread every morning.^何も食べませんでした。=Nani mo tabemasen deshita.=I didn't eat anything.
+入る|はいる|hairu|う verb|to enter, to go in|この店に入りましょう。=Kono mise ni hairimashō.=Let's go into this shop.^毎晩お風呂に入ります。=Maiban ofuro ni hairimasu.=I take a bath every night.
+書く|かく|kaku|う verb|to write|ここに名前を書いてください。=Koko ni namae o kaite kudasai.=Please write your name here.^友達に手紙を書きます。=Tomodachi ni tegami o kakimasu.=I'm going to write a letter to a friend.
+長い|ながい|nagai|い adjective|long|髪が長いです。=Kami ga nagai desu.=My hair is long.^長い橋を渡りました。=Nagai hashi o watarimashita.=I crossed a long bridge.
+上手|じょうず|jōzu|な adjective|good at, skillful|姉は歌が上手です。=Ane wa uta ga jōzu desu.=My older sister is good at singing.^日本語が上手ですね。=Nihongo ga jōzu desu ne.=Your Japanese is good.
+全部|ぜんぶ|zenbu|adverb|all, everything|宿題は全部終わりました。=Shukudai wa zenbu owarimashita.=All my homework is done.^お菓子を全部食べました。=Okashi o zenbu tabemashita.=I ate all the sweets.
+学生|がくせい|gakusei|noun|student|兄は大学の学生です。=Ani wa daigaku no gakusei desu.=My older brother is a university student.^この学校の学生は多いです。=Kono gakkō no gakusei wa ōi desu.=This school has a lot of students.
+お金|おかね|okane|noun|money|お金がありません。=Okane ga arimasen.=I don't have any money.^銀行でお金を出します。=Ginkō de okane o dashimasu.=I take out money at the bank.
+水|みず|mizu|noun|water|水をください。=Mizu o kudasai.=Water, please.^暑いから、水をたくさん飲みます。=Atsui kara, mizu o takusan nomimasu.=It's hot, so I drink a lot of water.
+電話|でんわ|denwa|noun|telephone, call|電話で話します。=Denwa de hanashimasu.=We'll talk by phone.^きのう母に電話をかけました。=Kinō haha ni denwa o kakemashita.=I called my mother yesterday.
+出口|でぐち|deguchi|noun|exit|出口はどちらですか。=Deguchi wa dochira desu ka.=Which way is the exit?^北の出口から出てください。=Kita no deguchi kara dete kudasai.=Please go out by the north exit.
+中|なか|naka|noun|inside, middle|かばんの中に傘があります。=Kaban no naka ni kasa ga arimasu.=There's an umbrella in the bag.^店の中は涼しいです。=Mise no naka wa suzushii desu.=It's cool inside the shop.
+川|かわ|kawa|noun|river|川で魚を見ました。=Kawa de sakana o mimashita.=I saw fish in the river.^この川の水は冷たいです。=Kono kawa no mizu wa tsumetai desu.=The water in this river is cold.
+夏休み|なつやすみ|natsuyasumi|noun|summer vacation|夏休みに海へ行きます。=Natsuyasumi ni umi e ikimasu.=I'm going to the ocean during summer vacation.^夏休みは何をしますか。=Natsuyasumi wa nani o shimasu ka.=What will you do over summer vacation?
+名前|なまえ|namae|noun|name|名前を書いてください。=Namae o kaite kudasai.=Please write your name.^犬の名前は何ですか。=Inu no namae wa nan desu ka.=What is the dog's name?
+休む|やすむ|yasumu|う verb|to rest, to take time off|今日は学校を休みます。=Kyō wa gakkō o yasumimasu.=I'm staying home from school today.^少し休みましょう。=Sukoshi yasumimashō.=Let's rest a little.
+出る|でる|deru|る verb|to leave, to go out|八時に家を出ます。=Hachiji ni ie o demasu.=I leave the house at eight.^部屋から出てください。=Heya kara dete kudasai.=Please leave the room.
+分かる|わかる|wakaru|う verb|to understand|日本語が少し分かります。=Nihongo ga sukoshi wakarimasu.=I understand a little Japanese.^この言葉が分かりません。=Kono kotoba ga wakarimasen.=I don't understand this word.
+白い|しろい|shiroi|い adjective|white|白い犬がいます。=Shiroi inu ga imasu.=There's a white dog.^雪は白いです。=Yuki wa shiroi desu.=Snow is white.
+元気|げんき|genki|な adjective|well, energetic|お元気ですか。=Ogenki desu ka.=How are you?^祖母はとても元気です。=Sobo wa totemo genki desu.=My grandmother is very well.
+でも||demo|linking word|but, however|日本語は難しい。でも、面白い。=Nihongo wa muzukashii. Demo, omoshiroi.=Japanese is difficult. But it's interesting.^寒いです。でも、天気はいいです。=Samui desu. Demo, tenki wa ii desu.=It's cold. But the weather is nice.

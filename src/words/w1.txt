@@ -1,0 +1,423 @@
+# ppl
+家族|かぞく|family|n
+p: a family of four in kimono, father, mother, boy and girl, sitting together around a low table with tea
+s: [家族]は四人です。= There are four people in my family.
+s: 日曜日は[家族]と公園へ行きます。= On Sundays I go to the park with my family.
+私|わたし|I, me|n
+n: Often left out when it's clear who you mean.
+p: a young woman in an indigo kimono pointing to her own nose with one finger, smiling slightly
+s: [私]は学生です。= I am a student.
+s: これは[私]の本です。= This is my book.
+両親|りょうしん|parents|n
+p: a father and a mother in formal dark kimono standing side by side, seen from the front
+s: [両親]は京都に住んでいます。= My parents live in Kyoto.
+s: 週末に[両親]と食事をしました。= I had a meal with my parents on the weekend.
+お兄さん|おにいさん|older brother|n
+n: Use あに for your own older brother when talking to others.
+p: a tall teenage boy in a blue kimono giving his small brother a ride on his shoulders
+s: [お兄さん]は背が高いですね。= Your older brother is tall, isn't he?
+s: 田中さんの[お兄さん]は医者です。= Tanaka's older brother is a doctor.
+お姉さん|おねえさん|older sister|n
+n: Use あね for your own older sister when talking to others.
+p: a teenage girl in a red kimono tying the sash of her much smaller sister
+s: [お姉さん]は何歳ですか。= How old is your older sister?
+s: 友達の[お姉さん]は歌が上手です。= My friend's older sister is good at singing.
+弟|おとうと|younger brother|n
+p: a small mischievous boy with a shaved head holding a spinning top, laughing
+s: [弟]は小学生です。= My younger brother is in elementary school.
+s: [弟]とサッカーをします。= I play soccer with my younger brother.
+妹|いもうと|younger sister|n
+p: a little girl in a pink kimono holding a cloth doll
+s: [妹]は七歳です。= My younger sister is seven.
+s: [妹]にお菓子をあげました。= I gave my younger sister some sweets.
+医者|いしゃ|doctor|n
+n: Say お医者さん when speaking politely about one.
+p: a doctor of the 1920s in a white coat with round glasses and a stethoscope listening to a boy's chest
+s: 父は[医者]です。= My father is a doctor.
+s: 頭が痛いから、[医者]に行きます。= My head hurts, so I'm going to the doctor.
+みなさん|みなさん|everyone|n
+p: a small cheerful crowd of townspeople of all ages in kimono, facing the viewer and waving
+s: [みなさん]、おはようございます。= Good morning, everyone.
+s: [みなさん]は学生ですか。= Are you all students?
+あなた|あなた|you|n
+n: Sounds blunt in real life. Use the person's name with さん instead.
+p: a man in a grey kimono politely gesturing with an open palm towards the viewer
+s: [あなた]の名前は何ですか。= What is your name?
+s: これは[あなた]のかばんですか。= Is this your bag?
+友達|ともだち|friend|n
+p: @kp75
+s: [友達]と映画を見ました。= I watched a movie with a friend.
+s: 日本人の[友達]がいます。= I have a Japanese friend.
+子ども|こども|child|n
+p: two small children in bright kimono flying a kite together on a grassy hill
+s: [子ども]が公園で遊んでいます。= Children are playing in the park.
+s: [子ども]が二人います。= I have two children.
+お母さん|おかあさん|mother|n
+n: Use はは for your own mother when talking to others.
+p: @kp71
+s: [お母さん]はお元気ですか。= Is your mother well?
+s: [お母さん]の料理はおいしいです。= Mom's cooking is delicious.
+お父さん|おとうさん|father|n
+n: Use ちち for your own father when talking to others.
+p: a kind father in a dark blue kimono holding his small son's hand, walking along a path
+s: [お父さん]の仕事は何ですか。= What does your father do for work?
+s: [お父さん]は今、会社にいます。= Dad is at the office now.
+男の人|おとこのひと|man|n
+p: a man in a striped brown kimono and a straw hat, standing, seen full length
+s: あの[男の人]はだれですか。= Who is that man?
+s: 駅の前に[男の人]がいます。= There is a man in front of the station.
+女の人|おんなのひと|woman|n
+p: an elegant woman in a green kimono with a flower pattern, standing, seen full length
+s: 赤い服の[女の人]は先生です。= The woman in red is a teacher.
+s: [女の人]が道を聞きました。= A woman asked for directions.
+男の子|おとこのこ|boy|n
+p: a boy in a short blue kimono running with a bamboo insect net
+s: [男の子]が走っています。= A boy is running.
+s: あの[男の子]は私の弟です。= That boy is my younger brother.
+女の子|おんなのこ|girl|n
+p: a girl in a yellow kimono bouncing a colourful temari ball
+s: [女の子]が三人います。= There are three girls.
+s: 小さい[女の子]が歌を歌っています。= A little girl is singing a song.
+先生|せんせい|teacher|n
+p: a teacher in a dark kimono standing beside an easel board pointing with a bamboo stick, the board blank
+s: 母は英語の[先生]です。= My mother is an English teacher.
+s: [先生]に質問しました。= I asked the teacher a question.
+学生|がくせい|student|n
+p: a student in a black Meiji school uniform and cap carrying books under one arm
+s: 兄は大学の[学生]です。= My older brother is a university student.
+s: この学校の[学生]は多いです。= This school has a lot of students.
+# bod
+頭|あたま|head|n
+n: 頭がいい means smart.
+p: a woman holding a hand to the side of her head, thinking, close view of the head and shoulders
+s: [頭]が痛いです。= My head hurts.
+s: 山田さんは[頭]がいいです。= Yamada is smart.
+顔|かお|face|n
+p: a close portrait of a calm young woman's face, front view
+s: 朝、[顔]を洗います。= I wash my face in the morning.
+s: 赤ちゃんの[顔]は丸いです。= The baby's face is round.
+目|め|eye|n
+p: a close view of a pair of bright dark eyes looking out between two folding fans
+s: [目]が痛いです。= My eyes hurt.
+s: あの犬は[目]が大きいです。= That dog has big eyes.
+口|くち|mouth|n
+p: a boy with his mouth wide open, about to eat a rice ball
+s: [口]を開けてください。= Please open your mouth.
+s: 猫の[口]は小さいです。= A cat's mouth is small.
+鼻|はな|nose|n
+p: an elephant with a long raised trunk, in side view
+s: 象は[鼻]が長いです。= Elephants have long noses.
+s: 寒いから、[鼻]が赤いです。= My nose is red because it's cold.
+歯|は|tooth, teeth|n
+p: a smiling boy brushing his teeth with a wooden toothbrush, a cup in his other hand
+s: 寝る前に[歯]を磨きます。= I brush my teeth before bed.
+s: きのうから[歯]が痛いです。= My tooth has hurt since yesterday.
+おなか|おなか|stomach, belly|n
+n: おなかがすく means to get hungry.
+p: a round-bellied man laughing and patting his full stomach with both hands
+s: [おなか]がすきました。= I'm hungry.
+s: [おなか]が痛いから、休みます。= My stomach hurts, so I'm staying home.
+足|あし|foot, leg|n
+p: a pair of bare feet stepping into wooden geta sandals on a stone step
+s: [足]が痛いから、歩きたくないです。= My feet hurt, so I don't want to walk.
+s: 兄は[足]が長いです。= My older brother has long legs.
+病気|びょうき|illness, sick|n
+p: a man lying ill in a futon with a folded cloth on his forehead, a small kettle beside him
+s: 妹は[病気]です。= My younger sister is sick.
+s: [病気]の人がたくさんいます。= There are many sick people.
+薬|くすり|medicine|n
+n: You drink medicine in Japanese: 薬を飲む.
+p: a wooden medicine chest with little drawers, a paper packet and a small bowl of medicine in front
+s: この[薬]を飲んでください。= Please take this medicine.
+s: [薬]は食事の後で飲みます。= You take the medicine after a meal.
+服|ふく|clothes|n
+p: neatly folded kimono and sashes stacked on an open wooden chest
+s: 新しい[服]を買いました。= I bought new clothes.
+s: この[服]はとてもきれいです。= These clothes are very pretty.
+靴|くつ|shoes|n
+p: a pair of polished brown leather lace-up shoes on a stone step
+s: ここで[靴]を脱いでください。= Please take off your shoes here.
+s: この[靴]は少し大きいです。= These shoes are a little big.
+帽子|ぼうし|hat, cap|n
+p: a straw boater hat and a bowler hat hanging on wooden pegs
+s: 夏は[帽子]をかぶります。= I wear a hat in summer.
+s: その白い[帽子]はいくらですか。= How much is that white hat?
+眼鏡|めがね|glasses|n
+p: a pair of round wire glasses lying on a folded indigo cloth
+s: 父は[眼鏡]をかけています。= My father wears glasses.
+s: 私の[眼鏡]はどこですか。= Where are my glasses?
+傘|かさ|umbrella|n
+p: a red oil-paper umbrella standing open on wet stones in light rain
+s: 雨だから、[傘]を持っていきます。= It's raining, so I'm taking an umbrella.
+s: 電車に[傘]を忘れました。= I left my umbrella on the train.
+シャツ|シャツ|shirt|n
+p: a white collared shirt drying on a bamboo pole in the breeze
+s: 白い[シャツ]を着ています。= I'm wearing a white shirt.
+s: この[シャツ]は安かったです。= This shirt was cheap.
+かばん|かばん|bag|n
+p: an old brown leather satchel with brass buckles, standing upright
+s: [かばん]に本が三冊あります。= There are three books in the bag.
+s: 重い[かばん]ですね。= That's a heavy bag, isn't it?
+お金|おかね|money|n
+p: a small heap of old gold and silver coins beside an open cloth purse
+s: [お金]がありません。= I don't have any money.
+s: 銀行で[お金]を出します。= I take out money at the bank.
+手|て|hand|n
+p: @p18
+s: [手]を洗ってください。= Please wash your hands.
+s: 母の[手]は温かいです。= My mother's hands are warm.
+耳|みみ|ear|n
+p: @p86
+s: うさぎは[耳]が長いです。= Rabbits have long ears.
+s: 祖父は[耳]がよくないです。= My grandfather's hearing isn't good.
+# fod
+ご飯|ごはん|cooked rice, meal|n
+p: @p41
+s: 毎朝[ご飯]を食べます。= I eat rice every morning.
+s: 一緒に[ご飯]を食べませんか。= Would you like to have a meal together?
+パン|パン|bread|n
+p: a round loaf of crusty bread and two bread rolls on a wooden board
+s: 朝は[パン]とコーヒーです。= In the morning I have bread and coffee.
+s: 駅の前に[パン]の店があります。= There's a bread shop in front of the station.
+卵|たまご|egg|n
+p: a small basket of brown eggs on straw, one egg beside it
+s: 冷蔵庫に[卵]がありますか。= Are there any eggs in the fridge?
+s: [卵]を二つ使います。= You use two eggs.
+肉|にく|meat|n
+p: thin slices of marbled beef arranged on a blue and white plate with green onion
+s: [肉]と魚とどちらが好きですか。= Which do you like better, meat or fish?
+s: スーパーで[肉]を買いました。= I bought meat at the supermarket.
+魚|さかな|fish|n
+p: @p44
+s: 川に[魚]がいます。= There are fish in the river.
+s: [魚]の料理が好きです。= I like fish dishes.
+野菜|やさい|vegetables|n
+p: a daikon radish, carrots, an eggplant and a cabbage in a shallow bamboo basket
+s: [野菜]をたくさん食べてください。= Please eat a lot of vegetables.
+s: 庭で[野菜]を作っています。= I'm growing vegetables in the garden.
+果物|くだもの|fruit|n
+p: a footed bowl piled with grapes, pears, a peach and persimmons
+s: [果物]の中で、何が一番好きですか。= Of all fruit, what do you like best?
+s: 食事の後で[果物]を食べます。= I eat fruit after meals.
+りんご|りんご|apple|n
+p: two red apples, one with a leaf, on a plain wooden tray
+s: [りんご]を三つください。= Three apples, please.
+s: この[りんご]は甘いです。= This apple is sweet.
+お茶|おちゃ|tea|n
+p: a cast-iron teapot and a steaming cup of green tea on a small tray
+s: 温かい[お茶]を飲みます。= I drink hot tea.
+s: [お茶]はいかがですか。= Would you like some tea?
+コーヒー|コーヒー|coffee|n
+p: a white porcelain cup of black coffee with steam rising, a saucer and a silver spoon
+s: [コーヒー]に砂糖を入れます。= I put sugar in my coffee.
+s: 喫茶店で[コーヒー]を飲みました。= I drank coffee at a café.
+牛乳|ぎゅうにゅう|milk|n
+p: an old glass milk bottle and a full glass of milk on a wooden table
+s: 毎朝[牛乳]を飲みます。= I drink milk every morning.
+s: 猫が[牛乳]を飲んでいます。= The cat is drinking milk.
+お酒|おさけ|alcohol, sake|n
+p: a ceramic sake flask with two small cups on a lacquer tray
+s: 父は[お酒]が好きです。= My father likes to drink.
+s: 私は[お酒]を飲みません。= I don't drink alcohol.
+料理|りょうり|cooking, dish|n
+p: a woman with tied-back sleeves stirring a pot over a clay stove, steam rising
+s: 母は[料理]が上手です。= My mother is good at cooking.
+s: 日本の[料理]はおいしいです。= Japanese food is delicious.
+お弁当|おべんとう|boxed lunch|n
+p: an open lacquered lunch box with rice, grilled fish, rolled egg and pickles in neat sections
+s: 公園で[お弁当]を食べました。= I ate a boxed lunch in the park.
+s: 毎朝[お弁当]を作ります。= I make a boxed lunch every morning.
+お菓子|おかし|sweets, snacks|n
+p: delicate Japanese sweets shaped like flowers and leaves on a small dish
+s: [お菓子]を食べてもいいですか。= May I eat some sweets?
+s: 祖母に[お菓子]をもらいました。= I got sweets from my grandmother.
+砂糖|さとう|sugar|n
+p: a small lidded jar of white sugar with a wooden scoop, a few sugar cubes beside it
+s: [砂糖]をください。= Sugar, please.
+s: この料理に[砂糖]を使いました。= I used sugar in this dish.
+朝ご飯|あさごはん|breakfast|n
+p: a Japanese breakfast on a tray by a window at sunrise: rice, miso soup, grilled fish
+s: [朝ご飯]は何時ですか。= What time is breakfast?
+s: 今日は[朝ご飯]を食べませんでした。= I didn't eat breakfast today.
+昼ご飯|ひるごはん|lunch|n
+p: two workers in straw hats sitting on a grassy bank at noon eating rice balls
+s: 十二時に[昼ご飯]を食べます。= I eat lunch at twelve.
+s: [昼ご飯]はそばでした。= Lunch was soba.
+晩ご飯|ばんごはん|dinner|n
+p: a hot pot steaming on a low table at night under a paper lamp, bowls set around it
+s: [晩ご飯]の後でテレビを見ます。= I watch TV after dinner.
+s: 今日の[晩ご飯]は魚です。= Tonight's dinner is fish.
+水|みず|water|n
+p: clear water being poured from a pitcher into a glass
+s: [水]をください。= Water, please.
+s: 暑いから、[水]をたくさん飲みます。= It's hot, so I drink a lot of water.
+# hom
+家|いえ|house, home|n
+n: Also read うち, especially for your own home.
+p: a traditional wooden house with a tiled roof and a small front gate
+s: 私の[家]は駅から近いです。= My house is close to the station.
+s: 六時に[家]へ帰ります。= I go home at six.
+部屋|へや|room|n
+p: a quiet tatami room with sliding paper doors, a low table and a hanging scroll with a painted bird
+s: この[部屋]は広いです。= This room is big.
+s: 弟の[部屋]はきれいじゃないです。= My younger brother's room isn't clean.
+ドア|ドア|door|n
+p: a green wooden Western-style door with a brass handle, slightly ajar
+s: [ドア]を閉めてください。= Please close the door.
+s: [ドア]の前に犬がいます。= There's a dog in front of the door.
+窓|まど|window|n
+p: an open window with wooden shutters looking out on a cherry branch and distant hills
+s: [窓]を開けてもいいですか。= May I open the window?
+s: [窓]から海が見えます。= You can see the ocean from the window.
+机|つくえ|desk|n
+p: a wooden writing desk with a lamp, an inkwell and an open notebook with blank pages
+s: 本は[机]の上にあります。= The book is on the desk.
+s: この[机]は父が作りました。= My father made this desk.
+いす|いす|chair|n
+p: a simple bentwood wooden chair, three-quarter view
+s: この[いす]に座ってください。= Please sit on this chair.
+s: 部屋に[いす]が四つあります。= There are four chairs in the room.
+電気|でんき|electricity, light|n
+n: 電気をつける is to turn on the light.
+p: a glass electric light bulb hanging from a cord, glowing warmly in a dark room
+s: [電気]を消してください。= Please turn off the light.
+s: 部屋の[電気]がついています。= The light in the room is on.
+テレビ|テレビ|TV|n
+p: a small wooden 1950s television set with two antenna rods, the screen showing a faint mountain
+s: 毎晩[テレビ]を見ます。= I watch TV every night.
+s: この[テレビ]は古いです。= This TV is old.
+冷蔵庫|れいぞうこ|refrigerator|n
+p: a rounded pale-green 1950s refrigerator with its door open, showing milk, eggs and vegetables
+s: [冷蔵庫]に牛乳があります。= There's milk in the refrigerator.
+s: 大きい[冷蔵庫]がほしいです。= I want a big refrigerator.
+お風呂|おふろ|bath|n
+n: You enter a bath in Japanese: お風呂に入る.
+p: a round wooden bathtub full of steaming water, with a small pail and folded towel
+s: 毎晩[お風呂]に入ります。= I take a bath every night.
+s: [お風呂]は熱いです。= The bath is hot.
+トイレ|トイレ|toilet, restroom|n
+p: a clean small washroom with a white porcelain toilet and a wooden stool with a potted plant
+s: [トイレ]はどこですか。= Where is the restroom?
+s: [トイレ]は二階にあります。= The restroom is on the second floor.
+台所|だいどころ|kitchen|n
+p: an old Japanese kitchen with a clay stove, hanging pots and a wooden counter
+s: 母は[台所]にいます。= My mother is in the kitchen.
+s: [台所]で料理をします。= I cook in the kitchen.
+庭|にわ|garden, yard|n
+p: a small Japanese garden with a stone lantern, a pond and a trimmed pine
+s: [庭]に花がたくさんあります。= There are many flowers in the garden.
+s: 犬が[庭]で遊んでいます。= The dog is playing in the yard.
+階段|かいだん|stairs|n
+p: a wooden staircase with drawers built into its side, climbing to an upper floor
+s: [階段]で三階へ行きます。= I take the stairs to the third floor.
+s: [階段]は右にあります。= The stairs are on the right.
+かぎ|かぎ|key|n
+p: an old iron key on a red cord beside a padlock
+s: [かぎ]はどこですか。= Where is the key?
+s: ドアの[かぎ]を忘れました。= I forgot the door key.
+電話|でんわ|telephone, call|n
+n: 電話をかける and 電話する both mean to make a call.
+p: a black candlestick-style antique telephone on a small table
+s: [電話]で話します。= We'll talk by phone.
+s: きのう母に[電話]をかけました。= I called my mother yesterday.
+写真|しゃしん|photo|n
+n: 写真を撮る is to take a photo.
+p: an old folding bellows camera on a tripod, with one small framed portrait leaning beside it
+s: これは家族の[写真]です。= This is a photo of my family.
+s: [写真]を見せてください。= Please show me the photo.
+箱|はこ|box|n
+p: a wooden box tied with a flat blue cord, lid slightly lifted
+s: この[箱]は軽いです。= This box is light.
+s: [箱]の中に何がありますか。= What's in the box?
+皿|さら|plate, dish|n
+p: a stack of blue and white porcelain plates, one propped upright to show a painted wave
+s: [皿]を洗います。= I wash the dishes.
+s: 白い[皿]を五枚買いました。= I bought five white plates.
+はし|はし|chopsticks|n
+n: 橋 (bridge) is also はし, but the pitch is different.
+p: a pair of red lacquered chopsticks resting on a small ceramic rest
+s: [はし]で食べます。= I eat with chopsticks.
+s: [はし]を使うのは難しいですか。= Is it hard to use chopsticks?
+# plc
+店|みせ|store, shop|n
+p: a small shop front with an indigo noren curtain and goods laid out on wooden stands, no writing
+s: この[店]は安いです。= This store is cheap.
+s: あの[店]で傘を買いました。= I bought an umbrella at that shop.
+病院|びょういん|hospital|n
+p: a white two-storey early 20th century hospital building with a nurse at the entrance
+s: [病院]で薬をもらいました。= I got medicine at the hospital.
+s: [病院]は九時からです。= The hospital opens at nine.
+郵便局|ゆうびんきょく|post office|n
+p: a red cylindrical Japanese post box in front of a small wooden post office, a letter carrier with a satchel
+s: [郵便局]で切手を買います。= I buy stamps at the post office.
+s: [郵便局]は銀行の隣です。= The post office is next to the bank.
+公園|こうえん|park|n
+p: a park with a curved path, a wooden bench under cherry trees and a pond
+s: [公園]を散歩します。= I take a walk in the park.
+s: この[公園]は静かですね。= This park is quiet, isn't it?
+レストラン|レストラン|restaurant|n
+p: a restaurant table with a white cloth, plates, a small lamp, and a waiter in an apron holding a tray
+s: 駅の近くの[レストラン]で食べました。= We ate at a restaurant near the station.
+s: この[レストラン]は高いです。= This restaurant is expensive.
+喫茶店|きっさてん|café|n
+p: an old wood-panelled café interior with a counter, a siphon coffee maker and one customer reading
+s: [喫茶店]で友達に会います。= I'm meeting a friend at a café.
+s: 静かな[喫茶店]が好きです。= I like quiet cafés.
+デパート|デパート|department store|n
+p: a grand multi-storey 1920s department store building with awnings and shoppers in kimono outside, no writing
+s: [デパート]で靴を買いました。= I bought shoes at a department store.
+s: 日曜日の[デパート]は人が多いです。= The department store is crowded on Sundays.
+スーパー|スーパー|supermarket|n
+p: shelves of vegetables and tins in a grocery, a woman with a basket choosing cabbages, no writing
+s: [スーパー]で牛乳を買います。= I'll buy milk at the supermarket.
+s: この[スーパー]は十時までです。= This supermarket is open until ten.
+ホテル|ホテル|hotel|n
+p: a Western-style grand hotel by a lake at dusk with lit windows
+s: 海の近くの[ホテル]がいいです。= I'd like a hotel near the ocean.
+s: [ホテル]の部屋は広かったです。= The hotel room was big.
+映画館|えいがかん|movie theater|n
+p: people seated in rows in a dark theatre facing a glowing screen with a mountain scene
+s: [映画館]の前で待っています。= I'm waiting in front of the movie theater.
+s: 友達と[映画館]へ行きました。= I went to the movie theater with a friend.
+交番|こうばん|police box|n
+n: A small neighborhood police post. A good place to ask for directions.
+p: a tiny police box on a street corner with a red lamp, a policeman in a dark Meiji uniform outside
+s: [交番]で道を聞きました。= I asked for directions at the police box.
+s: 駅の前に[交番]があります。= There's a police box in front of the station.
+駅|えき|station|n
+p: a country railway station platform with a wooden roof and a waiting steam train
+s: [駅]まで歩きます。= I walk to the station.
+s: 次の[駅]で降りてください。= Please get off at the next station.
+町|まち|town|n
+p: a view over the tiled rooftops of a small Japanese town with a river and hills behind
+s: この[町]は静かです。= This town is quiet.
+s: 小さい[町]に住んでいます。= I live in a small town.
+建物|たてもの|building|n
+p: a red brick Western-style building with arched windows and a clock tower without numerals
+s: あの高い[建物]は何ですか。= What is that tall building?
+s: この[建物]は古いです。= This building is old.
+図書館|としょかん|library|n
+p: tall library shelves full of books with a ladder, a reader at a table below
+s: [図書館]で勉強します。= I study at the library.
+s: [図書館]の本を借りました。= I borrowed a library book.
+学校|がっこう|school|n
+p: a wooden Japanese schoolhouse with a flagpole and pupils arriving
+s: [学校]は八時半からです。= School starts at eight thirty.
+s: 弟はバスで[学校]へ行きます。= My younger brother goes to school by bus.
+銀行|ぎんこう|bank|n
+p: a solid stone bank building with columns and heavy bronze doors
+s: [銀行]は三時までです。= The bank is open until three.
+s: 父は[銀行]で働いています。= My father works at a bank.
+国|くに|country|n
+n: お国はどちらですか is a polite way to ask where someone is from.
+p: an antique hand-painted map of the islands of Japan on a scroll, no writing
+s: お[国]はどちらですか。= What country are you from?
+s: いろいろな[国]へ行きたいです。= I want to go to all kinds of countries.
+入口|いりぐち|entrance|n
+p: a stone path leading in through a red shrine torii gate among cedar trees
+s: [入口]はあそこです。= The entrance is over there.
+s: 公園の[入口]で会いましょう。= Let's meet at the park entrance.
+出口|でぐち|exit|n
+p: people walking out of a dark stone tunnel archway into bright daylight
+s: [出口]はどちらですか。= Which way is the exit?
+s: 北の[出口]から出てください。= Please go out by the north exit.

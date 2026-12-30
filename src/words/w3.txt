@@ -1,0 +1,511 @@
+# vb1
+飲む|のむ|to drink|v5
+p: a man tipping back a bowl of tea with both hands, eyes closed
+s: 毎朝コーヒーを[飲みます]。= I drink coffee every morning.
+s: 水を[飲んで]ください。= Please drink some water.
+起きる|おきる|to get up, to wake up|v1
+p: a boy sitting up in his futon stretching both arms as sunlight comes in
+s: 毎朝六時に[起きます]。= I get up at six every morning.
+s: 今日は九時に[起きました]。= I got up at nine today.
+寝る|ねる|to sleep, to go to bed|v1
+p: a girl asleep in a futon under an indigo quilt, a small night lamp beside her
+s: 十一時に[寝ます]。= I go to bed at eleven.
+s: きのうは早く[寝ました]。= I went to bed early yesterday.
+作る|つくる|to make|v5
+p: hands folding a red paper crane, several finished paper cranes on the table
+s: 晩ご飯を[作ります]。= I'm going to make dinner.
+s: 母がケーキを[作りました]。= My mother made a cake.
+洗う|あらう|to wash|v5
+p: a woman washing vegetables in a wooden tub at a well
+s: 手を[洗って]ください。= Please wash your hands.
+s: 朝、顔を[洗います]。= I wash my face in the morning.
+着る|きる|to wear, to put on|v1
+n: For clothes on the upper or whole body. Use はく for shoes and pants.
+p: a young woman slipping her arms into the sleeves of a blue patterned kimono
+s: 赤い着物を[着ます]。= I'm going to wear a red kimono.
+s: 白いシャツを[着て]います。= I'm wearing a white shirt.
+脱ぐ|ぬぐ|to take off (clothes, shoes)|v5
+p: a man sitting on a doorstep pulling off his straw sandals
+s: ここで靴を[脱いで]ください。= Please take off your shoes here.
+s: 暑いから、コートを[脱ぎました]。= It was hot, so I took off my coat.
+開ける|あける|to open|v1
+p: a woman sliding open a paper door to let in morning light
+s: 窓を[開けて]ください。= Please open the window.
+s: 朝、店を[開けます]。= I open the shop in the morning.
+閉める|しめる|to close|v1
+p: a man pushing two heavy wooden gate doors shut at dusk
+s: ドアを[閉めて]ください。= Please close the door.
+s: 寒いから、窓を[閉めました]。= It was cold, so I closed the window.
+つける|つける|to turn on|v1
+p: a woman lighting a paper lamp with a small taper, a warm glow spreading
+s: 電気を[つけて]ください。= Please turn on the light.
+s: テレビを[つけます]。= I'm going to turn on the TV.
+消す|けす|to turn off, to erase|v5
+p: a boy blowing out a candle, a curl of smoke rising in the dark
+s: 電気を[消して]ください。= Please turn off the light.
+s: 寝る前にテレビを[消します]。= I turn off the TV before bed.
+掃除する|そうじする|to clean|vs
+p: a woman in a headscarf sweeping a wooden veranda with a straw broom
+s: 部屋を[掃除します]。= I'm going to clean my room.
+s: 日曜日に家を[掃除しました]。= I cleaned the house on Sunday.
+洗濯する|せんたくする|to do laundry|vs
+p: a woman scrubbing clothes on a washboard in a wooden tub, a line of washing behind
+s: 週末に[洗濯します]。= I do laundry on the weekend.
+s: 服を[洗濯して]ください。= Please wash the clothes.
+住む|すむ|to live (in a place)|v5
+n: Use 〜に住んでいます to say where you live.
+p: a small house glowing at evening with a family seen through its open door
+s: 東京に[住んで]います。= I live in Tokyo.
+s: 海の近くに[住みたい]です。= I want to live near the ocean.
+使う|つかう|to use|v5
+p: a carpenter using a saw on a plank, other tools laid out beside him
+s: はしを[使います]。= I use chopsticks.
+s: このペンを[使って]もいいですか。= May I use this pen?
+買う|かう|to buy|v5
+p: a woman handing coins to a fruit seller across baskets of mandarins
+s: スーパーで肉を[買います]。= I'm going to buy meat at the supermarket.
+s: きのう新しい靴を[買いました]。= I bought new shoes yesterday.
+売る|うる|to sell|v5
+p: a street pedlar with goldfish bowls hanging from his shoulder pole calling to children
+s: この店は花を[売って]います。= This shop sells flowers.
+s: 古い車を[売りました]。= I sold my old car.
+切る|きる|to cut|v5
+p: a cook slicing a long radish with a square knife on a board
+s: 紙を[切ります]。= I'm going to cut the paper.
+s: 野菜を小さく[切って]ください。= Please cut the vegetables small.
+食べる|たべる|to eat|v1
+p: a person in an indigo kimono eating a bowl of rice with chopsticks at a low wooden table
+s: 毎朝パンを[食べます]。= I eat bread every morning.
+s: 何も[食べませんでした]。= I didn't eat anything.
+休む|やすむ|to rest, to take time off|v5
+p: @kp77
+s: 今日は学校を[休みます]。= I'm staying home from school today.
+s: 少し[休みましょう]。= Let's rest a little.
+# vb2
+する|する|to do|vsi
+p: a boy juggling three cloth balls while balancing on one foot
+s: 日曜日にテニスを[します]。= I play tennis on Sundays.
+s: 宿題を[しました]。= I did my homework.
+ある|ある|to exist, to have (things)|v5r
+n: For things and plants. Use いる for people and animals.
+p: a single vase standing on an otherwise empty wooden shelf
+s: 机の上に本が[あります]。= There's a book on the desk.
+s: 時間が[ありません]。= I don't have time.
+いる|いる|to exist, to be (people, animals)|v1
+n: For people and animals. Use ある for things.
+p: a frog sitting on a lotus leaf in a pond
+s: 庭に猫が[います]。= There's a cat in the garden.
+s: 兄が二人[います]。= I have two older brothers.
+帰る|かえる|to go home, to return|v5
+p: a man with a lantern walking up to the lit door of his house at dusk
+s: 六時に家へ[帰ります]。= I go home at six.
+s: もう国へ[帰りました]。= He already went back to his country.
+歩く|あるく|to walk|v5
+p: a pilgrim with a staff walking along a long mossy path
+s: 駅まで[歩きます]。= I walk to the station.
+s: 公園を[歩いて]います。= I'm walking in the park.
+走る|はしる|to run|v5
+p: @p92
+s: 毎朝公園を[走ります]。= I run in the park every morning.
+s: ここで[走って]はいけません。= You must not run here.
+乗る|のる|to get on, to ride|v5
+n: Takes に: 電車に乗る.
+p: a boy climbing the step of a train carriage, holding the brass rail
+s: 駅でバスに[乗ります]。= I get on the bus at the station.
+s: 電車に[乗って]、京都へ行きました。= I took the train to Kyoto.
+降りる|おりる|to get off|v1
+p: a woman with a parcel stepping down from a train carriage onto a platform
+s: 次の駅で[降ります]。= I get off at the next station.
+s: ここでバスを[降りて]ください。= Please get off the bus here.
+座る|すわる|to sit|v5
+p: a man sitting on a cushion with legs crossed before an open garden view
+s: ここに[座って]もいいですか。= May I sit here?
+s: いすに[座りました]。= I sat on the chair.
+立つ|たつ|to stand|v5
+p: a tall heron and a boy imitating it, both standing on one leg at the water's edge
+s: [立って]ください。= Please stand up.
+s: 駅の前に[立って]います。= I'm standing in front of the station.
+待つ|まつ|to wait|v5
+p: a woman waiting under a willow tree by a bridge, looking down the road
+s: 少し[待って]ください。= Please wait a moment.
+s: 駅で一時間[待ちました]。= I waited at the station for an hour.
+着く|つく|to arrive|v5
+p: a ferry boat touching the pier as travellers pick up their bundles
+s: 電車は九時に[着きます]。= The train arrives at nine.
+s: 今、駅に[着きました]。= I just arrived at the station.
+泳ぐ|およぐ|to swim|v5
+p: a man swimming through blue waves, one arm raised
+s: 夏は海で[泳ぎます]。= I swim in the ocean in summer.
+s: 今日は[泳ぎたくない]です。= I don't want to swim today.
+遊ぶ|あそぶ|to play, to hang out|v5
+p: three children playing tag around a big tree
+s: 子どもが公園で[遊んで]います。= Children are playing in the park.
+s: 週末に友達と[遊びます]。= I hang out with my friends on weekends.
+働く|はたらく|to work|v5
+p: farmers planting rice seedlings in a flooded field in a row
+s: 銀行で[働いて]います。= I work at a bank.
+s: 今日は八時まで[働きます]。= I'm working until eight today.
+会う|あう|to meet|v5
+n: Takes に or と: 友達に会う.
+p: two old friends bowing to each other on a bridge, delighted
+s: 駅で友達に[会います]。= I'm meeting a friend at the station.
+s: きのう先生に[会いました]。= I met my teacher yesterday.
+行く|いく|to go|v5k
+p: a traveller seen from behind setting off along a road towards Mount Fuji
+s: 明日、京都へ[行きます]。= I'm going to Kyoto tomorrow.
+s: 海へ[行きたい]です。= I want to go to the ocean.
+来る|くる|to come|vk
+p: a smiling woman walking towards the viewer along a path, waving one hand
+s: 友達が家に[来ます]。= A friend is coming to my house.
+s: 日本へ[来ました]。= I came to Japan.
+入る|はいる|to enter, to go in|v5
+n: Takes に: 部屋に入る.
+p: a customer ducking under an indigo shop curtain, half inside
+s: この店に[入りましょう]。= Let's go into this shop.
+s: 毎晩お風呂に[入ります]。= I take a bath every night.
+出る|でる|to leave, to go out|v1
+p: a bird flying out of the open door of a bamboo cage
+s: 八時に家を[出ます]。= I leave the house at eight.
+s: 部屋から[出て]ください。= Please leave the room.
+# vb3
+言う|いう|to say|v5
+p: a man cupping his hands to his mouth and calling across a valley
+s: もう一度[言って]ください。= Please say it once more.
+s: 先生は何と[言いました]か。= What did the teacher say?
+勉強する|べんきょうする|to study|vs
+p: a student studying late at a low desk piled with books, a lamp beside him
+s: 毎晩日本語を[勉強します]。= I study Japanese every night.
+s: 図書館で[勉強して]います。= I'm studying at the library.
+教える|おしえる|to teach, to tell|v1
+p: a grandmother showing a girl how to thread a needle
+s: 兄は英語を[教えて]います。= My older brother teaches English.
+s: 名前を[教えて]ください。= Please tell me your name.
+習う|ならう|to learn (from a teacher)|v5
+p: a child learning the koto from a teacher sitting beside her
+s: ピアノを[習って]います。= I'm learning the piano.
+s: 先生に漢字を[習いました]。= I learned kanji from my teacher.
+覚える|おぼえる|to memorize, to learn|v1
+p: a girl with eyes closed counting on her fingers beside a row of picture cards showing flowers
+s: 毎日言葉を十個[覚えます]。= I learn ten words every day.
+s: この漢字を[覚えて]ください。= Please memorize this kanji.
+忘れる|わすれる|to forget|v1
+p: a man walking away while his umbrella leans forgotten on a park bench
+s: 宿題を[忘れました]。= I forgot my homework.
+s: 名前を[忘れないで]ください。= Please don't forget my name.
+知る|しる|to know, to find out|v5
+n: Use 知っています for "I know," but 知りません for "I don't know."
+p: an owl on a stack of old books, looking wise
+s: あの人を[知って]いますか。= Do you know that person?
+s: 電話番号を[知りません]。= I don't know the phone number.
+あげる|あげる|to give|v1
+p: a girl holding out a small wrapped present with both hands to a boy
+s: 妹に本を[あげました]。= I gave my younger sister a book.
+s: 友達にプレゼントを[あげます]。= I'm going to give my friend a present.
+もらう|もらう|to receive, to get|v5
+p: a boy happily hugging a large wrapped box he has just been given by his grandfather
+s: 父に時計を[もらいました]。= I got a watch from my father.
+s: 駅で地図を[もらいます]。= I'll get a map at the station.
+貸す|かす|to lend|v5
+p: a woman passing her umbrella to a neighbour at a gate in the rain
+s: 辞書を[貸して]ください。= Please lend me your dictionary.
+s: 友達にお金を[貸しました]。= I lent my friend some money.
+借りる|かりる|to borrow|v1
+p: a boy receiving a book from a librarian across a tall wooden counter
+s: 図書館で本を[借ります]。= I borrow books from the library.
+s: 兄に車を[借りました]。= I borrowed a car from my older brother.
+撮る|とる|to take (a photo)|v5
+p: a photographer under a dark cloth behind a wooden tripod camera, one hand raised
+s: 写真を[撮って]もいいですか。= May I take a photo?
+s: 海で写真を[撮りました]。= I took photos at the ocean.
+始まる|はじまる|to begin, to start|v5
+n: Something starts by itself. When you start something, it's 始める.
+p: a theatre curtain in broad stripes just being pulled open, footlights glowing
+s: 授業は九時に[始まります]。= Class starts at nine.
+s: 映画がもう[始まりました]。= The movie has already started.
+終わる|おわる|to end, to finish|v5
+p: a theatre curtain closing while an actor bows and flowers land on the stage
+s: 仕事は五時に[終わります]。= Work ends at five.
+s: 宿題が[終わりました]。= I finished my homework.
+見る|みる|to see, to watch, to look|v1
+p: a boy looking through a brass telescope at the moon
+s: 毎晩テレビを[見ます]。= I watch TV every night.
+s: この写真を[見て]ください。= Please look at this photo.
+聞く|きく|to listen, to hear, to ask|v5
+p: a woman listening with her eyes closed to a gramophone with a big horn
+s: 毎日音楽を[聞きます]。= I listen to music every day.
+s: 先生に[聞いて]ください。= Please ask the teacher.
+話す|はなす|to speak, to talk|v5
+p: two women chatting happily over a garden fence
+s: 日本語を[話します]。= I speak Japanese.
+s: 友達と電話で[話しました]。= I talked with a friend on the phone.
+読む|よむ|to read|v5
+p: a boy lying on his stomach on tatami reading an open picture book with no text
+s: 寝る前に本を[読みます]。= I read a book before bed.
+s: この手紙を[読んで]ください。= Please read this letter.
+書く|かく|to write|v5
+p: a hand with a brush writing on a paper scroll, only loose abstract ink strokes
+s: ここに名前を[書いて]ください。= Please write your name here.
+s: 友達に手紙を[書きます]。= I'm going to write a letter to a friend.
+分かる|わかる|to understand|v5
+n: Takes が: 日本語が分かる.
+p: a girl looking up from a wooden puzzle box she has just opened, face lit with delight
+s: 日本語が少し[分かります]。= I understand a little Japanese.
+s: この言葉が[分かりません]。= I don't understand this word.
+# ad1
+新しい|あたらしい|new|i
+p: a bright new pair of wooden sandals with red straps in an open box
+s: [新しい]靴を買いました。= I bought new shoes.
+s: この建物は[新しい]です。= This building is new.
+古い|ふるい|old (things)|i
+n: For things, not people.
+p: a weathered cracked teapot mended with gold lines, on a worn board
+s: [古い]写真を見ました。= I looked at old photos.
+s: この時計はとても[古い]です。= This clock is very old.
+いい|いい|good|ii
+n: Other forms come from よい: よくない, よかった.
+p: a hand giving a round red stamp of approval shaped like a cherry blossom on a sheet of paper
+s: 今日は天気が[いい]です。= The weather is good today.
+s: これは[いい]本ですね。= This is a good book, isn't it?
+悪い|わるい|bad|i
+p: a sly fox stealing a fish from a basket at night
+s: 今日は天気が[悪い]です。= The weather is bad today.
+s: たばこは体に[悪い]です。= Smoking is bad for you.
+安い|やすい|cheap|i
+p: a cheerful market stall heaped with vegetables, a seller holding up one single small coin
+s: この店は[安い]です。= This store is cheap.
+s: [安い]かばんを買いました。= I bought a cheap bag.
+短い|みじかい|short (length)|i
+p: a very short stub of a candle beside a very short pencil
+s: 髪が[短い]です。= My hair is short.
+s: [短い]手紙を書きました。= I wrote a short letter.
+重い|おもい|heavy|i
+p: a man straining to lift a huge stone, face red
+s: このかばんは[重い]です。= This bag is heavy.
+s: [重い]箱を持ちました。= I carried a heavy box.
+明るい|あかるい|bright|i
+p: a room flooded with sunlight from a wide window, dust glowing
+s: この部屋は[明るい]です。= This room is bright.
+s: 外はまだ[明るい]です。= It's still light outside.
+暗い|くらい|dark|i
+p: a dark forest path at night with one tiny lantern far away
+s: もう外は[暗い]です。= It's already dark outside.
+s: [暗い]道を歩きました。= I walked down a dark road.
+赤い|あかい|red|i
+p: one bright red maple leaf floating on dark water
+s: [赤い]花が好きです。= I like red flowers.
+s: りんごは[赤い]です。= Apples are red.
+青い|あおい|blue|i
+n: Also used for some green things, like traffic lights.
+p: a deep blue morning glory with a blue butterfly on it
+s: 空が[青い]です。= The sky is blue.
+s: [青い]シャツを着ています。= I'm wearing a blue shirt.
+早い|はやい|early|i
+n: 速い sounds the same and means fast.
+p: a fisherman setting out in his boat before dawn, the sky just turning pale
+s: 父は朝が[早い]です。= My father gets up early.
+s: まだ時間が[早い]です。= It's still early.
+遠い|とおい|far|i
+p: a tiny distant pagoda on a far ridge seen across a wide misty valley
+s: 学校は家から[遠い]です。= The school is far from my house.
+s: [遠い]国へ行きたいです。= I want to go to a faraway country.
+きれい|きれい|pretty, clean|na
+n: Ends in い but is a な-adjective: きれいな花.
+p: a peony in full bloom in a spotless white vase, a polished table reflecting it
+s: この花は[きれい]ですね。= This flower is pretty, isn't it?
+s: 部屋が[きれい]になりました。= The room got clean.
+静か|しずか|quiet|na
+p: a still moonlit pond with one heron, perfectly calm
+s: 図書館は[静か]です。= The library is quiet.
+s: [静か]な町に住みたいです。= I want to live in a quiet town.
+大きい|おおきい|big|i
+p: a huge whale beside a very small fishing boat
+s: あの犬は[大きい]です。= That dog is big.
+s: [大きい]かばんがほしいです。= I want a big bag.
+小さい|ちいさい|small|i
+p: a tiny mouse sitting beside one large rice ball
+s: この部屋は[小さい]です。= This room is small.
+s: [小さい]猫がいます。= There's a little cat.
+高い|たかい|high, tall, expensive|i
+p: a very tall five-storey pagoda with two tiny people looking up at it
+s: あの山は[高い]です。= That mountain is high.
+s: このレストランは[高い]です。= This restaurant is expensive.
+長い|ながい|long|i
+p: a very long paper dragon kite streaming across the sky
+s: 髪が[長い]です。= My hair is long.
+s: [長い]橋を渡りました。= I crossed a long bridge.
+白い|しろい|white|i
+p: a white rabbit in fresh snow under a white camellia
+s: [白い]犬がいます。= There's a white dog.
+s: 雪は[白い]です。= Snow is white.
+# ad2
+おいしい|おいしい|delicious|i
+p: a woman tasting a dumpling with her eyes closed, one hand on her cheek in delight
+s: このパンは[おいしい]です。= This bread is delicious.
+s: [おいしい]魚を食べました。= I ate some delicious fish.
+甘い|あまい|sweet|i
+p: a honeycomb dripping golden honey into a dish, two bees nearby
+s: このお菓子は[甘い]です。= These sweets are sweet.
+s: [甘い]コーヒーが好きです。= I like sweet coffee.
+辛い|からい|spicy, hot|i
+p: a man with a red face fanning his open mouth, a bowl with red chili peppers before him
+s: この料理は[辛い]です。= This dish is spicy.
+s: [辛い]カレーを食べました。= I ate a spicy curry.
+暑い|あつい|hot (weather)|i
+n: 熱い sounds the same and is for hot things you touch.
+p: a man in a thin summer robe fanning himself under a fierce sun, sweat on his brow
+s: 今日は[暑い]ですね。= It's hot today, isn't it?
+s: [暑い]から、水を飲みます。= It's hot, so I'll drink some water.
+寒い|さむい|cold (weather)|i
+p: a woman hunched in a thick padded coat and scarf in blowing snow, breath white
+s: 冬は[寒い]です。= Winter is cold.
+s: [寒い]から、窓を閉めてください。= It's cold, so please close the window.
+暖かい|あたたかい|warm|i
+p: two people warming their hands at a charcoal brazier, a kettle steaming on it
+s: 今日は[暖かい]です。= It's warm today.
+s: [暖かい]部屋で寝ました。= I slept in a warm room.
+涼しい|すずしい|cool, refreshing|i
+p: a woman resting on a veranda by a stream in a light breeze, a paper fan in hand, bamboo swaying
+s: 秋は[涼しい]です。= Autumn is cool.
+s: [涼しい]風が入ります。= A cool breeze is coming in.
+冷たい|つめたい|cold (to the touch)|i
+p: a block of clear ice in a bucket with a chilled melon and drops of water
+s: この水は[冷たい]です。= This water is cold.
+s: [冷たい]お茶をください。= Some cold tea, please.
+楽しい|たのしい|fun, enjoyable|i
+p: people dancing in a circle at a summer festival under paper lanterns
+s: 旅行は[楽しい]です。= Traveling is fun.
+s: 日本語の授業は[楽しい]です。= Japanese class is fun.
+忙しい|いそがしい|busy|i
+p: a waiter rushing with stacked trays in both hands, papers flying around him
+s: 今週はとても[忙しい]です。= I'm very busy this week.
+s: 父はいつも[忙しい]です。= My father is always busy.
+難しい|むずかしい|difficult|i
+p: a man frowning over an enormous tangled knot of rope
+s: 漢字は[難しい]です。= Kanji is difficult.
+s: [難しい]テストでした。= It was a difficult test.
+痛い|いたい|painful, sore|i
+p: a boy sitting down and rubbing a bandaged knee, a tear in his eye
+s: 頭が[痛い]です。= My head hurts.
+s: 歯が[痛い]から、歯医者に行きます。= My tooth hurts, so I'm going to the dentist.
+かわいい|かわいい|cute|i
+p: three round fluffy puppies tumbling out of a straw basket
+s: この犬は[かわいい]です。= This dog is cute.
+s: [かわいい]帽子ですね。= That's a cute hat.
+好き|すき|to like, favorite|na
+n: Takes が: 猫が好きです.
+p: a girl hugging a large contented cat, a small heart-shaped leaf drifting above
+s: 私は魚が[好き]です。= I like fish.
+s: [好き]な食べ物は何ですか。= What is your favorite food?
+嫌い|きらい|to dislike, to hate|na
+n: Quite strong. 好きじゃないです is softer.
+p: a boy turning his head away with folded arms from a plate of green peppers
+s: 弟は野菜が[嫌い]です。= My younger brother hates vegetables.
+s: [嫌い]な食べ物はありますか。= Is there any food you dislike?
+大丈夫|だいじょうぶ|all right, OK|na
+p: a man helping up a child who has slipped, both smiling with relief
+s: もう[大丈夫]です。= I'm all right now.
+s: 水曜日は[大丈夫]ですか。= Is Wednesday OK?
+暇|ひま|free, not busy|na
+p: a man lying on his back on a riverbank with a straw in his mouth, watching clouds
+s: 明日は[暇]ですか。= Are you free tomorrow?
+s: [暇]な時、本を読みます。= I read when I have free time.
+面白い|おもしろい|interesting, funny|i
+p: two men laughing loudly at a storyteller waving a fan on a cushion
+s: この本は[面白い]です。= This book is interesting.
+s: [面白い]映画を見ました。= I watched an interesting movie.
+上手|じょうず|good at, skillful|na
+n: Takes が, and is for other people, not yourself.
+p: a painter finishing a magnificent painting of a crane while onlookers admire it
+s: 姉は歌が[上手]です。= My older sister is good at singing.
+s: 日本語が[上手]ですね。= Your Japanese is good.
+元気|げんき|well, energetic|na
+p: a boy leaping high in the air with both arms up in a sunny field
+s: お[元気]ですか。= How are you?
+s: 祖母はとても[元気]です。= My grandmother is very well.
+# adv
+おはようございます|おはようございます|good morning|exp
+n: With friends and family, just おはよう.
+p: two neighbours bowing to each other over their brooms as the sun rises
+s: 先生、[おはようございます]。= Good morning, teacher.
+s: [おはようございます]。今日は寒いですね。= Good morning. It's cold today, isn't it?
+こんにちは|こんにちは|hello, good afternoon|exp
+n: The last は is said "wa."
+p: a man lifting his straw hat in greeting to a woman on a sunny road
+s: [こんにちは]。お元気ですか。= Hello. How are you?
+s: みなさん、[こんにちは]。= Hello, everyone.
+こんばんは|こんばんは|good evening|exp
+n: The last は is said "wa."
+p: a man holding a paper lantern bowing to a neighbour at her door in the evening
+s: [こんばんは]。寒いですね。= Good evening. It's cold, isn't it?
+s: 田中さん、[こんばんは]。= Good evening, Tanaka.
+ありがとうございます|ありがとうございます|thank you|exp
+n: For something already done, ありがとうございました.
+p: a girl bowing deeply with thanks to an old man who has handed her a dropped purse
+s: 本を[ありがとうございます]。= Thank you for the book.
+s: 先生、[ありがとうございます]。= Thank you, teacher.
+すみません|すみません|excuse me, I'm sorry|exp
+p: an embarrassed man scratching his head and bowing after bumping into a woman whose oranges have rolled away
+s: [すみません]、駅はどこですか。= Excuse me, where is the station?
+s: 遅くなって、[すみません]。= I'm sorry I'm late.
+お願いします|おねがいします|please|exp
+n: Asks for a thing or a favor.
+p: a young man bowing low with both hands on the tatami before an elder
+s: コーヒーを[お願いします]。= A coffee, please.
+s: 掃除を[お願いします]。= Please do the cleaning.
+はい|はい|yes|exp
+p: a smiling girl nodding, one hand raised
+s: [はい]、学生です。= Yes, I'm a student.
+s: [はい]、分かりました。= Yes, I understand.
+いいえ|いいえ|no|exp
+p: a man politely refusing, one hand waving side to side in front of his face
+s: [いいえ]、学生じゃありません。= No, I'm not a student.
+s: [いいえ]、まだです。= No, not yet.
+とても|とても|very|adv
+p: =adv
+s: この花は[とても]きれいです。= This flower is very pretty.
+s: 今日は[とても]暑いです。= It's very hot today.
+少し|すこし|a little|adv
+p: a single small spoonful of tea leaves on a wide empty tray
+s: 日本語を[少し]話します。= I speak a little Japanese.
+s: 塩を[少し]入れてください。= Please add a little salt.
+たくさん|たくさん|a lot, many|adv
+p: a farmer standing proudly beside an enormous mountain of pumpkins
+s: 本が[たくさん]あります。= There are a lot of books.
+s: きのう[たくさん]食べました。= I ate a lot yesterday.
+もう|もう|already|adv
+p: =adv
+s: 宿題は[もう]しました。= I've already done my homework.
+s: 電車は[もう]行きました。= The train has already left.
+まだ|まだ|still, not yet|adv
+p: =adv
+s: 弟は[まだ]寝ています。= My younger brother is still asleep.
+s: 昼ご飯を[まだ]食べていません。= I haven't eaten lunch yet.
+いつも|いつも|always|adv
+p: =adv
+s: [いつも]七時に起きます。= I always get up at seven.
+s: 母は[いつも]忙しいです。= My mother is always busy.
+よく|よく|often, well|adv
+p: =adv
+s: [よく]映画を見ます。= I often watch movies.
+s: きのうは[よく]寝ました。= I slept well yesterday.
+時々|ときどき|sometimes|adv
+p: =adv
+s: [時々]公園を走ります。= I sometimes run in the park.
+s: 父は[時々]料理をします。= My father sometimes cooks.
+一緒に|いっしょに|together|adv
+p: two children sharing one straw cape in the rain, walking side by side
+s: [一緒に]帰りましょう。= Let's go home together.
+s: 友達と[一緒に]勉強します。= I study together with a friend.
+ちょっと|ちょっと|a little, a moment|adv
+n: More casual than 少し. Also a soft way to say no: ちょっと…
+p: =adv
+s: [ちょっと]待ってください。= Please wait a moment.
+s: 今日は[ちょっと]寒いです。= It's a little cold today.
+全部|ぜんぶ|all, everything|adv
+p: a boy proudly showing an empty rice bowl, every other dish on the table empty too
+s: 宿題は[全部]終わりました。= All my homework is done.
+s: お菓子を[全部]食べました。= I ate all the sweets.
+でも|でも|but, however|conj
+p: =adv
+s: 日本語は難しいです。[でも]、面白いです。= Japanese is difficult. But it's interesting.
+s: 寒いです。[でも]、天気はいいです。= It's cold. But the weather is nice.

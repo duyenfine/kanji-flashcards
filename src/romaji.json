@@ -1,0 +1,912 @@
+[
+[
+"00 AはBです",
+"わたしは学生です。",
+"Watashi wa gakusei desu."
+],
+[
+"00 AはBです",
+"あの人は先生です。",
+"Ano hito wa sensei desu."
+],
+[
+"00 AはBです",
+"今日は日曜日です。",
+"Kyō wa nichiyōbi desu."
+],
+[
+"01 〜じゃありません",
+"これはまぐろじゃありません。",
+"Kore wa maguro ja arimasen."
+],
+[
+"01 〜じゃありません",
+"わたしは先生じゃありません。",
+"Watashi wa sensei ja arimasen."
+],
+[
+"01 〜じゃありません",
+"今日は休みではありません。",
+"Kyō wa yasumi de wa arimasen."
+],
+[
+"02 〜か",
+"すみません、お寺はどこですか。",
+"Sumimasen, otera wa doko desu ka."
+],
+[
+"02 〜か",
+"あれは富士山ですか。",
+"Are wa Fujisan desu ka."
+],
+[
+"02 〜か",
+"コーヒーを飲みますか。",
+"Kōhī o nomimasu ka."
+],
+[
+"03 AのB",
+"これはわたしのかさです。",
+"Kore wa watashi no kasa desu."
+],
+[
+"03 AのB",
+"日本語の先生はやさしいです。",
+"Nihongo no sensei wa yasashii desu."
+],
+[
+"03 AのB",
+"あれはだれの車ですか。",
+"Are wa dare no kuruma desu ka."
+],
+[
+"04 〜も",
+"わたしもお茶を飲みます。",
+"Watashi mo ocha o nomimasu."
+],
+[
+"04 〜も",
+"山田さんは学生です。田中さんも学生です。",
+"Yamada-san wa gakusei desu. Tanaka-san mo gakusei desu."
+],
+[
+"04 〜も",
+"肉は食べません。魚も食べません。",
+"Niku wa tabemasen. Sakana mo tabemasen."
+],
+[
+"05 これ・この",
+"このお皿はいくらですか。",
+"Kono osara wa ikura desu ka."
+],
+[
+"05 これ・この",
+"それは何ですか。",
+"Sore wa nan desu ka."
+],
+[
+"05 これ・この",
+"あの山は高いですね。",
+"Ano yama wa takai desu ne."
+],
+[
+"05 これ・この",
+"あなたのかさはどれですか。",
+"Anata no kasa wa dore desu ka."
+],
+[
+"06 何・だれ・どこ・いつ",
+"あれは何ですか。",
+"Are wa nan desu ka."
+],
+[
+"06 何・だれ・どこ・いつ",
+"トイレはどこですか。",
+"Toire wa doko desu ka."
+],
+[
+"06 何・だれ・どこ・いつ",
+"いつ日本へ来ましたか。",
+"Itsu Nihon e kimashita ka."
+],
+[
+"06 何・だれ・どこ・いつ",
+"だれが来ますか。",
+"Dare ga kimasu ka."
+],
+[
+"07 〜ね・〜よ",
+"きれいな花ですね。",
+"Kirei na hana desu ne."
+],
+[
+"07 〜ね・〜よ",
+"この店のすしはおいしいですよ。",
+"Kono mise no sushi wa oishii desu yo."
+],
+[
+"07 〜ね・〜よ",
+"今日は暑いですね。",
+"Kyō wa atsui desu ne."
+],
+[
+"08 〜を",
+"やさいを買います。",
+"Yasai o kaimasu."
+],
+[
+"08 〜を",
+"毎晩テレビを見ます。",
+"Maiban terebi o mimasu."
+],
+[
+"08 〜を",
+"手紙を書きました。",
+"Tegami o kakimashita."
+],
+[
+"09 〜に (time)",
+"毎朝六時に起きます。",
+"Maiasa rokuji ni okimasu."
+],
+[
+"09 〜に (time)",
+"日曜日に友だちと会います。",
+"Nichiyōbi ni tomodachi to aimasu."
+],
+[
+"09 〜に (time)",
+"三月に日本へ行きます。",
+"Sangatsu ni Nihon e ikimasu."
+],
+[
+"10 〜へ・〜に",
+"あした京都へ行きます。",
+"Ashita Kyōto e ikimasu."
+],
+[
+"10 〜へ・〜に",
+"何時にうちに帰りますか。",
+"Nanji ni uchi ni kaerimasu ka."
+],
+[
+"10 〜へ・〜に",
+"去年日本へ来ました。",
+"Kyonen Nihon e kimashita."
+],
+[
+"11 〜で",
+"はしでそばを食べます。",
+"Hashi de soba o tabemasu."
+],
+[
+"11 〜で",
+"図書館で本を読みます。",
+"Toshokan de hon o yomimasu."
+],
+[
+"11 〜で",
+"バスで学校へ行きます。",
+"Basu de gakkō e ikimasu."
+],
+[
+"12 〜と",
+"母と川のそばを歩きます。",
+"Haha to kawa no soba o arukimasu."
+],
+[
+"12 〜と",
+"りんごとみかんを買いました。",
+"Ringo to mikan o kaimashita."
+],
+[
+"12 〜と",
+"友だちと映画を見ました。",
+"Tomodachi to eiga o mimashita."
+],
+[
+"13 〜や〜など",
+"みかんやりんごなどを買いました。",
+"Mikan ya ringo nado o kaimashita."
+],
+[
+"13 〜や〜など",
+"かばんの中に本やノートがあります。",
+"Kaban no naka ni hon ya nōto ga arimasu."
+],
+[
+"13 〜や〜など",
+"デパートでくつやかばんなどを買いました。",
+"Depāto de kutsu ya kaban nado o kaimashita."
+],
+[
+"14 〜から〜まで",
+"九時から五時まで働きます。",
+"Kuji kara goji made hatarakimasu."
+],
+[
+"14 〜から〜まで",
+"東京から大阪まで新幹線で行きます。",
+"Tōkyō kara Ōsaka made shinkansen de ikimasu."
+],
+[
+"14 〜から〜まで",
+"夏休みは七月からです。",
+"Natsuyasumi wa shichigatsu kara desu."
+],
+[
+"15 〜があります・います",
+"庭にねこがいます。",
+"Niwa ni neko ga imasu."
+],
+[
+"15 〜があります・います",
+"つくえの上に本があります。",
+"Tsukue no ue ni hon ga arimasu."
+],
+[
+"15 〜があります・います",
+"日曜日は時間があります。",
+"Nichiyōbi wa jikan ga arimasu."
+],
+[
+"16 〜つ・〜人・〜本",
+"かきを三つ買いました。",
+"Kaki o mittsu kaimashita."
+],
+[
+"16 〜つ・〜人・〜本",
+"教室に学生が五人います。",
+"Kyōshitsu ni gakusei ga gonin imasu."
+],
+[
+"16 〜つ・〜人・〜本",
+"ビールを二本ください。",
+"Bīru o nihon kudasai."
+],
+[
+"17 〜ます・〜ません",
+"毎日日本語を勉強します。",
+"Mainichi Nihongo o benkyō shimasu."
+],
+[
+"17 〜ます・〜ません",
+"わたしはお酒を飲みません。",
+"Watashi wa osake o nomimasen."
+],
+[
+"17 〜ます・〜ません",
+"あした山に登ります。",
+"Ashita yama ni noborimasu."
+],
+[
+"18 〜ました・〜ませんでした",
+"きのう魚をたくさんとりました。",
+"Kinō sakana o takusan torimashita."
+],
+[
+"18 〜ました・〜ませんでした",
+"けさは何も食べませんでした。",
+"Kesa wa nani mo tabemasen deshita."
+],
+[
+"18 〜ました・〜ませんでした",
+"先週京都へ行きました。",
+"Senshū Kyōto e ikimashita."
+],
+[
+"19 〜ましょう",
+"さあ、食べましょう。",
+"Sā, tabemashō."
+],
+[
+"19 〜ましょう",
+"まどを開けましょうか。",
+"Mado o akemashō ka."
+],
+[
+"19 〜ましょう",
+"いっしょに帰りましょう。",
+"Issho ni kaerimashō."
+],
+[
+"20 〜ませんか",
+"いっしょにお祭りに行きませんか。",
+"Issho ni omatsuri ni ikimasen ka."
+],
+[
+"20 〜ませんか",
+"お茶を飲みませんか。",
+"Ocha o nomimasen ka."
+],
+[
+"20 〜ませんか",
+"日曜日に映画を見ませんか。",
+"Nichiyōbi ni eiga o mimasen ka."
+],
+[
+"21 〜たい",
+"あたたかいそばが食べたいです。",
+"Atatakai soba ga tabetai desu."
+],
+[
+"21 〜たい",
+"いつか富士山に登りたいです。",
+"Itsuka Fujisan ni noboritai desu."
+],
+[
+"21 〜たい",
+"今日は何もしたくないです。",
+"Kyō wa nani mo shitakunai desu."
+],
+[
+"22 〜がほしい",
+"あの赤いたこがほしいです。",
+"Ano akai tako ga hoshii desu."
+],
+[
+"22 〜がほしい",
+"わたしは時間がほしいです。",
+"Watashi wa jikan ga hoshii desu."
+],
+[
+"22 〜がほしい",
+"誕生日に何がほしいですか。",
+"Tanjōbi ni nani ga hoshii desu ka."
+],
+[
+"23 〜に行きます",
+"山へ月を見に行きます。",
+"Yama e tsuki o mi ni ikimasu."
+],
+[
+"23 〜に行きます",
+"デパートへくつを買いに行きました。",
+"Depāto e kutsu o kai ni ikimashita."
+],
+[
+"23 〜に行きます",
+"友だちが遊びに来ました。",
+"Tomodachi ga asobi ni kimashita."
+],
+[
+"24 〜をください",
+"この団子を二つください。",
+"Kono dango o futatsu kudasai."
+],
+[
+"24 〜をください",
+"すみません、お水をください。",
+"Sumimasen, omizu o kudasai."
+],
+[
+"24 〜をください",
+"それをください。",
+"Sore o kudasai."
+],
+[
+"25 〜て、〜",
+"朝起きて、顔を洗います。",
+"Asa okite, kao o araimasu."
+],
+[
+"25 〜て、〜",
+"駅まで歩いて、バスに乗りました。",
+"Eki made aruite, basu ni norimashita."
+],
+[
+"25 〜て、〜",
+"うちへ帰って、晩ごはんを食べました。",
+"Uchi e kaette, bangohan o tabemashita."
+],
+[
+"26 〜てください",
+"ちょっと待ってください。",
+"Chotto matte kudasai."
+],
+[
+"26 〜てください",
+"ここに名前を書いてください。",
+"Koko ni namae o kaite kudasai."
+],
+[
+"26 〜てください",
+"もう一度言ってください。",
+"Mō ichido itte kudasai."
+],
+[
+"27 〜ないでください",
+"この木に登らないでください。",
+"Kono ki ni noboranaide kudasai."
+],
+[
+"27 〜ないでください",
+"危ないですから、入らないでください。",
+"Abunai desu kara, hairanaide kudasai."
+],
+[
+"27 〜ないでください",
+"ここで写真をとらないでください。",
+"Koko de shashin o toranaide kudasai."
+],
+[
+"28 〜ています",
+"今、雨が降っています。",
+"Ima, ame ga futte imasu."
+],
+[
+"28 〜ています",
+"父は新聞を読んでいます。",
+"Chichi wa shinbun o yonde imasu."
+],
+[
+"28 〜ています",
+"姉は大阪に住んでいます。",
+"Ane wa Ōsaka ni sunde imasu."
+],
+[
+"29 〜てもいいです",
+"ここに座ってもいいですか。",
+"Koko ni suwatte mo ii desu ka."
+],
+[
+"29 〜てもいいです",
+"このペンを使ってもいいですか。",
+"Kono pen o tsukatte mo ii desu ka."
+],
+[
+"29 〜てもいいです",
+"もう帰ってもいいですよ。",
+"Mō kaette mo ii desu yo."
+],
+[
+"30 〜てはいけません",
+"ここで泳いではいけません。",
+"Koko de oyoide wa ikemasen."
+],
+[
+"30 〜てはいけません",
+"試験の時、辞書を見てはいけません。",
+"Shiken no toki, jisho o mite wa ikemasen."
+],
+[
+"30 〜てはいけません",
+"ここに車を止めてはいけません。",
+"Koko ni kuruma o tomete wa ikemasen."
+],
+[
+"31 〜てから",
+"手を洗ってから、ごはんを食べます。",
+"Te o aratte kara, gohan o tabemasu."
+],
+[
+"31 〜てから",
+"宿題をしてから、テレビを見ます。",
+"Shukudai o shite kara, terebi o mimasu."
+],
+[
+"31 〜てから",
+"日本に来てから、すしが好きになりました。",
+"Nihon ni kite kara, sushi ga suki ni narimashita."
+],
+[
+"32 もう・まだ",
+"もう晩ごはんを食べましたか。",
+"Mō bangohan o tabemashita ka."
+],
+[
+"32 もう・まだ",
+"いいえ、まだ食べていません。",
+"Iie, mada tabete imasen."
+],
+[
+"32 もう・まだ",
+"宿題はもう終わりました。",
+"Shukudai wa mō owarimashita."
+],
+[
+"33 〜だ",
+"あれはさぎだよ。",
+"Are wa sagi da yo."
+],
+[
+"33 〜だ",
+"きのうは雨だった。",
+"Kinō wa ame datta."
+],
+[
+"33 〜だ",
+"あしたは休みじゃない。",
+"Ashita wa yasumi ja nai."
+],
+[
+"34 〜ない",
+"ねこは魚を食べない。",
+"Neko wa sakana o tabenai."
+],
+[
+"34 〜ない",
+"あしたは学校に行かない。",
+"Ashita wa gakkō ni ikanai."
+],
+[
+"34 〜ない",
+"今日は時間がない。",
+"Kyō wa jikan ga nai."
+],
+[
+"35 〜た",
+"きのう大きい魚をつった。",
+"Kinō ōkii sakana o tsutta."
+],
+[
+"35 〜た",
+"友だちに手紙を書いた。",
+"Tomodachi ni tegami o kaita."
+],
+[
+"35 〜た",
+"もう薬を飲んだ。",
+"Mō kusuri o nonda."
+],
+[
+"36 〜なければなりません",
+"雨が降る前に、帰らなければなりません。",
+"Ame ga furu mae ni, kaeranakereba narimasen."
+],
+[
+"36 〜なければなりません",
+"あしたは六時に起きなければなりません。",
+"Ashita wa rokuji ni okinakereba narimasen."
+],
+[
+"36 〜なければなりません",
+"毎日薬を飲まなければなりません。",
+"Mainichi kusuri o nomanakereba narimasen."
+],
+[
+"37 〜たり〜たりします",
+"海で泳いだり、魚をつったりしました。",
+"Umi de oyoidari, sakana o tsuttari shimashita."
+],
+[
+"37 〜たり〜たりします",
+"休みの日は、本を読んだり、音楽を聞いたりします。",
+"Yasumi no hi wa, hon o yondari, ongaku o kiitari shimasu."
+],
+[
+"37 〜たり〜たりします",
+"日曜日は掃除をしたり、洗濯をしたりします。",
+"Nichiyōbi wa sōji o shitari, sentaku o shitari shimasu."
+],
+[
+"38 〜前に",
+"寝る前に、歯をみがきます。",
+"Neru mae ni, ha o migakimasu."
+],
+[
+"38 〜前に",
+"食事の前に、手を洗います。",
+"Shokuji no mae ni, te o araimasu."
+],
+[
+"38 〜前に",
+"日本へ行く前に、日本語を勉強しました。",
+"Nihon e iku mae ni, Nihongo o benkyō shimashita."
+],
+[
+"39 〜た後で",
+"ごはんを食べた後で、散歩します。",
+"Gohan o tabeta ato de, sanpo shimasu."
+],
+[
+"39 〜た後で",
+"授業の後で、図書館へ行きます。",
+"Jugyō no ato de, toshokan e ikimasu."
+],
+[
+"39 〜た後で",
+"おふろに入った後で、寝ます。",
+"Ofuro ni haitta ato de, nemasu."
+],
+[
+"40 〜とき",
+"子どもの時、京都に住んでいました。",
+"Kodomo no toki, Kyōto ni sunde imashita."
+],
+[
+"40 〜とき",
+"さびしい時、母に電話をします。",
+"Sabishii toki, haha ni denwa o shimasu."
+],
+[
+"40 〜とき",
+"道がわからない時、人に聞きます。",
+"Michi ga wakaranai toki, hito ni kikimasu."
+],
+[
+"41 〜ながら",
+"音楽を聞きながら、勉強します。",
+"Ongaku o kikinagara, benkyō shimasu."
+],
+[
+"41 〜ながら",
+"歩きながら、電話で話さないでください。",
+"Arukinagara, denwa de hanasanaide kudasai."
+],
+[
+"41 〜ながら",
+"テレビを見ながら、ごはんを食べます。",
+"Terebi o minagara, gohan o tabemasu."
+],
+[
+"42 〜が好き・きらい",
+"わたしは魚が好きです。",
+"Watashi wa sakana ga suki desu."
+],
+[
+"42 〜が好き・きらい",
+"泳ぐのが好きです。",
+"Oyogu no ga suki desu."
+],
+[
+"42 〜が好き・きらい",
+"にんじんがきらいです。",
+"Ninjin ga kirai desu."
+],
+[
+"43 〜が上手・下手",
+"田中さんは字が上手です。",
+"Tanaka-san wa ji ga jōzu desu."
+],
+[
+"43 〜が上手・下手",
+"わたしは歌が下手です。",
+"Watashi wa uta ga heta desu."
+],
+[
+"43 〜が上手・下手",
+"母は料理が上手です。",
+"Haha wa ryōri ga jōzu desu."
+],
+[
+"44 〜ができます",
+"父は料理ができます。",
+"Chichi wa ryōri ga dekimasu."
+],
+[
+"44 〜ができます",
+"わたしは英語が少しできます。",
+"Watashi wa eigo ga sukoshi dekimasu."
+],
+[
+"44 〜ができます",
+"この部屋で料理ができますか。",
+"Kono heya de ryōri ga dekimasu ka."
+],
+[
+"45 〜い・〜くない",
+"この山はとても高いです。",
+"Kono yama wa totemo takai desu."
+],
+[
+"45 〜い・〜くない",
+"今日はあまり寒くないです。",
+"Kyō wa amari samukunai desu."
+],
+[
+"45 〜い・〜くない",
+"この本はよくないです。",
+"Kono hon wa yokunai desu."
+],
+[
+"46 〜な・〜じゃない",
+"ここは静かな町です。",
+"Koko wa shizuka na machi desu."
+],
+[
+"46 〜な・〜じゃない",
+"この部屋はきれいじゃないです。",
+"Kono heya wa kirei ja nai desu."
+],
+[
+"46 〜な・〜じゃない",
+"日曜日はひまです。",
+"Nichiyōbi wa hima desu."
+],
+[
+"47 〜かった・〜でした",
+"お祭りはとても楽しかったです。",
+"Omatsuri wa totemo tanoshikatta desu."
+],
+[
+"47 〜かった・〜でした",
+"きのうはひまでした。",
+"Kinō wa hima deshita."
+],
+[
+"47 〜かった・〜でした",
+"テストは難しくなかったです。",
+"Tesuto wa muzukashikunakatta desu."
+],
+[
+"48 〜くて・〜で",
+"この旅館は静かできれいです。",
+"Kono ryokan wa shizuka de kirei desu."
+],
+[
+"48 〜くて・〜で",
+"この店は安くておいしいです。",
+"Kono mise wa yasukute oishii desu."
+],
+[
+"48 〜くて・〜で",
+"兄は医者で、姉は先生です。",
+"Ani wa isha de, ane wa sensei desu."
+],
+[
+"49 〜くなる・〜になる",
+"秋になって、葉が赤くなりました。",
+"Aki ni natte, ha ga akaku narimashita."
+],
+[
+"49 〜くなる・〜になる",
+"弟は医者になりたいです。",
+"Otōto wa isha ni naritai desu."
+],
+[
+"49 〜くなる・〜になる",
+"きのうより元気になりました。",
+"Kinō yori genki ni narimashita."
+],
+[
+"50 〜く・〜に",
+"ねこが静かに歩いています。",
+"Neko ga shizuka ni aruite imasu."
+],
+[
+"50 〜く・〜に",
+"あしたは早く起きます。",
+"Ashita wa hayaku okimasu."
+],
+[
+"50 〜く・〜に",
+"字をきれいに書いてください。",
+"Ji o kirei ni kaite kudasai."
+],
+[
+"51 AはBより〜",
+"富士山はあの山より高いです。",
+"Fujisan wa ano yama yori takai desu."
+],
+[
+"51 AはBより〜",
+"今日はきのうより寒いです。",
+"Kyō wa kinō yori samui desu."
+],
+[
+"51 AはBより〜",
+"電車はバスより速いです。",
+"Densha wa basu yori hayai desu."
+],
+[
+"52 どちらが・〜のほうが",
+"犬とねことどちらが好きですか。",
+"Inu to neko to dochira ga suki desu ka."
+],
+[
+"52 どちらが・〜のほうが",
+"犬のほうが好きです。",
+"Inu no hō ga suki desu."
+],
+[
+"52 どちらが・〜のほうが",
+"バスより電車のほうが速いです。",
+"Basu yori densha no hō ga hayai desu."
+],
+[
+"53 〜で一番",
+"くだものの中で、ももが一番好きです。",
+"Kudamono no naka de, momo ga ichiban suki desu."
+],
+[
+"53 〜で一番",
+"日本で一番高い山は富士山です。",
+"Nihon de ichiban takai yama wa Fujisan desu."
+],
+[
+"53 〜で一番",
+"クラスでだれが一番背が高いですか。",
+"Kurasu de dare ga ichiban se ga takai desu ka."
+],
+[
+"54 〜から",
+"寒いですから、窓を閉めます。",
+"Samui desu kara, mado o shimemasu."
+],
+[
+"54 〜から",
+"時間がありませんから、タクシーで行きましょう。",
+"Jikan ga arimasen kara, takushī de ikimashō."
+],
+[
+"54 〜から",
+"あした試験があるから、今夜は勉強します。",
+"Ashita shiken ga aru kara, kon'ya wa benkyō shimasu."
+],
+[
+"55 〜が、〜",
+"この店は小さいですが、おいしいです。",
+"Kono mise wa chiisai desu ga, oishii desu."
+],
+[
+"55 〜が、〜",
+"日本語は難しいですが、おもしろいです。",
+"Nihongo wa muzukashii desu ga, omoshiroi desu."
+],
+[
+"55 〜が、〜",
+"すみませんが、駅はどこですか。",
+"Sumimasen ga, eki wa doko desu ka."
+],
+[
+"56 あまり・ぜんぜん〜ない",
+"この本はあまりおもしろくないです。",
+"Kono hon wa amari omoshirokunai desu."
+],
+[
+"56 あまり・ぜんぜん〜ない",
+"フランス語はぜんぜんわかりません。",
+"Furansugo wa zenzen wakarimasen."
+],
+[
+"56 あまり・ぜんぜん〜ない",
+"きのうはあまり寝ませんでした。",
+"Kinō wa amari nemasen deshita."
+],
+[
+"57 何も・だれも〜ない",
+"海にはだれもいません。",
+"Umi ni wa dare mo imasen."
+],
+[
+"57 何も・だれも〜ない",
+"けさは何も食べませんでした。",
+"Kesa wa nani mo tabemasen deshita."
+],
+[
+"57 何も・だれも〜ない",
+"日曜日はどこへも行きませんでした。",
+"Nichiyōbi wa doko e mo ikimasen deshita."
+],
+[
+"58 〜でしょう",
+"あしたは雨でしょう。",
+"Ashita wa ame deshō."
+],
+[
+"58 〜でしょう",
+"山の上は寒いでしょう。",
+"Yama no ue wa samui deshō."
+],
+[
+"58 〜でしょう",
+"田中さんは来るでしょうか。",
+"Tanaka-san wa kuru deshō ka."
+],
+[
+"59 どうして・どう・どんな",
+"どうして空は青いですか。",
+"Dōshite sora wa aoi desu ka."
+],
+[
+"59 どうして・どう・どんな",
+"日本の生活はどうですか。",
+"Nihon no seikatsu wa dō desu ka."
+],
+[
+"59 どうして・どう・どんな",
+"どんな音楽が好きですか。",
+"Donna ongaku ga suki desu ka."
+]
+]

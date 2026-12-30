@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kanji radical cards</title>
+<link rel="artifact-thumbnail" href="thumb.png">
+<meta name="claude:search" content="A flash card study app for 101 kanji radicals (bushu). Each card shows the radical over a minimalist watercolour painting in the manner of Hokusai, composed from the radical's pictographic origin so the picture's forms follow its strokes, with the radical's brushstrokes and numbered stroke order laid over the picture; it flips to reveal the meaning, Japanese name, stroke count, how common it is among the jōyō kanji, example kanji and a note on how the pictograph became the radical. Learners take spaced-repetition review sessions (multiple-choice questions on meaning, radical, Japanese name, spotting the radical inside a kanji and listening, scheduled with an SM-2 algorithm, with streak, accuracy, a 7-day forecast and radicals that keep slipping, saved per person), filter from a menu by how common, theme (people and body, nature, animals, things and places, actions, numbers and colour), position in the kanji or stroke count, study only the cards still being learned, shuffle, toggle the stroke overlay and browse a gallery, like a deck of Japanese woodblock study cards.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Bushu">
+<meta name="theme-color" content="#e6e1d7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1a18" media="(prefers-color-scheme: dark)">
+<link rel="icon" id="fav" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg transform='rotate(-4 32 32)'%3E%3Crect x='6' y='6' width='52' height='52' rx='8' fill='%23b5402c'/%3E%3Ctext x='32' y='34' font-family='serif' font-weight='800' font-size='30' fill='%23f6efe4' text-anchor='middle' dominant-baseline='middle'%3E%E9%83%A8%3C/text%3E%3C/g%3E%3C/svg%3E">
+<link rel="apple-touch-icon" id="tch" href="">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<script>
+(()=>{const draw=(s,pad)=>{const c=document.createElement('canvas');c.width=c.height=s;const x=c.getContext('2d');if(pad){x.fillStyle='#e6e1d7';x.fillRect(0,0,s,s)}x.translate(s/2,s/2);x.rotate(-4*Math.PI/180);const w=s*(pad?.68:.86),r=w*.15;x.fillStyle='#b5402c';x.beginPath();if(x.roundRect)x.roundRect(-w/2,-w/2,w,w,r);else x.rect(-w/2,-w/2,w,w);x.fill();x.fillStyle='#f6efe4';x.font='800 '+Math.round(w*.56)+'px "Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif';x.textAlign='center';x.textBaseline='middle';x.fillText('部',0,w*.04);return c.toDataURL('image/png')};
+const go=()=>{try{document.getElementById('tch').href=draw(180,1);document.getElementById('fav').href=draw(64,0)}catch(e){}};
+go();if(document.fonts&&document.fonts.load)document.fonts.load('800 100px "Shippori Mincho B1"','部').then(go,go);})();
+</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e6e1d7,#1b1a18);--card:light-dark(#f4f0e8,#262420);--ink:light-dark(#23201c,#ebe5d9);--soft:light-dark(#6d665b,#a39b8d);--wash:light-dark(#d5ccba,#3e3a32);--line:light-dark(#cbc3b3,#3a3630);--shu:light-dark(#b5402c,#d0644e);--moss:light-dark(#6b7356,#9aa37f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .4 0 0 0 0 .33 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+.mc{font-family:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+button:focus-visible{outline:2px solid var(--shu);outline-offset:3px;border-radius:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.app{min-height:100%;box-sizing:border-box;display:flex;flex-direction:column;max-width:520px;margin:0 auto;padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+header{display:flex;align-items:center;gap:12px}
+.seal{width:40px;height:40px;flex:none;border-radius:6px;background:var(--shu);color:#f6efe4;display:grid;place-items:center;font-size:22px;font-weight:800;transform:rotate(-4deg)}
+h1{margin:0;font-size:32px;line-height:1.05;font-weight:700;flex:1;min-width:0}
+.cw{position:relative;flex:1;min-width:0}
+.colb{display:flex;align-items:center;gap:12px;width:100%;min-height:44px;text-align:left;color:inherit;padding:0;font-weight:inherit}
+.cttl{display:flex;flex-direction:column;min-width:0}
+.ct{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.ct svg{width:20px;height:20px;flex:none;fill:none;stroke:var(--soft);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-top:4px}
+.cmenu{left:0;right:auto;min-width:250px}
+.cmenu .vi{min-height:56px}
+.cmenu .vi small{display:block;font-size:12px;color:var(--soft);margin-top:1px}
+.vi .cs{width:32px;height:32px;flex:0 0 32px;border-radius:5px;background:var(--shu);color:#f6efe4;display:grid;place-items:center;font-size:18px;font-weight:800;transform:rotate(-4deg)}
+.vi .ck{visibility:hidden;stroke:var(--moss)}.vi[aria-checked=true] .ck{visibility:visible}
+h1 small{display:block;font:500 13px/1.3 "Zen Kaku Gothic New",sans-serif;color:var(--soft);margin-top:4px}
+.ib{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:none}
+@media(max-width:420px){header{gap:6px}.colb{gap:8px}h1{font-size:26px}h1 small{display:none}.seal{width:32px;height:32px;font-size:18px;margin-right:4px}.fbtn>svg:first-child{display:none}.fbtn{padding-left:16px}}
+.ib svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ib[aria-pressed=false]{opacity:.45}
+.rvp{display:flex;align-items:center;gap:7px;height:44px;padding:0 10px 0 14px;border-radius:22px;background:var(--ink);color:var(--bg);font-weight:700;font-size:15px;flex:none}
+.rvp svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.rvp em{font-style:normal;font-size:12px;font-weight:700;min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:var(--shu);color:#fff;display:grid;place-items:center}
+.rvp em:empty{display:none}
+.rvp:has(em:empty){padding-right:16px}
+.vw{position:relative;flex:none}
+.vmenu{position:absolute;right:0;top:calc(100% + 6px);z-index:4;min-width:220px;padding:6px;border-radius:16px;background:var(--card);border:1px solid var(--line);box-shadow:0 16px 40px -16px rgba(20,14,8,.5)}
+.vmenu[hidden]{display:none}
+.vi{display:flex;align-items:center;gap:12px;width:100%;min-height:46px;padding:0 10px;border-radius:10px;font-size:15px;text-align:left}
+@media (hover:hover) and (pointer:fine){.vi:hover{background:color-mix(in srgb,var(--ink) 7%,transparent)}}
+.vi>svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.vi span{flex:1}
+.sw2{width:38px;height:22px;border-radius:11px;background:var(--line);position:relative;flex:none}
+.sw2::after{content:"";position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:50%;background:var(--bg);transition:transform .2s}
+.vi[aria-checked=true] .sw2{background:var(--moss)}.vi[aria-checked=true] .sw2::after{transform:translateX(16px)}
+.gb{border:1px solid var(--line)}
+.fbar{display:flex;gap:8px;margin-top:12px}
+.fbtn{flex:1;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px 0 14px;border-radius:22px;border:1px solid var(--line);text-align:left}
+.fbtn svg,.lrn svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fbtn b{flex:1;font-weight:500;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fbtn em{font-style:normal;font-size:13px;color:var(--soft)}
+.fbtn.on{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.lrn{flex:none;display:flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);font-size:14px;color:var(--soft)}
+.lrn svg{display:none}
+.lrn[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lrn[aria-pressed=true] svg{display:block}
+</style>
+<div class="app">
+<header>
+  <div class="cw">
+    <h1 class="mc"><button class="colb" id="colb" aria-haspopup="true" aria-expanded="false" aria-controls="cmenu"><span class="seal mc" aria-hidden="true" id="seal">部</span><span class="cttl"><span class="ct"><span id="ctitle">Radicals</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><small id="csub">部首 · the building blocks of kanji</small></span></button></h1>
+    <div class="vmenu cmenu" id="cmenu" role="menu" aria-label="Collections" hidden>
+      <button class="vi" role="menuitemradio" data-col="r" aria-checked="true"><span class="cs mc" aria-hidden="true">部</span><span>Radicals<small>101 radicals · 部首</small></span><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>
+      <button class="vi" role="menuitemradio" data-col="k" aria-checked="false"><span class="cs mc" aria-hidden="true">漢</span><span>N5 Kanji<small>80 kanji · JLPT N5</small></span><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>
+    </div>
+  </div>
+  <button class="rvp" id="rvb"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="13" height="14" rx="2"/><path d="M7.5 3.5h11a2 2 0 0 1 2 2v12"/></svg>Review<em id="rvn"></em></button>
+  <div class="vw">
+    <button class="ib" id="vbtn" aria-haspopup="true" aria-expanded="false" aria-controls="vmenu" aria-label="View options"><svg viewBox="0 0 24 24"><circle cx="5.5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="18.5" cy="12" r="1.3"/></svg></button>
+    <div class="vmenu" id="vmenu" role="menu" hidden>
+      <button class="vi" id="strk" role="menuitemcheckbox" aria-checked="true"><svg viewBox="0 0 24 24"><path d="M4 20c3 0 4-1.5 4-3.5S9.5 13 11 13s3 1.5 3 3-1.5 3.5-4 4M11 13l8.5-8.5a1.6 1.6 0 0 1 2.3 2.3L13.3 15.3"/></svg><span>Brushstrokes</span><i class="sw2" aria-hidden="true"></i></button>
+      <button class="vi" id="pics" role="menuitemcheckbox" aria-checked="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M3.5 16l5-5 4 4 3-3 5 5"/><circle cx="15.5" cy="9" r="1.4"/></svg><span>Pictures</span><i class="sw2" aria-hidden="true"></i></button>
+      <button class="vi" id="shuf" role="menuitem"><svg viewBox="0 0 24 24"><path d="M4 7h3c4 0 6 10 10 10h3M4 17h3c1.6 0 2.8-1.5 3.9-3.3M13.1 10.3C14.2 8.5 15.4 7 17 7h3M18 4l3 3-3 3M18 14l3 3-3 3"/></svg><span id="shufl">Shuffle cards</span></button>
+    </div>
+  </div>
+</header>
+<div class="fbar">
+  <button class="ib gb" id="grid" title="Browse all" aria-label="Browse all"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg></button>
+  <button class="fbtn" id="fbtn" aria-haspopup="dialog" aria-controls="fm"><svg viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></svg><b id="flab">All radicals</b><em id="fcnt"></em><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+  <button class="lrn" id="lrn" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Still learning</button>
+</div>
+
+<style>
+.stage{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;padding:10px 0 10px}
+.card{position:relative;width:100%;flex:1 1 auto;height:auto;min-height:400px;max-height:760px;transition:transform .17s ease-in;cursor:pointer;touch-action:pan-y}
+.card.turn{transform:scaleX(.02)}
+.card .bk,.card.on .fr{display:none}.card.on .bk{display:flex}
+.card .bk{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}.card .bk::-webkit-scrollbar{display:none}
+.face{position:absolute;inset:0;background:var(--card);border-radius:22px 26px 20px 24px;box-shadow:0 1px 0 var(--line),0 18px 40px -22px rgba(40,30,20,.45);padding:22px;display:flex;flex-direction:column;overflow:hidden}
+.face::after{content:"";position:absolute;inset:8px;border:1px solid var(--line);border-radius:16px 20px 15px 18px;pointer-events:none}
+.card,.gr button{--card:#f3eee4;--ink:#23201c;--soft:#6b645a;--wash:#ddd4c3;--line:#d6cebf;--shu:#b5402c;color:var(--ink)}
+.art{position:relative;flex:1 1 0;min-height:120px;max-width:min(100%,380px);aspect-ratio:1;margin:-4px auto 0}
+.art img{display:block;width:100%;height:100%;object-fit:contain}
+.art img:not(.ov){-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(transparent,#000 6%,#000 94%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(transparent,#000 6%,#000 94%,transparent);mask-composite:intersect}
+.art .ov{position:absolute;inset:0;transition:opacity .25s}
+.nostroke .art .ov{opacity:0}
+.gl{text-align:center;font-size:clamp(72px,20vw,104px);line-height:1;font-weight:800;margin-top:2px}
+.vr{text-align:center;color:var(--soft);font-size:15px;margin-top:6px;min-height:24px}
+.hint{text-align:center;font-size:13px;color:var(--soft);margin-top:auto;padding-top:8px}
+.nopic .art{display:none}.nopic .gl{font-size:clamp(140px,40vw,190px);margin-top:auto}
+.stamp{position:absolute;top:22px;right:22px;width:40px;height:40px;border:2.5px solid var(--shu);color:var(--shu);border-radius:5px;display:grid;place-items:center;font:800 22px/1 "Shippori Mincho B1",serif;transform:rotate(8deg);opacity:.9}
+.top{display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:0 18px;align-items:start}
+.stamp~.top{padding-right:40px}
+.hl{display:flex;flex-direction:column;align-items:center;text-align:center;max-width:124px}
+.hr{min-width:0;padding-top:4px}
+.sg{font-size:72px;line-height:1;font-weight:800;flex:none}
+.mn{font-size:clamp(26px,7.5vw,34px);line-height:1.05;font-weight:700}
+.nm{color:var(--soft);font-size:14px;margin-top:8px;line-height:1.35}
+.nm .lb{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:1px}
+.nm .kn{color:var(--ink);font-size:17px}
+.rdg{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:12px;font-size:16px;line-height:1.35}
+.rdg .rlab{display:flex;align-items:center;gap:2px;margin-bottom:2px}
+.rdg .rlab .say{align-self:center;margin:-10px 0 -10px 2px}
+.rdg i{font:700 12px/1 "Zen Kaku Gothic New",sans-serif;font-style:normal;color:#fff;background:var(--c);border-radius:6px;padding:4px 6px 3px;letter-spacing:.02em;white-space:nowrap;flex:none}
+.rdg .rkn{font-size:17px;line-height:1.35}
+.rdg .rro{font-size:13px;opacity:.8;line-height:1.35}
+.it{white-space:nowrap}
+.rdg .kun{--c:#b5402c;color:#a33a27}.rdg .on{--c:#2c5578;color:#2c5578}
+.rdg>small{font-size:13px;color:var(--soft);margin-bottom:-6px}
+.say{display:none;width:40px;height:40px;margin:-9px -8px -9px -2px;align-self:flex-start;border-radius:50%;place-items:center;color:inherit;flex:none;vertical-align:middle}
+.tts .say{display:inline-grid}
+.say svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.say:active,.say.on{background:color-mix(in srgb,currentColor 14%,transparent)}
+.nm .kn+.say{color:var(--soft)}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.meta span{font-size:13px;padding:4px 10px;border-radius:12px;background:var(--wash)}
+.exs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px}
+.exs div{border-top:1px solid var(--line);padding-top:8px;text-align:center}
+.exs b{display:block;font:700 34px/1.1 "Shippori Mincho B1",serif}
+.exs span{font-size:13px;color:var(--soft)}
+.memo{display:flex;gap:12px;align-items:flex-start;margin-top:0;padding-top:16px}
+.pts{display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:10px}
+.pts .lb{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.chips{display:flex;flex-direction:column;align-items:center;gap:5px}
+.chip{display:inline-flex;align-items:center;gap:5px;min-height:32px;padding:2px 10px 2px 7px;border-radius:16px;background:var(--wash);font-size:13px;color:var(--ink);white-space:nowrap;max-width:124px;overflow:hidden;text-overflow:ellipsis}
+.chip b{font-size:19px;font-weight:700;line-height:1}
+.chip.rl{background:transparent;border:1px solid color-mix(in srgb,var(--shu) 50%,var(--line));color:var(--ink)}
+button.chip.rl:active{background:var(--wash)}
+.exs.kx{gap:6px}
+.exb{position:relative;display:flex;flex-direction:column;align-items:center;min-width:0;border-top:1px solid var(--line);padding:8px 2px 0;text-align:center;color:inherit;line-height:1.3}
+.exb b{font:700 26px/1.15 "Shippori Mincho B1",serif;white-space:nowrap}
+.exb .kk{font-size:13px;color:var(--ink);margin-top:2px}
+.exb .kr{font-size:12px;color:var(--soft);font-style:italic}
+.exb span{font-size:13px;color:var(--soft);overflow-wrap:anywhere}
+.exb .ks{display:none;position:absolute;top:6px;right:0;width:14px;height:14px;fill:none;stroke:var(--soft);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.7}
+.tts .exb .ks{display:block}
+.exb.on{background:color-mix(in srgb,var(--ink) 7%,transparent);border-radius:0 0 10px 10px}
+@media(max-width:420px){.exb b{font-size:23px}}
+.memo img{width:88px;height:88px;flex:none;border-radius:4px}
+@media(max-width:420px){.card .bk{padding:18px 18px 16px}.bk .sg{font-size:64px}.memo img{width:76px;height:76px}.exs{margin-top:12px}.meta{margin-top:12px}}
+.memo p{margin:0;font-size:16px;line-height:1.5}
+.empty{align-items:center;justify-content:center;text-align:center;gap:10px}
+.empty b{font:700 30px/1.1 "Shippori Mincho B1",serif}
+</style>
+<main class="stage">
+  <div class="card" id="card" role="button" tabindex="0" aria-label="Flash card, tap to turn"></div>
+</main>
+
+<style>
+.bar{height:3px;background:var(--line);border-radius:2px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--moss);transition:width .4s}
+.prog{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);margin:7px 2px 10px}
+.ctl{display:flex;justify-content:center;align-items:center;gap:14px}
+.nav{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line)}
+.tbtn{display:flex;align-items:center;justify-content:center;gap:8px;min-width:120px;height:52px;padding:0 20px;border-radius:26px;background:var(--ink);color:var(--bg);font-weight:700;font-size:16px}
+.tbtn svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.big{height:52px;border-radius:26px;font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center;gap:8px}
+.again{border:1.5px solid var(--ink)}
+.got{background:var(--ink);color:var(--bg)}
+.big kbd{font:500 12px "Zen Kaku Gothic New";opacity:.55}
+@media (hover:none){.big kbd{display:none}}
+</style>
+<footer>
+  <div class="bar"><i id="barI" style="width:0"></i></div>
+  <div class="prog"><span id="pos"></span><span id="kn"></span></div>
+  <div class="ctl">
+    <button class="nav" id="prev" aria-label="Previous card"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="tbtn" id="turn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.7M20 4v4.7h-4.7M20 12a8 8 0 0 1-13.7 5.6L4 15.3M4 20v-4.7h4.7"/></svg>Turn</button>
+    <button class="nav" id="next" aria-label="Next card"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</footer>
+</div>
+
+<style>
+.fm{position:fixed;inset:0;z-index:6;display:none;align-items:flex-end;justify-content:center;background:rgba(25,18,10,.38)}
+.fm.open{display:flex}
+.fp{width:100%;max-width:520px;max-height:min(86dvh,760px);overflow-y:auto;overscroll-behavior:contain;background:var(--bg);border-radius:24px 24px 0 0;padding:10px max(16px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));box-shadow:0 -12px 40px -18px rgba(30,20,10,.5)}
+@media(min-width:560px){.fm{align-items:center}.fp{border-radius:24px}}
+.fh{display:flex;align-items:center;justify-content:space-between;position:sticky;top:-10px;background:var(--bg);padding:6px 0 8px;z-index:1}
+.fh h2{margin:0;font-size:26px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;padding:0 14px;border-radius:12px;text-align:left;font-size:15px}
+.opt span{font-size:13px;color:var(--soft)}
+.opt[aria-pressed=true]{background:var(--ink);color:var(--bg)}.opt[aria-pressed=true] span{color:inherit;opacity:.7}
+.fm details{border-top:1px solid var(--line)}
+.fm summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 6px;cursor:pointer;font-weight:700;font-size:17px}
+.fm summary::-webkit-details-marker{display:none}
+.fm summary small{font-weight:400;font-size:13px;color:var(--soft);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fm summary i{width:7px;height:7px;border-radius:50%;background:var(--shu);flex:none;visibility:hidden}
+.fm summary.cur i{visibility:visible}
+.fm summary svg{width:18px;height:18px;flex:none;fill:none;stroke:var(--soft);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-left:auto;transition:transform .2s}
+.fm details[open] summary svg{transform:rotate(180deg)}
+.fm .sub{padding:0 0 12px}
+.fm .note{margin:0 6px 8px;font-size:13px;color:var(--soft);line-height:1.45}
+.fm .jp{font-family:"Shippori Mincho B1",serif;font-style:normal;color:var(--soft);margin:0 auto 0 4px}
+</style>
+<div class="fm" id="fm" role="dialog" aria-modal="true" aria-labelledby="fmt">
+  <div class="fp">
+    <div class="fh"><h2 class="mc" id="fmt">Filter cards</h2><button class="ib" id="fmx" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div id="fmb"></div>
+  </div>
+</div>
+
+<style>
+.sheet{position:fixed;inset:0;background:var(--bg);overflow-y:auto;display:none;z-index:5;padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+.sheet.open{display:block}
+.sh{display:flex;align-items:center;justify-content:space-between;max-width:900px;margin:0 auto 12px}
+.sh h2{margin:0;font-size:32px;line-height:1.05}
+.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:8px;max-width:900px;margin:0 auto}
+.gr button{position:relative;background:var(--card);border-radius:14px;padding:8px 6px 10px;text-align:center;border:1px solid var(--line);overflow:hidden}
+.gr img{display:block;width:100%;aspect-ratio:1;object-fit:cover;margin-bottom:6px}
+.gr b{display:inline-block;font:800 30px/1.1 "Shippori Mincho B1",serif;margin-right:6px;vertical-align:middle}
+.gr span{display:inline;vertical-align:middle}
+.gr span{font-size:13px;color:var(--soft);display:block;line-height:1.3}
+.gr i{position:absolute;top:8px;right:8px;width:10px;height:10px;border-radius:2px;background:var(--shu);transform:rotate(8deg)}
+.credit{max-width:900px;margin:4px auto 0;text-align:center;font-size:13px;color:var(--soft)}.credit a{color:inherit}
+.reset{display:block;margin:20px auto 0;color:var(--soft);font-size:14px;min-height:44px;padding:0 16px;text-decoration:underline}
+</style>
+<section class="sheet" id="sheet" aria-label="All radicals">
+  <div class="sh"><h2 class="mc">All radicals</h2><button class="ib" id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="gr" id="gr"></div>
+  <button class="reset" id="reset">Reset progress</button>
+  <p class="credit">Stroke shapes and stroke order from <a href="https://kanjivg.tagaini.net">KanjiVG</a> by Ulrich Apel, used under CC BY-SA 3.0.</p>
+</section>
+
+<style>
+.rv{position:fixed;inset:0;background:var(--bg);overflow-y:auto;display:none;z-index:5;overscroll-behavior:contain;padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+.rv.open{display:block}
+.rw{max-width:520px;margin:0 auto;min-height:100%;display:flex;flex-direction:column}
+.rh{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.rh h2{margin:0;font-size:32px;line-height:1.05;flex:1}
+.rh .pb{flex:1;height:4px;background:var(--line);border-radius:2px;overflow:hidden}
+.rh .pb i{display:block;height:100%;background:var(--moss);transition:width .35s}
+.rh .left{font-size:13px;color:var(--soft);min-width:52px;text-align:right}
+.paper{--card:#f3eee4;--ink:#23201c;--soft:#6b645a;--wash:#ddd4c3;--line:#d6cebf;--shu:#b5402c;--moss:#5f6a49;background:var(--card);color:var(--ink);border-radius:22px 26px 20px 24px;box-shadow:0 1px 0 var(--line),0 18px 40px -22px rgba(40,30,20,.45);position:relative}
+.hero{padding:22px 20px 20px;text-align:center}
+.hero .row{display:flex;justify-content:center;gap:28px}
+.hero .row div b{display:block;font:800 52px/1 "Shippori Mincho B1",serif}
+.hero .row div span{font-size:13px;color:var(--soft)}
+.hero p{margin:12px 0 16px;font-size:14px;color:var(--soft)}
+.go{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:54px;border-radius:27px;background:var(--ink);color:var(--card);font-weight:700;font-size:17px}
+.go[disabled]{opacity:.35;cursor:default}
+.ghost{display:block;margin:10px auto 0;min-height:44px;padding:0 16px;font-size:14px;color:var(--soft);text-decoration:underline}
+.sec{margin-top:22px}
+.sec h3{margin:0 0 10px;font:700 17px/1.2 "Shippori Mincho B1",serif}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tile{border:1px solid var(--line);border-radius:16px;padding:12px 10px;text-align:center}
+.tile b{display:block;font:700 26px/1.1 "Shippori Mincho B1",serif}
+.tile span{font-size:12px;color:var(--soft)}
+.sb{display:flex;height:10px;border-radius:5px;overflow:hidden;background:var(--line)}
+.sb i{display:block;height:100%}
+.lg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px;font-size:13px;color:var(--soft)}
+.lg span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;background:var(--c)}
+.fc{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;align-items:end;height:118px}
+.fc div{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:12px;color:var(--soft)}
+.fc i{display:block;width:100%;max-width:34px;border-radius:4px 4px 2px 2px;background:var(--moss);min-height:2px}
+.fc div:first-child i{background:var(--shu)}
+.fc b{font-weight:500;color:var(--ink);font-size:13px;margin-bottom:3px}
+.lch{display:flex;flex-wrap:wrap;gap:8px}
+.lch button{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px 0 8px;border:1px solid var(--line);border-radius:22px;font-size:13px;color:var(--soft)}
+.lch b{font:800 24px/1 "Shippori Mincho B1",serif;color:var(--ink)}
+.seg{display:flex;border:1px solid var(--line);border-radius:22px;padding:3px;gap:3px}
+.seg button{flex:1;min-height:40px;border-radius:19px;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.setrow{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+.setrow+.setrow{border-top:1px solid var(--line)}
+.sw{width:52px;height:32px;border-radius:16px;background:var(--line);position:relative;flex:none}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:var(--card);box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .2s}
+.sw[aria-checked=true]{background:var(--moss)}.sw[aria-checked=true]::after{transform:translateX(20px)}
+.sync{margin:18px 0 0;font-size:13px;color:var(--soft);text-align:center}
+.qc{padding:22px 20px 20px;text-align:center}
+.qc .q{font-size:15px;color:var(--soft);margin:0 0 4px}
+.qc .bigg{font:800 clamp(96px,30vw,132px)/1.05 "Shippori Mincho B1",serif}
+.qc .bigg small{font-size:.32em;color:var(--soft);margin-left:.2em;font-weight:700}
+.qc .mean{font:700 clamp(30px,9vw,40px)/1.15 "Shippori Mincho B1",serif;margin:18px 0 10px}
+.qc .tag{display:inline-block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--shu);border:1px solid currentColor;border-radius:10px;padding:2px 8px;margin-bottom:8px}
+.spk{display:inline-flex;align-items:center;justify-content:center;width:96px;height:96px;border-radius:50%;background:var(--wash);margin:14px 0 6px}
+.spk svg{width:42px;height:42px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ops{display:grid;gap:8px;margin-top:14px}
+.ops.g{grid-template-columns:repeat(2,minmax(0,1fr))}
+.op{display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 16px;border-radius:16px;border:1.5px solid var(--line);text-align:left;font-size:17px;line-height:1.3;transition:border-color .15s,background .15s}
+.ops.g .op{justify-content:center;min-height:96px;font:800 48px/1 "Shippori Mincho B1",serif}
+.ops.g .op small{font-size:22px;color:var(--soft);font-weight:700}
+.op kbd{font:500 12px "Zen Kaku Gothic New",sans-serif;color:var(--soft);border:1px solid var(--line);border-radius:6px;padding:1px 6px;flex:none}
+.ops.g .op kbd{display:none}
+@media (hover:none){.op kbd{display:none}}
+@media (hover:hover) and (pointer:fine){.op:hover:not([disabled]){border-color:var(--soft)}}
+.op[disabled]{cursor:default}
+.op.ok{border-color:var(--moss);background:color-mix(in srgb,var(--moss) 18%,transparent)}
+.op.no{border-color:var(--shu);background:color-mix(in srgb,var(--shu) 14%,transparent)}
+.op.dim{opacity:.45}
+.fb{margin-top:14px}
+.fb .msg{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;margin:0 2px 10px}
+.fb .msg i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff;font-style:normal;font-size:16px;flex:none}
+.fb .msg.ok i{background:var(--moss)}.fb .msg.no i{background:var(--shu)}
+.fb .msg span{font-weight:400;font-size:15px;color:var(--soft)}
+.cc{padding:18px;display:flex;gap:14px;flex-direction:column;margin-bottom:12px}
+.cc .art{width:min(100%,260px);margin:0 auto;flex:none}
+.cc .top{padding-right:0}
+.cc .memo{margin-top:0;padding-top:0}
+.cc .memo p{font-size:15px}
+.cc .exs{margin-top:0}
+.cc .exs b{font-size:28px}
+.sumg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:16px 0 18px}
+.done-t{font:700 30px/1.15 "Shippori Mincho B1",serif;margin:8px 0 2px}
+.toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));transform:translate(-50%,8px);z-index:9;max-width:min(92vw,400px);width:max-content;padding:11px 16px;border-radius:14px;background:var(--ink);color:var(--bg);font-size:14px;line-height:1.4;text-align:center;box-shadow:0 10px 30px -10px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+.tagn{display:inline-block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--shu);border:1px solid currentColor;border-radius:10px;padding:2px 8px;margin:0 0 10px}
+
+.rspace{flex:1;min-height:12px}
+</style>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<section class="rv" id="rv" role="dialog" aria-modal="true" aria-label="Review"></section>
+
+<script>
+{
+const D=[
+['人','亻','ひと · にんべん','hito / ninben','Person',2,'休:rest,体:body,何:what','A person in profile, striding: the long stroke is the back and trailing leg, the short one the front leg. Squeezed to the left side it stands upright as 亻.'],
+['刀','刂','かたな · りっとう','katana / rittō','Sword, knife',2,'切:cut,分:divide,前:before','A sword or knife. Here a katana hangs from a pine branch: the long sweep is the sword, the hooked stroke the branch and trunk. On the right of a kanji it becomes 刂.'],
+['力','','ちから','chikara','Power, strength',2,'男:man,動:move,助:help','It began as a plough. Here a farmer strains against one: the long sweep is the farmer, the hooked stroke the plough, its blade biting into the earth. Ploughing takes strength.'],
+['口','','くち','kuchi','Mouth, opening',3,'味:taste,呼:call,鳴:chirp','An open mouth — here a carp gaping at the surface. By extension, any opening.'],
+['土','','つち · つちへん','tsuchi / tsuchihen','Earth, soil',3,'地:ground,場:place,坂:slope','A shoot rising from a clod of earth: the long bottom line is the ground, the short one the first branches.'],
+['山','','やま','yama','Mountain',3,'岩:rock,島:island,峠:pass','Three peaks rising from one base, the tallest in the middle.'],
+['川','','かわ','kawa','River',3,'州:state,順:order,訓:teaching','Water flowing in three streams, like three falls side by side.'],
+['女','','おんな · おんなへん','onna / onnahen','Woman',3,'姉:older sister,好:like,妹:younger sister','A woman kneeling with her arms folded: the long horizontal is her arms and sleeves.'],
+['子','','こ · こへん','ko / kohen','Child',3,'学:study,字:character,孫:grandchild','A baby: big head on top, arms flung out along the cross stroke, legs bundled in swaddling that curls at the hook.'],
+['宀','','うかんむり','ukanmuri','Roof',3,'家:house,安:safe,室:room','A roof seen from the front: the dot is the ridge, the two short strokes the eaves coming down. Whatever sits beneath it is indoors.'],
+['广','','まだれ','madare','Shelter, lean-to',3,'店:shop,庭:garden,広:wide','A lean-to: a roof against a single wall, open on one side — like a roadside tea house or shop.'],
+['彳','','ぎょうにんべん','gyōninben','Going, step',3,'行:go,待:wait,後:after','The left half of a crossroads 行, meaning going: a pilgrim leaning into his journey, staff planted straight down.'],
+['辶','','しんにょう','shinnyō','Road, movement',3,'道:road,近:near,遠:far','A foot on a road: the dot is the traveller, the zigzag the road winding down, the long sweep the road running on. It wraps around the bottom-left of its kanji.'],
+['艹','','くさかんむり','kusakanmuri','Grass, plants',3,'花:flower,茶:tea,薬:medicine','Two sprouts pushing up through the ground line — look for it in plant words.'],
+['犭','犬','けものへん','kemonohen','Beast, animal',3,'猫:cat,犯:crime,独:alone','A beast standing on its hind legs, here a fox. It marks animal kanji, from 猫 cat to 狐 fox.'],
+['阝','','こざとへん · おおざと','kozatohen / ōzato','Hill · village',3,'院:institution,階:floor,都:capital','A hill cut into steps: a sheer face with terraces bulging out. On the left it means hill; on the right (from 邑) it means village.'],
+['大','','だい','dai','Big',3,'天:heaven,太:thick,夫:husband','A person with arms and legs spread wide: big! The horizontal is the arms, the two sweeps the legs.'],
+['心','忄','こころ · りっしんべん','kokoro / risshinben','Heart, mind',4,'思:think,悲:sad,情:feeling','The heart. The lotus is the emblem of a pure heart: blossoms for the dots, its leaf for the long curve. On the left it stands as 忄.'],
+['手','扌','て · てへん','te / tehen','Hand',4,'持:hold,打:hit,指:finger','A hand with its fingers spread. Here the fingers wrap across a brush, which runs down the hooked stroke. On the left it becomes 扌.'],
+['日','','ひ · ひへん','hi / hihen','Sun, day',4,'明:bright,時:time,晴:clear sky','The sun, once drawn as a circle with a dot in its centre, squared off by the brush.'],
+['月','','つき · にくづき','tsuki / nikuzuki','Moon · flesh',4,'朝:morning,期:period,腕:arm','A crescent moon, with two wisps of cloud for the inner strokes. On the left of a kanji it usually means flesh — parts of the body.'],
+['木','','き · きへん','ki / kihen','Tree, wood',4,'林:grove,森:forest,机:desk','A tree: trunk down the middle, branches across, roots spreading below.'],
+['水','氵','みず · さんずい','mizu / sanzui','Water',4,'海:sea,池:pond,泳:swim','A central stream with spray flying off each side. On the left it becomes three drops 氵.'],
+['火','灬','ひ · れっか','hi / rekka','Fire',4,'焼:grill,灯:lamp,熱:heat','Flames rising to a point, with sparks on either side. At the bottom of a kanji it becomes four sparks 灬.'],
+['田','','た','ta','Rice field',5,'町:town,畑:field,界:world','A rice field seen from above, divided into four plots by raised paths.'],
+['目','','め · めへん','me / mehen','Eye',5,'見:see,眠:sleep,眼:eyeball','An eye turned upright. A Daruma gets its first eye painted in when you make a wish.'],
+['石','','いし · いしへん','ishi / ishihen','Stone',5,'砂:sand,研:polish,確:certain','A rock lying beneath a cliff: the top line is the cliff edge, the box the boulder.'],
+['示','礻','しめす · しめすへん','shimesu / shimesuhen','Altar, the divine',5,'神:god,社:shrine,祭:festival','An altar: an offering on top of a table standing on one leg. On the left it shrinks to 礻 — gods and rituals.'],
+['禾','','のぎへん','nogihen','Grain, rice plant',5,'秋:autumn,私:I,秒:second','A rice plant, its ripe ear of grain drooping over at the top.'],
+['疒','','やまいだれ','yamaidare','Sickness',5,'病:illness,痛:pain,疲:tired','A sick person lying in bed, drawn on end; the two little ticks on the left were the bed’s legs.'],
+['米','','こめ · こめへん','kome / komehen','Rice',6,'粉:flour,料:fee,精:spirit','Grains of rice scattered around the cross of a stalk.'],
+['糸','','いと · いとへん','ito / itohen','Thread, silk',6,'紙:paper,線:line,結:tie','A skein of twisted silk, with loose ends hanging below.'],
+['竹','⺮','たけかんむり','takekanmuri','Bamboo',6,'箱:box,筆:brush,答:answer','Two bamboo stalks with their leaves hanging down. On top of a kanji it becomes ⺮.'],
+['衣','衤','ころも · ころもへん','koromo / koromohen','Clothing',6,'初:first time,裏:reverse,製:make','A garment: the collar at the top, the front panels overlapping below. On the left it becomes 衤.'],
+['言','訁','げん · ごんべん','gen / gonben','Words, speech',7,'話:talk,語:language,読:read','A mouth with lines of speech rising above it. Here the mouth is a writing box, and the lines above are the brush, the scroll and the books it holds.'],
+['貝','','かい · かいへん','kai / kaihen','Shell, money',7,'買:buy,財:wealth,費:expense','A cowrie shell — once used as money, so it shows up in kanji about wealth and trade.'],
+['車','','くるま · くるまへん','kuruma / kurumahen','Cart, vehicle',7,'転:turn,軽:light,輪:wheel','A cart seen from above: the axle runs down the middle, the wheels are the top and bottom lines, the box is the body.'],
+['金','釒','かね · かねへん','kane / kanehen','Gold, metal',8,'銀:silver,鉄:iron,鏡:mirror','Metal ore under a cover of earth. Here, gold under a storehouse roof: the two dots are the nuggets.'],
+['門','','もんがまえ','mongamae','Gate',8,'開:open,間:interval,聞:hear','A gate with two swinging doors between two posts.'],
+['雨','','あめかんむり','amekanmuri','Rain, weather',8,'雪:snow,雲:cloud,電:electricity','Rain falling from a cloud under the line of the sky: four dots, four drops.'],
+['隹','','ふるとり','furutori','Small bird',8,'集:gather,雑:mixed,難:difficult','A plump, short-tailed bird like a sparrow — the long-tailed one is 鳥.'],
+['食','飠','しょく · しょくへん','shoku / shokuhen','Food, eating',9,'飲:drink,飯:meal,館:hall','A bowl of rice under its lid, standing on a foot. On the left it becomes 飠 — eating and drinking.'],
+['頁','','おおがい','ōgai','Head, page',9,'顔:face,頭:head,題:topic','A big head on a kneeling body — it marks kanji about the head and face.'],
+['馬','','うま · うまへん','uma / umahen','Horse',10,'駅:station,験:test,騒:noisy','A horse stood on end: head at the top, mane streaming right, four dots for legs, the hook its tail.'],
+['魚','','うお · うおへん','uo / uohen','Fish',11,'鮮:fresh,鯨:whale,鮭:salmon','A fish stood on end: head at the top, scaly body in the box, tail fin as the four dots.'],
+['鳥','','とり','tori','Bird',11,'鳴:chirp,鶏:chicken,鳩:dove','A long-tailed bird, here a crane: crest at the top, the hook its tail, the four dots its feet.']
+,
+['一','','いち','ichi','One',1,'下:below,上:above,世:world','One line, one thing. Here a single sandbar lies across a calm sea.'],
+['十','','じゅう','jū','Ten',2,'千:thousand,半:half,南:south','Ten began as a knot tied on a counting cord. Here a scarecrow: its pole and outstretched arms make the cross.'],
+['八','','はち','hachi','Eight, divide',2,'公:public,共:together,兵:soldier','Two lines parting — it first meant divide. In Japan it is lucky because it widens toward the end, like the slopes of Mount Fuji.'],
+['儿','','ひとあし · にんにょう','hitoashi / ninnyō','Legs',2,'元:origin,兄:older brother,先:ahead','A person’s legs, walking. It sits at the bottom of its kanji, like the legs under 兄 older brother.'],
+['亠','','なべぶた','nabebuta','Lid, top',2,'京:capital,交:mix,亡:perish','Its Japanese name means pot lid: the dot is the knob, the line the lid. It caps the top of its kanji.'],
+['冖','','わかんむり','wakanmuri','Cover',2,'写:copy,冠:crown,冗:surplus','A cloth spread over something to cover it. The name means a crown shaped like katakana ワ.'],
+['冫','','にすい','nisui','Ice',2,'冷:cold,冬:winter,凍:freeze','Ice: two drops frozen solid. Compare 氵 water, with three drops.'],
+['厂','','がんだれ','gandare','Cliff',2,'原:plain,厚:thick,厄:misfortune','A cliff with an overhang: the top line is the cliff edge, the sweep is its face falling away.'],
+['又','','また','mata','Right hand, again',2,'友:friend,取:take,受:receive','A right hand reaching to take hold. As a word it means again.'],
+['卩','','ふしづくり','fushizukuri','Kneeling person, seal',2,'印:stamp,危:danger,即:at once','A person kneeling. Here a servant kneels upright, holding out a tray.'],
+['廴','','えんにょう','ennyō','Long stride',3,'建:build,延:extend,廷:court','A long stride along a road — like 辶 but without the dot. It wraps around the bottom-left of its kanji.'],
+['囗','','くにがまえ','kunigamae','Enclosure',3,'国:country,回:turn,図:map','A wall all round: an enclosure. It surrounds what is inside, like the borders of a country 国.'],
+['夕','','ゆうべ','yūbe','Evening',3,'外:outside,多:many,夜:night','A crescent moon, half risen: evening. Here the first star shows beside it.'],
+['寸','','すん','sun','Thumb, measure',3,'寺:temple,対:opposite,射:shoot','A hand with a mark at the wrist, a thumb’s width below the palm: the spot where a doctor feels the pulse, still called 寸口 (sunkō). That width became the old inch, the sun. Here a physician takes a pulse: the cushion, the patient’s arm and hand, and the doctor’s fingers.'],
+['小','⺌','しょう','shō','Small',3,'少:few,尖:pointed,尚:esteem','Small: once three tiny dots, like grains of sand. Here a seedling with its first two leaves.'],
+['尸','','しかばね','shikabane','Body, seated figure',3,'屋:roof,局:bureau,居:reside','A body sitting or lying down. In kanji it often marks dwellings: 屋 roof, 居 reside.'],
+['工','','たくみ','takumi','Craft, work',3,'左:left,差:difference,巧:skilful','An old craftsman’s tool. Here a potter’s wheel: the wheel head on top, the shaft, and the heavy flywheel below.'],
+['巾','','はば · きんべん','haba / kinben','Cloth',3,'市:market,布:cloth,帳:notebook','A cloth hanging from a pole. Here dyed cloth drapes over a bamboo frame to dry.'],
+['弓','','ゆみ','yumi','Bow',3,'引:pull,強:strong,弱:weak','A bow: the curves of its limbs, with the grip in the middle. Here bows rest on a wooden rack.'],
+['士','','さむらい','samurai','Warrior, scholar',3,'声:voice,売:sell,壮:robust','A man of standing. Here a samurai in formal dress: stiff shoulders across the top, the line of his robes below.'],
+['干','','ほす · いちじゅう','hosu / ichijū','Dry, shield',3,'平:flat,年:year,幸:happiness','Once a forked stick or shield. As a word it means to dry: here a drying pole with two crossbars.'],
+['戈','','ほこ · ほこづくり','hoko / hokozukuri','Halberd',4,'成:become,戦:war,我:I, self','A halberd: a blade fixed across a long shaft, with a tassel at the top.'],
+['攵','攴','ぼくづくり · のぶん','bokuzukuri / nobun','Strike, action',4,'教:teach,数:number,放:release','A hand holding a stick to strike. Here a taiko drummer mid-swing. It marks actions: 教 teach, 放 release.'],
+['斤','','おの · おのづくり','ono / onozukuri','Axe',4,'新:new,断:cut off,斥:reject','An axe. Here one is planted in a tree stump: the handle slants across the top, the blade sweeps down the left, and the stump’s cut top and trunk make the last two strokes.'],
+['方','','ほう · かたへん','hō / katahen','Direction, side',4,'旅:travel,族:family,旗:flag','Its origin is debated. In 旅, 族 and 旗 it stands for a flag on a pole — so here, a banner on a slanting pole.'],
+['欠','','あくび','akubi','Yawn, lack',4,'歌:song,次:next,欲:desire','A person with a wide-open mouth: a yawn. It appears in kanji about the mouth and breath, like 歌 song.'],
+['止','','とめる · とめへん','tomeru / tomehen','Stop',4,'正:correct,歩:walk,武:martial','It began as a footprint — a foot standing still. Here a roadside checkpoint where travellers had to stop.'],
+['歹','','がつへん · かばねへん','gatsuhen / kabanehen','Bare bones, death',4,'死:death,残:remain,殖:increase','A bare bone: it marks death and decay. Here a bare branch above the setting crescent moon.'],
+['殳','','るまた · ほこづくり','rumata / hokozukuri','Strike, weapon',4,'段:step,殺:kill,殿:palace','A hand holding a club to strike. Here a man swings a heavy mallet to pound rice cakes.'],
+['牛','牜','うし · うしへん','ushi / ushihen','Cow, ox',4,'物:thing,特:special,牧:pasture','An ox seen from the front: horns on top, the yoke across, the long face down the middle. On the left it becomes 牜.'],
+['戸','','と · とだれ','to / todare','Door',4,'所:place,房:room,扉:door','A single door — one half of the gate 門.'],
+['玉','王','たま · おうへん','tama / ōhen','Jewel',5,'王:king,球:ball,理:reason','Pieces of jade strung on a cord, with a dot to tell it from 王. On the left it drops the dot and looks like 王.'],
+['白','','しろ','shiro','White',5,'百:hundred,的:target,皆:all','Its origin is debated; one reading is a ray of light above the sun. Here a paper lantern glows white at dusk, a curl of smoke rising from its top.'],
+['皿','','さら','sara','Dish',5,'盛:heap up,盟:alliance,益:benefit','A dish or bowl standing on a foot, seen from the side. Here a low dish piled with persimmons.'],
+['矢','','や · やへん','ya / yahen','Arrow',5,'知:know,短:short,矯:straighten','An arrow. Here a sheaf of arrows bound with two cords. It shows up in 知 know and 短 short.'],
+['穴','','あな · あなかんむり','ana / anakanmuri','Hole, cave',5,'空:sky,究:research,窓:window','A roof over an opening: a cave dwelling cut into a hillside.'],
+['立','','たつ · たつへん','tatsu / tatsuhen','Stand',5,'章:chapter,童:child,競:compete','A person standing on the ground: head, arms, legs and the ground line. Here a man keeps his balance on a log bridge.'],
+['罒','网','あみがしら','amigashira','Net',5,'置:put,罪:crime,署:office','A net. Here a fishing net drying on its frame.'],
+['羊','','ひつじ','hitsuji','Sheep',6,'美:beauty,群:flock,義:righteousness','A sheep’s head seen from the front: two horns on top, the long face down the middle. Here a ram.'],
+['羽','','はね','hane','Feathers, wings',6,'習:learn,翌:next,翼:wing','Two feathers side by side — a pair of wings.'],
+['耳','','みみ · みみへん','mimi / mimihen','Ear',6,'聞:hear,職:job,聖:holy','An ear: the outer rim, the folds inside and the lobe.'],
+['舟','','ふね · ふねへん','fune / funehen','Boat',6,'船:ship,航:voyage,般:general','A boat seen from above and stood on end: the bow at the top, a seat across the middle.'],
+['虫','','むし · むしへん','mushi / mushihen','Insect, creature',6,'蚊:mosquito,蛇:snake,虹:rainbow','It began as a snake with a big head. Here a white snake rears up, its head the box. It marks creeping things: insects, snakes, even the rainbow 虹.'],
+['行','','ぎょうがまえ','gyōgamae','Going, crossroads',6,'街:street,術:art,衛:defend','A crossroads. Its left half is 彳, going: here a pilgrim walks past a signpost.'],
+['見','','みる','miru','See',7,'親:parent,覚:remember,観:view','A big eye on a pair of legs: someone looking. Here a fire lookout tower standing on its two legs.'],
+['角','','つの · つのへん','tsuno / tsunohen','Horn, angle',7,'解:untie,触:touch','A horn, with the ridges across it and its tip curling at the top.'],
+['走','','はしる · そうにょう','hashiru / sōnyō','Run',7,'起:get up,超:exceed,越:cross over','A person running with arms swinging, above a foot 止. Here a courier racing, his trailing leg the long last stroke.'],
+['足','⻊','あし · あしへん','ashi / ashihen','Foot, leg',7,'路:road,跳:jump,踊:dance','A knee above a foot. Here a samurai’s armoured leg: the knee guard is the box, the sandalled foot the last long sweep. On the left it becomes ⻊.'],
+['酉','','とり · ひよみのとり','tori / hiyominotori','Sake jar',7,'酒:sake,配:distribute,酸:acid','A sake jar with its lid. It marks fermented things: 酒 sake, 酸 acid.'],
+['里','','さと','sato','Village',7,'野:field,重:heavy,量:quantity','A field 田 above the earth 土: a village. Here a farming village seen from above.']
+,
+['赤','','あか','aka','Red',7,'赦:pardon,赤字:in the red,赤道:equator','A big 大 fire 火: the colour of flames. The top is what is left of 大, the bottom of 火. Here a bonfire blazes in an iron fire basket: its pan is the long line, its four legs the strokes below.'],
+['青','','あお','ao','Blue, green',8,'静:quiet,晴:clear sky,清:pure','生, a plant growing from the ground, over 丹, a mineral pigment: the colour of new growth, both blue and green. Its sound sei lives on in 晴, 清 and 静. Here a young pine in a blue glazed tray on a tall stand.'],
+['黄','','き','ki','Yellow',11,'横:sideways,黄金:gold,黄色:yellow','One reading: a person wearing a jade pendant at the waist; the word for yellow borrowed it. Here a yellow jade plaque hangs on a cord from a sash, with its knot above and two tassels below.'],
+['黒','','くろ','kuro','Black',11,'黙:silence,墨:ink stick,黒板:blackboard','Soot: a smoke vent blackened above a fire 灬 (old form 黑). It sits inside 墨, ink made from soot. Here a sooty smoke vent over a rice pot and its four flames.'],
+['色','','いろ','iro','Colour',6,'艶:lustre,景色:scenery,色紙:coloured paper','A person bending over another who kneels: closeness, then the flush of a face, then colour itself. Here a dresser leans over a kneeling young woman to fit her bright kimono.']
+];
+const RK=[2, 19, 22, 6, 11, 32, 92, 15, 57, 16, 29, 27, 10, 12, 30, 13, 33, 5, 3, 14, 9, 4, 1, 20, 28, 26, 34, 37, 23, 38, 52, 8, 21, 25, 7, 17, 39, 18, 48, 43, 58, 44, 24, 49, 93, 88, 35, 45, 59, 53, 78, 89, 63, 79, 54, 68, 94, 46, 80, 47, 95, 40, 81, 31, 50, 82, 83, 64, 36, 84, 69, 60, 65, 85, 70, 71, 72, 41, 86, 61, 90, 55, 73, 66, 74, 75, 87, 62, 56, 76, 67, 96, 77, 51, 42, 91, 97, 98, 101, 99, 100];
+const NK=[102, 32, 23, 71, 50, 16, 3, 36, 9, 36, 17, 19, 51, 46, 17, 43, 16, 76, 95, 38, 52, 86, 118, 26, 19, 20, 16, 15, 23, 15, 10, 63, 25, 21, 68, 35, 15, 33, 11, 13, 9, 12, 22, 11, 3, 4, 16, 12, 9, 10, 5, 4, 7, 5, 10, 6, 3, 12, 5, 12, 3, 15, 5, 17, 11, 5, 5, 7, 16, 5, 6, 8, 7, 5, 6, 6, 6, 15, 5, 8, 4, 10, 6, 7, 6, 6, 5, 8, 10, 6, 7, 3, 6, 11, 14, 4, 2, 2, 1, 2, 2];
+const nn=i=>String(i).padStart(2,'0');
+const RR=D.map((d,i)=>({id:i,g:d[0],v:d[1],k:d[2],ro:d[3],m:d[4],s:d[5],ex:d[6].split(/,(?=[^,:]+:)/).map(x=>x.split(':')),mn:d[7],rk:RK[i],nk:NK[i],ip:'p'+nn(i),it:'t'+nn(i),io:'o'+nn(i)}));
+const KD=[["日","Sun, day",1,4,"日",[["毎日","まいにち","mainichi","every day"],["日本","にほん","nihon","Japan"],["日曜日","にちようび","nichiyōbi","Sunday"]],"The sun, once drawn as a circle with a dot in its centre, squared off by the brush.","r19"],["一","One",2,1,"一",[["一つ","ひとつ","hitotsu","one (thing)"],["一月","いちがつ","ichigatsu","January"],["一人","ひとり","hitori","one person, alone"]],"One line, one thing. Here a single sandbar lies across a calm sea.","r46"],["国","Country",3,8,"囗玉",[["外国","がいこく","gaikoku","foreign country"],["中国","ちゅうごく","chūgoku","China"],["国","くに","kuni","country"]],"国 is 玉, jade, kept inside 囗, a border wall: a country. (The old form 國 had a halberd guarding it.) Here a walled square guards a string of jade.","k02"],["人","Person",4,2,"人",[["日本人","にほんじん","nihonjin","Japanese person"],["三人","さんにん","sannin","three people"],["人","ひと","hito","person"]],"A person in profile, striding: the long stroke is the back and trailing leg, the short one the front leg.","r0"],["年","Year",5,6,"",[["今年","ことし","kotoshi","this year"],["来年","らいねん","rainen","next year"],["毎年","まいとし","maitoshi","every year"]],"年 began as a person carrying ripe grain: the harvest, which comes once a year. Here rice sheaves hang to dry on a wooden rack.","k04"],["大","Big",6,3,"大",[["大きい","おおきい","ōkii","big"],["大学","だいがく","daigaku","university"],["大人","おとな","otona","adult"]],"A person with arms and legs spread wide: big! The horizontal is the arms, the two sweeps the legs.","r16"],["十","Ten",7,2,"十",[["十","じゅう","jū","ten"],["十日","とおか","tōka","the 10th, ten days"],["十分","じゅうぶん","jūbun","enough"]],"Ten began as a knot tied on a counting cord. Here a scarecrow: its pole and outstretched arms make the cross.","r47"],["二","Two",8,2,"",[["二つ","ふたつ","futatsu","two (things)"],["二月","にがつ","nigatsu","February"],["二人","ふたり","futari","two people"]],"Two lines, two things. Here two boats on a still bay, the far one smaller.","k07"],["本","Book, origin",9,5,"木一",[["本","ほん","hon","book"],["日本","にほん","nihon","Japan"],["一本","いっぽん","ippon","one (long, thin thing)"]],"本 is 木, tree, with a mark low on the trunk: the root, so origin or main, and later book. Here a sacred tree with a straw rope round its trunk.","k08"],["中","Middle, inside",10,4,"",[["中","なか","naka","inside"],["中国","ちゅうごく","chūgoku","China"],["一日中","いちにちじゅう","ichinichijū","all day long"]],"中 began as a flagpole standing in the middle of a camp: middle, inside. Here a square lantern rides the middle of a tall pole.","k09"],["長","Long, chief",11,8,"",[["長い","ながい","nagai","long"],["社長","しゃちょう","shachō","company president"],["校長","こうちょう","kōchō","head teacher"]],"長 began as an old man with long flowing hair: long, and also elder or chief. Here a white-haired sage walks with his staff.","k10"],["出","Go out, exit",12,5,"",[["出る","でる","deru","to go out"],["出口","でぐち","deguchi","exit"],["出す","だす","dasu","to take out"]],"出 began as a foot stepping out of a pit; an old dictionary saw plants pushing up and out. Here a young plant pushes up out of a wooden box.","k11"],["三","Three",13,3,"",[["三つ","みっつ","mittsu","three (things)"],["三月","さんがつ","sangatsu","March"],["三人","さんにん","sannin","three people"]],"Three lines, three things. Here three bands of cloud drift across the evening sky.","k12"],["時","Time, hour",14,10,"日寺",[["時間","じかん","jikan","time"],["一時","いちじ","ichiji","one o’clock"],["時計","とけい","tokei","clock, watch"]],"時 is 日, sun, with 寺, temple, for its sound: time, hour. Temple bells once rang the hours. Here the sun sets beside a temple bell.","k13"],["行","Go",15,6,"行",[["行く","いく","iku","to go"],["銀行","ぎんこう","ginkō","bank"],["旅行","りょこう","ryokō","trip"]],"A crossroads. Its left half is 彳, going: here a pilgrim walks past a signpost.","r89"],["見","See",16,7,"見",[["見る","みる","miru","to see"],["見せる","みせる","miseru","to show"],["花見","はなみ","hanami","cherry-blossom viewing"]],"A big eye on a pair of legs: someone looking. Here a fire lookout tower standing on its two legs.","r90"],["月","Moon, month",17,4,"月",[["月","つき","tsuki","moon"],["月曜日","げつようび","getsuyōbi","Monday"],["一月","いちがつ","ichigatsu","January"]],"A crescent moon, with two wisps of cloud for the inner strokes.","r20"],["分","Minute, part",18,4,"八刀",[["五分","ごふん","gofun","five minutes"],["分かる","わかる","wakaru","to understand"],["自分","じぶん","jibun","oneself"]],"分 is 八, apart, over 刀, knife: to cut in two. So a part, a minute, and in 分かる, to understand. Here a knife has split a watermelon.","k17"],["後","After, behind",19,9,"彳幺夂",[["後ろ","うしろ","ushiro","behind"],["午後","ごご","gogo","afternoon, p.m."],["後で","あとで","atode","later"]],"後 is 彳, going, with 幺, thread, and 夂, dragging feet: small steps, falling behind. Here a dog dawdles on its lead behind a pilgrim.","k18"],["前","Front, before",20,9,"月刂",[["前","まえ","mae","front, before"],["名前","なまえ","namae","name"],["午前","ごぜん","gozen","morning, a.m."]],"前 began as a foot in a boat: moving forward, so front and before. Here a sailing boat heads straight toward us.","k19"],["生","Life, birth",21,5,"",[["先生","せんせい","sensei","teacher"],["学生","がくせい","gakusei","student"],["生まれる","うまれる","umareru","to be born"]],"生 is a sprout pushing up out of the earth: to be born, to live, raw. Here a seedling grows from the soil.","k20"],["五","Five",22,4,"",[["五つ","いつつ","itsutsu","five (things)"],["五月","ごがつ","gogatsu","May"],["五日","いつか","itsuka","the 5th, five days"]],"五 began as an X between two lines, perhaps crossed counting sticks. Here a silk reel: two flat ends joined by crossed spokes.","k21"],["間","Interval, between",23,12,"門日",[["時間","じかん","jikan","time"],["間","あいだ","aida","between"],["人間","にんげん","ningen","human being"]],"間 began as moonlight through the gap in a gate 門; the moon later became 日, the sun. A gap, a space between. Here the sun shines through a gate.","k22"],["上","Up, above",24,3,"",[["上","うえ","ue","above, on top"],["上がる","あがる","agaru","to go up"],["上手","じょうず","jōzu","skilful"]],"上 began as a short line above a long one: above, up. Here a banner is raised up its pole.","k23"],["東","East",25,8,"木日",[["東","ひがし","higashi","east"],["東京","とうきょう","tōkyō","Tokyo"],["東口","ひがしぐち","higashiguchi","east exit"]],"東 began as a sack tied at both ends, borrowed for its sound. It is often remembered as the sun 日 rising behind a tree 木, in the east.","k24"],["四","Four",26,5,"囗儿",[["四つ","よっつ","yottsu","four (things)"],["四月","しがつ","shigatsu","April"],["四人","よにん","yonin","four people"]],"Four was once four lines. 四 is thought to show breath from a mouth, borrowed for its sound. Here a square window with its curtains parted.","k25"],["今","Now",27,4,"人",[["今","いま","ima","now"],["今月","こんげつ","kongetsu","this month"],["今日","きょう","kyō","today"]],"今 began as a lid closing over something, and was borrowed to mean now. Here a bell rope swings under a little roof: the bell has just rung, now.","k26"],["金","Gold, money",28,8,"金",[["お金","おかね","okane","money"],["金曜日","きんようび","kin'yōbi","Friday"],["金","きん","kin","gold"]],"Metal ore under a cover of earth. Here, gold under a storehouse roof: the two dots are the nuggets.","r37"],["九","Nine",29,2,"",[["九つ","ここのつ","kokonotsu","nine (things)"],["九月","くがつ","kugatsu","September"],["九時","くじ","kuji","nine o’clock"]],"九 is thought to show a bent arm: bent as far as it goes, the last single digit. Here a pine bough bends low and curls up at its tip.","k28"],["入","Enter",30,2,"",[["入る","はいる","hairu","to enter"],["入口","いりぐち","iriguchi","entrance"],["入れる","いれる","ireru","to put in"]],"入 shows a wedge or an entrance: to go in. Here the pointed doorway of a thatched hut.","k29"],["学","Study",31,8,"冖子",[["学校","がっこう","gakkō","school"],["大学","だいがく","daigaku","university"],["学生","がくせい","gakusei","student"]],"学 began as 學: two hands teaching counting knots to a child 子 under a roof. Here a pupil reads under a school roof, sparrows on the ridge.","k30"],["高","Tall, high, expensive",32,10,"亠口",[["高い","たかい","takai","high, expensive"],["高校","こうこう","kōkō","high school"],["高さ","たかさ","takasa","height"]],"高 is a tall tower on a base: high, tall, and expensive. Here a two-storey watchtower.","k31"],["円","Yen, circle",33,4,"",[["百円","ひゃくえん","hyakuen","100 yen"],["円","えん","en","yen, circle"],["円い","まるい","marui","round"]],"円 is short for 圓, round: a circle, and the yen, a round coin. Here a market stall with a string of coins hung across it.","k32"],["子","Child",34,3,"子",[["子ども","こども","kodomo","child"],["女の子","おんなのこ","onnanoko","girl"],["男の子","おとこのこ","otokonoko","boy"]],"A baby: big head on top, arms flung out along the cross stroke, legs bundled in swaddling that curls at the hook.","r8"],["外","Outside",35,5,"夕卜",[["外","そと","soto","outside"],["外国","がいこく","gaikoku","foreign country"],["外国人","がいこくじん","gaikokujin","foreigner"]],"Its origin is debated: 外 pairs 夕, evening, with 卜, the cracks read in fortune-telling. Here a lantern post stands outside under the evening moon.","k34"],["八","Eight",36,2,"八",[["八つ","やっつ","yattsu","eight (things)"],["八月","はちがつ","hachigatsu","August"],["八日","ようか","yōka","the 8th, eight days"]],"Two lines parting — it first meant divide. In Japan it is lucky because it widens toward the end, like the slopes of Mount Fuji.","r48"],["六","Six",37,4,"亠八",[["六つ","むっつ","muttsu","six (things)"],["六月","ろくがつ","rokugatsu","June"],["六日","むいか","muika","the 6th, six days"]],"六 began as a picture of a small hut, and was borrowed for six. Here a thatched field hut.","k36"],["下","Down, below",38,3,"",[["下","した","shita","below, under"],["地下鉄","ちかてつ","chikatetsu","subway"],["下さい","ください","kudasai","please (give me)"]],"下 began as a short line below a long one: below, down. Here a rain chain hangs down from the eaves, a drop falling beside it.","k37"],["来","Come",39,7,"木",[["来る","くる","kuru","to come"],["来年","らいねん","rainen","next year"],["来週","らいしゅう","raishū","next week"]],"来 began as a picture of a wheat plant. An old story says wheat came down from heaven, so it came to mean come. Here a ripe wheat plant.","k38"],["気","Spirit, air",40,6,"",[["元気","げんき","genki","healthy, lively"],["天気","てんき","tenki","weather"],["電気","でんき","denki","electricity, lights"]],"気 began as 氣: rising vapour over 米, rice — steam from cooking rice. Breath, air, spirit, mood. Here steam curls up from a rice pot.","k39"],["小","Small",41,3,"小",[["小さい","ちいさい","chiisai","small"],["小学校","しょうがっこう","shōgakkō","elementary school"],["小鳥","ことり","kotori","little bird"]],"Small: once three tiny dots, like grains of sand. Here a seedling with its first two leaves.","r60"],["七","Seven",42,2,"",[["七つ","ななつ","nanatsu","seven (things)"],["七月","しちがつ","shichigatsu","July"],["七日","なのか","nanoka","the 7th, seven days"]],"七 began as a cross: a cut through something (it is the left half of 切, to cut). Here a sickle slices through a rice stalk.","k41"],["山","Mountain",43,3,"山",[["山","やま","yama","mountain"],["富士山","ふじさん","fujisan","Mount Fuji"],["火山","かざん","kazan","volcano"]],"Three peaks rising from one base, the tallest in the middle.","r5"],["話","Talk, story",44,13,"言舌",[["話す","はなす","hanasu","to speak"],["電話","でんわ","denwa","telephone"],["話","はなし","hanashi","story, talk"]],"話 is 言, words, with a part that now looks like 舌, tongue: to talk, a story. Here a rakugo storyteller tells his tale beside a writing box.","k43"],["女","Woman",45,3,"女",[["女の人","おんなのひと","onnanohito","woman"],["女の子","おんなのこ","onnanoko","girl"],["彼女","かのじょ","kanojo","she, girlfriend"]],"A woman kneeling with her arms folded: the long horizontal is her arms and sleeves.","r7"],["北","North",46,5,"",[["北","きた","kita","north"],["北口","きたぐち","kitaguchi","north exit"],["東北","とうほく","tōhoku","Tōhoku, northeast Japan"]],"北 shows two people back to back: it first meant back, then north, the side a house turns away from the sun. Here two travellers rest back to back.","k45"],["午","Noon",47,4,"",[["午前","ごぜん","gozen","morning, a.m."],["午後","ごご","gogo","afternoon, p.m."],["正午","しょうご","shōgo","noon"]],"午 began as a pestle, borrowed for the hour of the horse, around noon. Here a pounding pestle bound with straw rope for New Year rice cakes.","k46"],["百","Hundred",48,6,"一白",[["百","ひゃく","hyaku","hundred"],["三百","さんびゃく","sanbyaku","300"],["百円","ひゃくえん","hyakuen","100 yen"]],"百 is 一, one, over 白, white, which gives its sound: a hundred. Here a white paper lantern hangs under the eaves.","k47"],["書","Write",49,10,"聿日",[["書く","かく","kaku","to write"],["辞書","じしょ","jisho","dictionary"],["図書館","としょかん","toshokan","library"]],"書 is 聿, a hand holding a brush, over a part that now looks like 日: to write. Here a hand holds a brush over an inkstone.","k48"],["先","Ahead, previous",50,6,"儿",[["先生","せんせい","sensei","teacher"],["先週","せんしゅう","senshū","last week"],["先","さき","saki","ahead, first"]],"先 began as a foot out in front of a person 儿: ahead, first, previous. Here an Edo courier runs ahead with a letter box on his pole.","k49"],["名","Name",51,6,"夕口",[["名前","なまえ","namae","name"],["有名","ゆうめい","yūmei","famous"],["名人","めいじん","meijin","master, expert"]],"名 is 夕, evening, with 口, mouth: in the dark you call out your name. Here someone calls from a lit window under the evening moon.","k50"],["川","River",52,3,"川",[["川","かわ","kawa","river"],["小川","おがわ","ogawa","stream, brook"],["天の川","あまのがわ","amanogawa","the Milky Way"]],"Water flowing in three streams, like three falls side by side.","r6"],["千","Thousand",53,3,"",[["千","せん","sen","thousand"],["三千","さんぜん","sanzen","3,000"],["千円","せんえん","sen'en","1,000 yen"]],"千 is 人, person, with a line across it: a thousand. Here a peddler carries a long pole across his shoulders.","k52"],["水","Water",54,4,"水",[["水","みず","mizu","water"],["水曜日","すいようび","suiyōbi","Wednesday"],["水泳","すいえい","suiei","swimming"]],"A central stream with spray flying off each side.","r22"],["半","Half",55,5,"",[["半分","はんぶん","hanbun","half"],["三時半","さんじはん","sanjihan","half past three"],["半年","はんとし","hantoshi","half a year"]],"半 is 八, divide, over 牛, ox: an ox cut into two halves. Here a dragonfly, its body splitting it into two matching halves.","k54"],["男","Man",56,7,"田力",[["男の人","おとこのひと","otokonohito","man"],["男の子","おとこのこ","otokonoko","boy"],["長男","ちょうなん","chōnan","eldest son"]],"男 is 田, rice field, over 力, strength (once a plough): the one who works the field, a man. Here a farmer ploughs below his paddy.","k55"],["西","West",57,6,"",[["西","にし","nishi","west"],["西口","にしぐち","nishiguchi","west exit"],["関西","かんさい","kansai","Kansai, western Japan"]],"西 began as a bird’s nest: birds go back to the nest as the sun sets in the west. Here two sparrows settle into their nest at dusk.","k56"],["電","Electricity",58,13,"雨申",[["電車","でんしゃ","densha","train"],["電話","でんわ","denwa","telephone"],["電気","でんき","denki","electricity, lights"]],"電 is 雨, rain, over 申, a flash of lightning: lightning, and now electricity. Here lightning forks down from a rain cloud.","k57"],["校","School",59,10,"木交",[["学校","がっこう","gakkō","school"],["高校","こうこう","kōkō","high school"],["校長","こうちょう","kōchō","head teacher"]],"校 is 木, wood, with 交, crossed legs, which gives its sound: once a fence of crossed timbers, now a school. Here a pupil sits cross-legged under a tree.","k58"],["語","Word, language",60,14,"言吾",[["日本語","にほんご","nihongo","Japanese (language)"],["英語","えいご","eigo","English"],["物語","ものがたり","monogatari","tale"]],"語 is 言, words, with 吾, I, which gives its sound: a word, a language, to tell. Here a writing box beside a book stand with crossed legs.","k59"],["土","Earth, soil",61,3,"土",[["土","つち","tsuchi","soil"],["土曜日","どようび","doyōbi","Saturday"],["土地","とち","tochi","land"]],"A shoot rising from a clod of earth: the long bottom line is the ground, the short one the first branches.","r4"],["木","Tree, wood",62,4,"木",[["木","き","ki","tree"],["木曜日","もくようび","mokuyōbi","Thursday"],["木の葉","このは","konoha","leaves of a tree"]],"A tree: trunk down the middle, branches across, roots spreading below.","r21"],["聞","Hear, ask",63,14,"門耳",[["聞く","きく","kiku","to hear, to ask"],["新聞","しんぶん","shinbun","newspaper"],["聞こえる","きこえる","kikoeru","to be heard"]],"聞 is 耳, ear, at a 門, gate: listening at the door. To hear, to ask. Here an ear listens through the gap in a gate.","k62"],["食","Eat, food",64,9,"食",[["食べる","たべる","taberu","to eat"],["食べ物","たべもの","tabemono","food"],["食堂","しょくどう","shokudō","dining hall"]],"A bowl of rice under its lid, standing on a foot.","r41"],["車","Car, vehicle",65,7,"車",[["車","くるま","kuruma","car"],["電車","でんしゃ","densha","train"],["自転車","じてんしゃ","jitensha","bicycle"]],"A cart seen from above: the axle runs down the middle, the wheels are the top and bottom lines, the box is the body.","r36"],["何","What",66,7,"亻可",[["何","なに","nani","what"],["何時","なんじ","nanji","what time"],["何人","なんにん","nannin","how many people"]],"何 began as a person shouldering a load (now written 荷), and was borrowed to mean what. Here a porter carries a basket on his pole.","k65"],["南","South",67,9,"",[["南","みなみ","minami","south"],["南口","みなみぐち","minamiguchi","south exit"],["南米","なんべい","nanbei","South America"]],"南 is thought to have begun as a hanging bell or drum, and was borrowed for south. Here a bronze bell hangs from its beam.","k66"],["万","Ten thousand",68,3,"",[["一万","いちまん","ichiman","10,000"],["万年筆","まんねんひつ","mannenhitsu","fountain pen"],["万一","まんいち","man'ichi","by any chance"]],"万 is an old shorthand for 萬, which began as a scorpion and was borrowed for ten thousand. Here a farmer ploughs below a long ridge of hills.","k67"],["毎","Every",69,6,"",[["毎日","まいにち","mainichi","every day"],["毎朝","まいあさ","maiasa","every morning"],["毎週","まいしゅう","maishū","every week"]],"毎 began as a woman 母 wearing a tall hair ornament, and was borrowed to mean every. Here a woman kneels with a tall kanzashi in her hair.","k68"],["白","White",70,5,"白",[["白い","しろい","shiroi","white"],["白","しろ","shiro","white"],["面白い","おもしろい","omoshiroi","interesting"]],"Its origin is debated; one reading is a ray of light above the sun. Here a paper lantern glows white at dusk, a curl of smoke rising from its top.","r78"],["天","Sky, heaven",71,4,"一大",[["天気","てんき","tenki","weather"],["天国","てんごく","tengoku","heaven"],["天ぷら","てんぷら","tenpura","tempura"]],"天 is 大, a person standing tall, with a line above the head: the sky, heaven. Here a figure stands, arms spread, under a band of cloud.","k70"],["母","Mother",72,5,"",[["母","はは","haha","(my) mother"],["お母さん","おかあさん","okāsan","mother"],["母国","ぼこく","bokoku","home country"]],"母 is 女, woman, with two dots for breasts: a mother who nurses. Here a kneeling mother holds her baby.","k71"],["火","Fire",73,4,"火",[["火","ひ","hi","fire"],["火曜日","かようび","kayōbi","Tuesday"],["花火","はなび","hanabi","fireworks"]],"Flames rising to a point, with sparks on either side.","r23"],["右","Right",74,5,"口",[["右","みぎ","migi","right"],["右手","みぎて","migite","right hand"],["左右","さゆう","sayū","left and right"]],"右 is a hand with 口, mouth: the hand that brings food to the mouth, the right. Here a right hand reaches with chopsticks for a bowl of rice.","k73"],["読","Read",75,14,"言売",[["読む","よむ","yomu","to read"],["読書","どくしょ","dokusho","reading books"],["読み方","よみかた","yomikata","way of reading"]],"読 is 言, words, with a part that now looks like 売, sell: to read. Here, in Edo days, a lending-library peddler walks by with his pack of books.","k74"],["友","Friend",76,4,"又",[["友だち","ともだち","tomodachi","friend"],["友人","ゆうじん","yūjin","friend (formal)"],["親友","しんゆう","shin'yū","best friend"]],"友 is two right hands reaching to help each other: a friend. Here two friends share an umbrella in the rain.","k75"],["左","Left",77,5,"工",[["左","ひだり","hidari","left"],["左手","ひだりて","hidarite","left hand"],["左右","さゆう","sayū","left and right"]],"左 is a hand holding 工, a tool: the hand that steadies the work, the left. Here a left hand steadies a bowl on a potter’s wheel.","k76"],["休","Rest",78,6,"亻木",[["休む","やすむ","yasumu","to rest, take a day off"],["休み","やすみ","yasumi","holiday, break"],["夏休み","なつやすみ","natsuyasumi","summer holiday"]],"休 is 亻, a person, beside 木, a tree: resting in its shade. Here a traveller leans against a tree.","k77"],["父","Father",79,4,"",[["父","ちち","chichi","(my) father"],["お父さん","おとうさん","otōsan","father"],["祖父","そふ","sofu","grandfather"]],"父 began as a hand holding a stone axe or stick, the tool of the head of the family: father. Here wood chips fly as an axe splits a log.","k78"],["雨","Rain",80,8,"雨",[["雨","あめ","ame","rain"],["大雨","おおあめ","ōame","heavy rain"],["雨戸","あまど","amado","storm shutter"]],"Rain falling from a cloud under the line of the sky: four dots, four drops.","r39"]];
+const KRD={"0":[["ひ","か"],["ニチ","ジツ"],"",["hi","ka"],["nichi","jitsu"]],"1":[["ひと","ひと(つ)"],["イチ","イツ"],"",["hito","hito(tsu)"],["ichi","itsu"]],"2":[["くに"],["コク"],"",["kuni"],["koku"]],"3":[["ひと"],["ジン","ニン"],"",["hito"],["jin","nin"]],"4":[["とし"],["ネン"],"",["toshi"],["nen"]],"5":[["おお","おお(きい)","おお(いに)"],["ダイ","タイ"],"",["ō","ō(kii)","ō(ini)"],["dai","tai"]],"6":[["とお","と"],["ジュウ","ジッ"],"",["tō","to"],["jū","jit-"]],"7":[["ふた","ふた(つ)"],["ニ"],"",["futa","futa(tsu)"],["ni"]],"8":[["もと"],["ホン"],"",["moto"],["hon"]],"9":[["なか"],["チュウ","ジュウ"],"",["naka"],["chū","jū"]],"10":[["なが(い)"],["チョウ"],"",["naga(i)"],["chō"]],"11":[["で(る)","だ(す)"],["シュツ","スイ"],"",["de(ru)","da(su)"],["shutsu","sui"]],"12":[["み","み(つ)","みっ(つ)"],["サン"],"",["mi","mi(tsu)","mit(tsu)"],["san"]],"13":[["とき"],["ジ"],"",["toki"],["ji"]],"14":[["い(く)","ゆ(く)","おこな(う)"],["コウ","ギョウ","アン"],"",["i(ku)","yu(ku)","okona(u)"],["kō","gyō","an"]],"15":[["み(る)","み(える)","み(せる)"],["ケン"],"",["mi(ru)","mi(eru)","mi(seru)"],["ken"]],"16":[["つき"],["ゲツ","ガツ"],"",["tsuki"],["getsu","gatsu"]],"17":[["わ(ける)","わ(かれる)","わ(かる)","わ(かつ)"],["ブン","フン","ブ"],"",["wa(keru)","wa(kareru)","wa(karu)","wa(katsu)"],["bun","fun","bu"]],"18":[["のち","うし(ろ)","あと","おく(れる)"],["ゴ","コウ"],"",["nochi","ushi(ro)","ato","oku(reru)"],["go","kō"]],"19":[["まえ"],["ゼン"],"",["mae"],["zen"]],"20":[["い(きる)","い(かす)","い(ける)","う(まれる)","う(む)","お(う)","は(える)","は(やす)","き","なま"],["セイ","ショウ"],"",["i(kiru)","i(kasu)","i(keru)","u(mareru)","u(mu)","o(u)","ha(eru)","ha(yasu)","ki","nama"],["sei","shō"]],"21":[["いつ","いつ(つ)"],["ゴ"],"",["itsu","itsu(tsu)"],["go"]],"22":[["あいだ","ま"],["カン","ケン"],"",["aida","ma"],["kan","ken"]],"23":[["うえ","うわ","かみ","あ(げる)","あ(がる)","のぼ(る)","のぼ(せる)","のぼ(す)"],["ジョウ","ショウ"],"",["ue","uwa","kami","a(geru)","a(garu)","nobo(ru)","nobo(seru)","nobo(su)"],["jō","shō"]],"24":[["ひがし"],["トウ"],"",["higashi"],["tō"]],"25":[["よ","よ(つ)","よっ(つ)","よん"],["シ"],"",["yo","yo(tsu)","yot(tsu)","yon"],["shi"]],"26":[["いま"],["コン","キン"],"",["ima"],["kon","kin"]],"27":[["かね","かな"],["キン","コン"],"",["kane","kana"],["kin","kon"]],"28":[["ここの","ここの(つ)"],["キュウ","ク"],"",["kokono","kokono(tsu)"],["kyū","ku"]],"29":[["い(る)","い(れる)","はい(る)"],["ニュウ"],"",["i(ru)","i(reru)","hai(ru)"],["nyū"]],"30":[["まな(ぶ)"],["ガク"],"",["mana(bu)"],["gaku"]],"31":[["たか(い)","たか","たか(まる)","たか(める)"],["コウ"],"",["taka(i)","taka","taka(maru)","taka(meru)"],["kō"]],"32":[["まる(い)"],["エン"],"",["maru(i)"],["en"]],"33":[["こ"],["シ","ス"],"",["ko"],["shi","su"]],"34":[["そと","ほか","はず(す)","はず(れる)"],["ガイ","ゲ"],"",["soto","hoka","hazu(su)","hazu(reru)"],["gai","ge"]],"35":[["や","や(つ)","やっ(つ)","よう"],["ハチ"],"",["ya","ya(tsu)","yat(tsu)","yō"],["hachi"]],"36":[["む","む(つ)","むっ(つ)","むい"],["ロク"],"",["mu","mu(tsu)","mut(tsu)","mui"],["roku"]],"37":[["した","しも","もと","さ(げる)","さ(がる)","くだ(る)","くだ(す)","くだ(さる)","お(ろす)","お(りる)"],["カ","ゲ"],"",["shita","shimo","moto","sa(geru)","sa(garu)","kuda(ru)","kuda(su)","kuda(saru)","o(rosu)","o(riru)"],["ka","ge"]],"38":[["く(る)","きた(る)","きた(す)"],["ライ"],"",["ku(ru)","kita(ru)","kita(su)"],["rai"]],"39":[[],["キ","ケ"],"",[],["ki","ke"]],"40":[["ちい(さい)","こ","お"],["ショウ"],"",["chii(sai)","ko","o"],["shō"]],"41":[["なな","なな(つ)","なの"],["シチ"],"",["nana","nana(tsu)","nano"],["shichi"]],"42":[["やま"],["サン"],"",["yama"],["san"]],"43":[["はな(す)","はなし"],["ワ"],"",["hana(su)","hanashi"],["wa"]],"44":[["おんな","め"],["ジョ","ニョ","ニョウ"],"",["onna","me"],["jo","nyo","nyō"]],"45":[["きた"],["ホク"],"",["kita"],["hoku"]],"46":[[],["ゴ"],"",[],["go"]],"47":[[],["ヒャク"],"",[],["hyaku"]],"48":[["か(く)"],["ショ"],"",["ka(ku)"],["sho"]],"49":[["さき"],["セン"],"",["saki"],["sen"]],"50":[["な"],["メイ","ミョウ"],"",["na"],["mei","myō"]],"51":[["かわ"],["セン"],"",["kawa"],["sen"]],"52":[["ち"],["セン"],"",["chi"],["sen"]],"53":[["みず"],["スイ"],"",["mizu"],["sui"]],"54":[["なか(ば)"],["ハン"],"",["naka(ba)"],["han"]],"55":[["おとこ"],["ダン","ナン"],"",["otoko"],["dan","nan"]],"56":[["にし"],["セイ","サイ"],"",["nishi"],["sei","sai"]],"57":[[],["デン"],"",[],["den"]],"58":[[],["コウ"],"",[],["kō"]],"59":[["かた(る)","かた(らう)"],["ゴ"],"",["kata(ru)","kata(rau)"],["go"]],"60":[["つち"],["ド","ト"],"",["tsuchi"],["do","to"]],"61":[["き","こ"],["ボク","モク"],"",["ki","ko"],["boku","moku"]],"62":[["き(く)","き(こえる)"],["ブン","モン"],"",["ki(ku)","ki(koeru)"],["bun","mon"]],"63":[["く(う)","く(らう)","た(べる)"],["ショク","ジキ"],"",["ku(u)","ku(rau)","ta(beru)"],["shoku","jiki"]],"64":[["くるま"],["シャ"],"",["kuruma"],["sha"]],"65":[["なに","なん"],["カ"],"",["nani","nan"],["ka"]],"66":[["みなみ"],["ナン","ナ"],"",["minami"],["nan","na"]],"67":[[],["マン","バン"],"",[],["man","ban"]],"68":[[],["マイ"],"",[],["mai"]],"69":[["しろ","しら","しろ(い)"],["ハク","ビャク"],"",["shiro","shira","shiro(i)"],["haku","byaku"]],"70":[["あめ","あま"],["テン"],"",["ame","ama"],["ten"]],"71":[["はは"],["ボ"],"",["haha"],["bo"]],"72":[["ひ","ほ"],["カ"],"",["hi","ho"],["ka"]],"73":[["みぎ"],["ウ","ユウ"],"",["migi"],["u","yū"]],"74":[["よ(む)"],["ドク","トク","トウ"],"",["yo(mu)"],["doku","toku","tō"]],"75":[["とも"],["ユウ"],"",["tomo"],["yū"]],"76":[["ひだり"],["サ"],"",["hidari"],["sa"]],"77":[["やす(む)","やす(まる)","やす(める)"],["キュウ"],"",["yasu(mu)","yasu(maru)","yasu(meru)"],["kyū"]],"78":[["ちち"],["フ"],"",["chichi"],["fu"]],"79":[["あめ","あま"],["ウ"],"",["ame","ama"],["u"]]};
+const TK={"kdy":"日月金水土木火","knt":"日月気山川水土木天火雨","ktm":"日年時月分後前間今来午先半毎","knm":"一十二三五四九円八六七百千半万","kpl":"国本金円電校車","kpp":"人子女名男母友父","kds":"大長高小半白","ksl":"本生学話書先名校語聞何読","kps":"中後前間上外下右左","kvb":"出行見分生入学来話書聞食読休","kcp":"東北西南"};
+const KR=KD.map((d,i)=>{const im=d[7],ri=im[0]==='r'?+im.slice(1):null,rd=KRD[i],n=im.slice(1);return{id:i,g:d[0],v:'',m:d[1],rk:d[2],nk:9,s:d[3],parts:[...d[4]],ex:d[5],mn:d[6],rad:ri,k:rd[0].slice(0,2).concat(rd[1].slice(0,2)).join(' · '),ip:ri!=null?'p'+nn(ri):'kp'+n,it:ri!=null?'t'+nn(ri):'kt'+n,io:ri!=null?'o'+nn(ri):'ko'+n}});
+const RGI={};RR.forEach(r=>{RGI[r.g]=r.id;if(r.v)RGI[r.v]=r.id});
+const PM={寺:'temple',幺:'thread',夂:'slow feet',卜:'divining',舌:'tongue',申:'lightning',交:'crossed legs',吾:'I',可:'can',売:'sell',聿:'brush'};
+const RDGR={"0":[["ひと"],["ジン","ニン"],"",["hito"],["jin","nin"]],"1":[["かたな"],["トウ"],"",["katana"],["tō"]],"2":[["ちから"],["リョク","リキ"],"",["chikara"],["ryoku","riki"]],"3":[["くち"],["コウ","ク"],"",["kuchi"],["kō","ku"]],"4":[["つち"],["ド","ト"],"",["tsuchi"],["do","to"]],"5":[["やま"],["サン"],"",["yama"],["san"]],"6":[["かわ"],["セン"],"",["kawa"],["sen"]],"7":[["おんな","め"],["ジョ","ニョ","ニョウ"],"",["onna","me"],["jo","nyo","nyō"]],"8":[["こ"],["シ","ス"],"",["ko"],["shi","su"]],"14":[["いぬ"],["ケン"],"犬",["inu"],["ken"]],"16":[["おお","おお(きい)","おお(いに)"],["ダイ","タイ"],"",["ō","ō(kii)","ō(ini)"],["dai","tai"]],"17":[["こころ"],["シン"],"",["kokoro"],["shin"]],"18":[["て","た"],["シュ"],"",["te","ta"],["shu"]],"19":[["ひ","か"],["ニチ","ジツ"],"",["hi","ka"],["nichi","jitsu"]],"20":[["つき"],["ゲツ","ガツ"],"",["tsuki"],["getsu","gatsu"]],"21":[["き","こ"],["ボク","モク"],"",["ki","ko"],["boku","moku"]],"22":[["みず"],["スイ"],"",["mizu"],["sui"]],"23":[["ひ","ほ"],["カ"],"",["hi","ho"],["ka"]],"24":[["た"],["デン"],"",["ta"],["den"]],"25":[["め","ま"],["モク","ボク"],"",["me","ma"],["moku","boku"]],"26":[["いし"],["セキ","シャク","コク"],"",["ishi"],["seki","shaku","koku"]],"27":[["しめ(す)"],["ジ","シ"],"",["shime(su)"],["ji","shi"]],"30":[["こめ"],["ベイ","マイ"],"",["kome"],["bei","mai"]],"31":[["いと"],["シ"],"",["ito"],["shi"]],"32":[["たけ"],["チク"],"",["take"],["chiku"]],"33":[["ころも"],["イ"],"",["koromo"],["i"]],"34":[["い(う)","こと"],["ゲン","ゴン"],"",["i(u)","koto"],["gen","gon"]],"35":[["かい"],[],"",["kai"],[]],"36":[["くるま"],["シャ"],"",["kuruma"],["sha"]],"37":[["かね","かな"],["キン","コン"],"",["kane","kana"],["kin","kon"]],"38":[["かど"],["モン"],"",["kado"],["mon"]],"39":[["あめ","あま"],["ウ"],"",["ame","ama"],["u"]],"41":[["く(う)","く(らう)","た(べる)"],["ショク","ジキ"],"",["ku(u)","ku(rau)","ta(beru)"],["shoku","jiki"]],"43":[["うま","ま"],["バ"],"",["uma","ma"],["ba"]],"44":[["うお","さかな"],["ギョ"],"",["uo","sakana"],["gyo"]],"45":[["とり"],["チョウ"],"",["tori"],["chō"]],"46":[["ひと","ひと(つ)"],["イチ","イツ"],"",["hito","hito(tsu)"],["ichi","itsu"]],"47":[["とお","と"],["ジュウ","ジッ"],"",["tō","to"],["jū","jit-"]],"48":[["や","や(つ)","やっ(つ)","よう"],["ハチ"],"",["ya","ya(tsu)","yat(tsu)","yō"],["hachi"]],"54":[["また"],[],"",["mata"],[]],"58":[["ゆう"],["セキ"],"",["yū"],["seki"]],"59":[[],["スン"],"",[],["sun"]],"60":[["ちい(さい)","こ","お"],["ショウ"],"",["chii(sai)","ko","o"],["shō"]],"62":[[],["コウ","ク"],"",[],["kō","ku"]],"63":[[],["キン"],"",[],["kin"]],"64":[["ゆみ"],["キュウ"],"",["yumi"],["kyū"]],"65":[[],["シ"],"",[],["shi"]],"66":[["ほ(す)","ひ(る)"],["カン"],"",["ho(su)","hi(ru)"],["kan"]],"69":[[],["キン"],"",[],["kin"]],"70":[["かた"],["ホウ"],"",["kata"],["hō"]],"71":[["か(ける)","か(く)"],["ケツ"],"",["ka(keru)","ka(ku)"],["ketsu"]],"72":[["と(まる)","と(める)"],["シ"],"",["to(maru)","to(meru)"],["shi"]],"75":[["うし"],["ギュウ"],"",["ushi"],["gyū"]],"76":[["と"],["コ"],"",["to"],["ko"]],"77":[["たま"],["ギョク"],"",["tama"],["gyoku"]],"78":[["しろ","しら","しろ(い)"],["ハク","ビャク"],"",["shiro","shira","shiro(i)"],["haku","byaku"]],"79":[["さら"],[],"",["sara"],[]],"80":[["や"],["シ"],"",["ya"],["shi"]],"81":[["あな"],["ケツ"],"",["ana"],["ketsu"]],"82":[["た(つ)","た(てる)"],["リツ","リュウ"],"",["ta(tsu)","ta(teru)"],["ritsu","ryū"]],"84":[["ひつじ"],["ヨウ"],"",["hitsuji"],["yō"]],"85":[["は","はね"],["ウ"],"",["ha","hane"],["u"]],"86":[["みみ"],["ジ"],"",["mimi"],["ji"]],"87":[["ふね","ふな"],["シュウ"],"",["fune","funa"],["shū"]],"88":[["むし"],["チュウ"],"",["mushi"],["chū"]],"89":[["い(く)","ゆ(く)","おこな(う)"],["コウ","ギョウ","アン"],"",["i(ku)","yu(ku)","okona(u)"],["kō","gyō","an"]],"90":[["み(る)","み(える)","み(せる)"],["ケン"],"",["mi(ru)","mi(eru)","mi(seru)"],["ken"]],"91":[["かど","つの"],["カク"],"",["kado","tsuno"],["kaku"]],"92":[["はし(る)"],["ソウ"],"",["hashi(ru)"],["sō"]],"93":[["あし","た(りる)","た(る)","た(す)"],["ソク"],"",["ashi","ta(riru)","ta(ru)","ta(su)"],["soku"]],"95":[["さと"],["リ"],"",["sato"],["ri"]],"96":[["あか","あか(い)","あか(らむ)","あか(らめる)"],["セキ","シャク"],"",["aka","aka(i)","aka(ramu)","aka(rameru)"],["seki","shaku"]],"97":[["あお","あお(い)"],["セイ","ショウ"],"",["ao","ao(i)"],["sei","shō"]],"98":[["き","こ"],["コウ","オウ"],"",["ki","ko"],["kō","ō"]],"99":[["くろ","くろ(い)"],["コク"],"",["kuro","kuro(i)"],["koku"]],"100":[["いろ"],["ショク","シキ"],"",["iro"],["shoku","shiki"]]};
+const SPK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 8.8a4.5 4.5 0 0 1 0 6.4"/><path d="M18.2 6.2a8.2 8.2 0 0 1 0 11.6"/></svg>';
+const sayBtn=(t,l)=>'<button class="say" type="button" data-say="'+t+'" aria-label="'+l+'">'+SPK+'</button>';
+const its=a=>a.map(x=>'<span class="it">'+x+'</span>').join(' · ');
+const nmHTML=r=>{if(COL.id==='k')return partsHTML(r);return'<div class="nm"><span class="lb">Radical name</span><span class="kn mc">'+its(r.k.split(' · '))+'</span>'+sayBtn(r.k.replace(/ · /g,'、'),'Play the radical name')+'<br>'+r.ro+'</div>'};
+const chip=(ri,p,plain)=>'<'+(plain?'span':'button type="button" data-rad="'+ri+'"')+' class="chip rl"><b class="mc">'+(p||RR[ri].g)+'</b>'+esc(RR[ri].m.split(/,| ·/)[0].toLowerCase())+'</'+(plain?'span':'button')+'>';
+const partsHTML=(r,plain)=>{
+  if(r.rad!=null)return'<div class="pts"><span class="lb">Radical card</span><div class="chips">'+chip(r.rad,'',plain)+'</div></div>';
+  if(!r.parts.length)return'';
+  return'<div class="pts"><span class="lb">Parts</span><div class="chips">'+r.parts.map(p=>RGI[p]!=null?chip(RGI[p],p,plain):'<span class="chip"><b class="mc">'+p+'</b>'+(PM[p]||'')+'</span>').join('')+'</div></div>';
+};
+const KS='<svg class="ks" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 8.8a4.5 4.5 0 0 1 0 6.4"/></svg>';
+const exHTML=r=>COL.id==='k'?'<div class="exs kx">'+r.ex.map(w=>'<button class="exb" type="button" data-say="'+w[1]+'" aria-label="'+esc(w[0]+', '+w[1]+', '+w[3])+'">'+KS+'<b class="mc">'+w[0]+'</b><span class="kk">'+w[1]+'</span><span class="kr">'+w[2]+'</span><span>'+esc(w[3])+'</span></button>').join('')+'</div>':
+  '<div class="exs">'+r.ex.map(([c,t])=>'<div><b>'+c+'</b><span>'+esc(t)+'</span></div>').join('')+'</div>';
+const metaHTML=r=>COL.id==='k'?'<span>'+r.s+(r.s===1?' stroke':' strokes')+'</span><span>#'+r.rk+' most common</span><span>JLPT N5</span>':
+  '<span>'+r.s+(r.s===1?' stroke':' strokes')+'</span><span>'+(r.nk<=2?'Rare as a radical':'#'+r.rk+' most common')+'</span>'+(r.v?'<span>Variant '+r.v+'</span>':'');
+const rdBlock=(cls,lab,ks,ro,say,sl)=>'<div class="'+cls+'"><div class="rlab"><i>'+lab+'</i>'+sayBtn(say,sl)+'</div><div class="mc rkn">'+its(ks)+'</div><div class="rro">'+its(ro)+'</div></div>';
+const rdHTML=r=>{const d=RDG[r.id];if(!d)return'';return'<div class="rdg">'+(d[2]?'<small>as '+d[2]+'</small>':'')+(d[0].length?rdBlock('kun','訓 kun',d[0],d[3],d[0].map(x=>x.replace(/[()]/g,'')).join('、'),'Play the kun readings'):'')+(d[1].length?rdBlock('on','音 on',d[1],d[4],d[1].join('、'),'Play the on readings'):'')+'</div>'};
+const TR={"ppl": "人女子大立尸卩士欠", "bod": "口目耳手又寸足儿心月頁歹", "spi": "心疒示歹", "sky": "日月夕雨冫", "lnd": "山川水土石厂阝穴冫", "pla": "木艹竹禾米田", "el5": "木火土金水", "mam": "犭馬牛羊角", "brd": "隹鳥羽", "cre": "魚貝虫", "tol": "刀力弓戈斤矢殳工干罒", "bld": "宀广門戸囗阝里行", "clo": "糸衣巾冖", "fod": "食米皿酉亠", "trv": "車舟", "val": "貝金玉", "mov": "彳辶廴行走止足立", "sns": "見言口目耳欠", "hnd": "手又寸攵殳", "num": "一十八", "siz": "大小寸方角", "col": "白赤青黄黒色", "pl": "人口土山女子彳犭阝心手日月木水火田目石示禾米糸衣言貝車金食馬魚冫工巾弓方歹牛玉白矢立耳舟虫角足酉里赤青黒", "pr": "刀力阝月隹頁鳥又卩寸戈攵斤欠殳見色", "pt": "宀艹竹雨亠冖八小士穴罒羊羽山日田大立白", "pb": "儿皿心土木火示糸衣貝力巾大八寸月", "ph": "广疒厂尸戸", "pw": "辶廴走", "pe": "門囗行", "po": "一十夕干止川黄"};
+const CR=[
+ {n:'How common',d:'Ranked by how many of the 2,136 jōyō (everyday) kanji are filed under each radical in dictionaries. Cards play most common first.',lab:{c10:'Top 10 most common',c25:'Top 25 most common',c50:'Top 50 most common',c96:'Less common radicals'},s:[['c10','Top 10',r=>r.rk<=10],['c25','Top 25',r=>r.rk<=25],['c50','Top 50',r=>r.rk<=50],['c96','Less common (51 on)',r=>r.rk>50]]},
+ {n:'People & body',s:[['ppl','People'],['bod','Body parts'],['spi','Mind, health & spirit']]},
+ {n:'Nature',s:[['sky','Sky & weather'],['lnd','Land & water'],['pla','Plants & farming'],['el5','Five elements','木 火 土 金 水']]},
+ {n:'Animals',s:[['mam','Four-legged animals'],['brd','Birds'],['cre','Fish, shells & insects']]},
+ {n:'Things & places',s:[['tol','Tools & weapons'],['bld','Buildings & places'],['clo','Cloth & clothing'],['fod','Food & drink'],['trv','Boats & carts'],['val','Money & treasure']]},
+ {n:'Actions',s:[['mov','Moving & stopping'],['sns','Seeing & speaking'],['hnd','Hand actions']]},
+ {n:'Numbers, size & colour',s:[['num','Numbers'],['siz','Size & direction'],['col','Colour']]},
+ {n:'Position in kanji',pre:'Position',na:1,d:'Where the radical usually sits inside a kanji. Many can sit in more than one place.',s:[['pl','Left side','偏 hen'],['pr','Right side','旁 tsukuri'],['pt','Top','冠 kanmuri'],['pb','Bottom','脚 ashi'],['ph','Hanging over','垂 tare'],['pw','Wrapping under','繞 nyō'],['pe','Enclosing','構 kamae'],['po','No fixed place']]},
+ {n:'Strokes',s:[['s2','1–2 strokes',r=>r.s<=2],['s3','3 strokes',r=>r.s===3],['s4','4 strokes',r=>r.s===4],['s5','5 strokes',r=>r.s===5],['s7','6–7 strokes',r=>r.s>=6&&r.s<=7],['s8','8 or more',r=>r.s>=8]]}
+];
+const CK=[
+ {n:'How common',d:'Ranked by how often each kanji appears in Japanese newspapers. Cards play most common first.',lab:{c10:'Top 10 most common',c25:'Top 25 most common',c50:'Top 50 most common',c80:'Less common kanji'},s:[['c10','Top 10',r=>r.rk<=10],['c25','Top 25',r=>r.rk<=25],['c50','Top 50',r=>r.rk<=50],['c80','Less common (51 on)',r=>r.rk>50]]},
+ {n:'Numbers & time',s:[['knm','Numbers'],['kdy','Days of the week','日 月 火 水 木 金 土'],['ktm','Time & calendar']]},
+ {n:'People & nature',s:[['kpp','People & family'],['knt','Nature & weather']]},
+ {n:'Places & directions',s:[['kcp','Compass points','東 西 南 北'],['kps','Position'],['kpl','Places & things']]},
+ {n:'Doing & describing',s:[['kvb','Actions'],['kds','Describing'],['ksl','School & language']]},
+ {n:'Strokes',s:[['s3','1–3 strokes',r=>r.s<=3],['s4','4 strokes',r=>r.s===4],['s5','5 strokes',r=>r.s===5],['s7','6–7 strokes',r=>r.s>=6&&r.s<=7],['s9','8–9 strokes',r=>r.s>=8&&r.s<=9],['s10','10 or more',r=>r.s>=10]]}
+];
+const COLS={
+ r:{id:'r',R:RR,RDG:RDGR,T:TR,C:CR,noun:'radical',nouns:'radicals',title:'Radicals',sub:'部首 · the building blocks of kanji',seal:'部',bk:'bushu-v1',sk:'bushu-srs-v1',cp:'c',mp:'m',sp:'settings'},
+ k:{id:'k',R:KR,RDG:KRD,T:TK,C:CK,noun:'kanji',nouns:'kanji',title:'N5 Kanji',sub:'漢字 · the 80 kanji of JLPT N5',seal:'漢',bk:'bushu-n5-v1',sk:'bushu-srs-n5-v1',cp:'k',mp:'n',sp:'ksettings'}
+};
+function loadCol(X){
+  const T=X.T,inT=k=>r=>T[k].includes(r.g);
+  X.C.forEach(c=>{c.all=!c.na&&c.s.every(s=>T[s[0]]);c.s.forEach(s=>{if(!s[2]||typeof s[2]==='string'){s.jp=s[2]||'';s[2]=inT(s[0])}})});
+  X.F={all:()=>true};X.L={all:'All '+X.nouns};
+  X.C.forEach((c,ci)=>{if(c.all){const ks=c.s.map(s=>s[0]);X.F['k'+ci]=r=>ks.some(k=>T[k].includes(r.g));X.L['k'+ci]=c.n}c.s.forEach(s=>{X.F[s[0]]=s[2];X.L[s[0]]=c.lab?c.lab[s[0]]:(c.pre?c.pre+' · ':'')+s[1]})});
+  X.st={known:[],pics:true,strokes:true,f:'all',lo:false,order:null,i:0};
+  try{Object.assign(X.st,JSON.parse(localStorage.getItem(X.bk)||'{}'))}catch(e){}
+  if(X.st.f==='learn'){X.st.f='all';X.st.lo=true}
+  X.known=new Set(X.st.known);
+  X.S={};X.M={};X.SET={np:10,listen:true};
+  try{const o=JSON.parse(localStorage.getItem(X.sk)||'{}');if(o.S)X.S=o.S;if(o.M)X.M=o.M;Object.assign(X.SET,o.SET||{})}catch(e){}
+  X.gi={};X.R.forEach(r=>X.gi[r.g]=r.id);
+}
+let COL,R,RDG,T,C,F,L,st,known,S,M,SET;
+function useCol(id){COL=COLS[id];({R,RDG,T,C,F,L,st,known,S,M,SET}=COL);try{localStorage.setItem('bushu-col',id)}catch(e){}}
+Object.values(COLS).forEach(loadCol);
+{let id='r';try{if(localStorage.getItem('bushu-col')==='k')id='k'}catch(e){}useCol(id)}
+const V='?v=16';
+const img=(r,t)=>'<img src="img/'+(t?r.it:r.ip)+'.webp'+V+'" alt=""'+(t?' loading="lazy"':'')+'>';
+const ovl=r=>'<img class="ov" src="img/'+r.io+'.webp'+V+'" alt="">';
+const pre=r=>{if(!r)return;for(const k of [r.ip,r.io]){const m=new Image();m.src='img/'+k+'.webp'+V}};
+const save=()=>{st.known=[...known];try{localStorage.setItem(COL.bk,JSON.stringify(st))}catch(e){}};
+const $=id=>document.getElementById(id);
+const card=$('card');
+let deck=[];
+function build(keep){
+  if(!F[st.f])st.f='all';
+  const ids=(st.order&&st.order.length===R.length)?st.order:R.map(r=>r.id);
+  deck=ids.map(id=>R[id]).filter(r=>F[st.f](r)&&(!st.lo||!mastered(r.id)));
+  if(/^c\d/.test(st.f)&&!st.order)deck.sort((a,b)=>a.rk-b.rk);
+  if(!keep)st.i=0;
+  if(st.i>=deck.length)st.i=0;
+}
+function render(){
+  card.classList.remove('on');
+  $('flab').textContent=L[st.f];
+  $('fcnt').textContent=R.filter(F[st.f]).length;
+  $('fbtn').classList.toggle('on',st.f!=='all');
+  $('fbtn').setAttribute('aria-label','Filter: '+L[st.f]);
+  $('lrn').setAttribute('aria-pressed',!!st.lo);
+  $('pics').setAttribute('aria-checked',!!st.pics);
+  card.classList.toggle('nopic',!st.pics);
+  $('strk').setAttribute('aria-checked',st.strokes!==false);$('shufl').textContent=st.order?'Back to original order':'Shuffle cards';
+  card.classList.toggle('nostroke',st.strokes===false);
+  const n=R.filter(r=>mastered(r.id)).length;
+  $('kn').textContent=n+' of '+R.length+' mastered';
+  $('barI').style.width=(n/R.length*100)+'%';
+  if(!deck.length){
+    card.innerHTML='<div class="face empty"><b>見事 — well done</b><span>Every '+COL.noun+' here is mastered.</span><span>Pick another filter above, or turn off Still learning to see them.</span></div>';
+    $('pos').textContent='Deck empty';updRb();return;
+  }
+  const r=deck[st.i],kn=mastered(r.id);
+  const stamp=kn?'<i class="stamp" aria-label="Mastered">覚</i>':'';
+  card.innerHTML=
+   '<div class="face fr">'+stamp+'<div class="art">'+img(r)+ovl(r)+'</div>'+
+   '<div class="gl mc">'+r.g+'</div><div class="vr">'+(r.v?'also written '+r.v:'')+'</div><div class="hint">Tap to turn · swipe for next</div></div>'+
+   '<div class="face bk">'+stamp+'<div class="top"><div class="hl"><span class="sg mc">'+r.g+'</span>'+nmHTML(r)+'</div><div class="hr"><div class="mn mc">'+r.m+'</div>'+rdHTML(r)+'</div></div>'+
+   '<div class="meta">'+metaHTML(r)+'</div>'+
+   exHTML(r)+
+   '<div class="memo">'+(st.pics?img(r,1):'')+'<p>'+r.mn+'</p></div></div>';
+  card.setAttribute('aria-label',r.g+' flash card, tap to turn');
+  $('pos').textContent='Card '+(st.i+1)+' of '+deck.length;
+  updRb();
+  pre(deck[(st.i+1)%deck.length]);pre(deck[(st.i-1+deck.length)%deck.length]);
+}
+const go=d=>{if(!deck.length)return;st.i=(st.i+d+deck.length)%deck.length;save();render()};
+let busy=false;
+const rm=matchMedia('(prefers-reduced-motion: reduce)');
+const flip=()=>{if(!deck.length||busy)return;if(rm.matches){card.classList.toggle('on');return}busy=true;card.classList.add('turn');setTimeout(()=>{card.classList.toggle('on');card.classList.remove('turn');busy=false},170)};
+let sx=null,moved=false;
+card.addEventListener('pointerdown',e=>{if(e.target.closest('.say,.exb,[data-rad]')){sx=null;return}sx=e.clientX;moved=false});
+card.addEventListener('pointerup',e=>{if(sx===null)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>50){moved=true;go(dx<0?1:-1)}});
+card.addEventListener('click',e=>{if(moved){moved=false;return}const c=e.target.closest('[data-rad]');if(c){openRad(+c.dataset.rad);return}const b=e.target.closest('.say,.exb');if(b&&tts){speak(b.dataset.say,b);return}if(b&&b.classList.contains('say'))return;flip()});
+card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}});
+document.addEventListener('keydown',e=>{
+  if($('rv').classList.contains('open'))return;
+  if($('fm').classList.contains('open')){if(e.key==='Escape')closeFm();return}
+  if($('sheet').classList.contains('open')){if(e.key==='Escape')closeSheet();return}
+  if(e.target===card||!vm.hidden||!$('cmenu').hidden)return;
+  if(e.key===' '&&e.target.closest&&e.target.closest('button'))return;
+  if(e.key==='ArrowRight')go(1);else if(e.key==='ArrowLeft')go(-1);
+  else if(e.key===' '){e.preventDefault();flip()}
+  else if(e.key==='r'&&!e.metaKey&&!e.ctrlKey)openRv();
+  else if(e.key==='p'&&!e.metaKey&&!e.ctrlKey&&card.classList.contains('on')){const b=card.querySelector('.say');if(b&&tts)speak(b.dataset.say,b)}
+  else if(e.key==='s'){st.strokes=st.strokes===false;save();render()}
+});
+$('next').onclick=()=>go(1);$('prev').onclick=()=>go(-1);
+$('lrn').onclick=()=>{st.lo=!st.lo;build();save();render()};
+const cnt=f=>R.filter(f).length;
+const opt=(k,label,jp)=>'<button class="opt" data-f="'+k+'" aria-pressed="'+(st.f===k)+'">'+label+(jp?'<em class="jp">'+jp+'</em>':'')+'<span>'+cnt(F[k])+'</span></button>';
+function openFm(){
+  $('fmb').innerHTML=opt('all',L.all)+C.map((c,ci)=>{
+    const keys=c.s.map(s=>s[0]).concat(c.all?['k'+ci]:[]),cur=keys.includes(st.f);
+    return '<details'+(cur?' open':'')+'><summary class="'+(cur?'cur':'')+'"><i></i>'+c.n+'<small>'+(cur?L[st.f].split(' · ').pop():'')+'</small><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary><div class="sub">'+
+      (c.d?'<p class="note">'+c.d+'</p>':'')+(c.all?opt('k'+ci,'All '+c.n.toLowerCase()):'')+c.s.map(s=>opt(s[0],s[1],s.jp)).join('')+'</div></details>';
+  }).join('');
+  $('fm').classList.add('open');document.body.style.overflow='hidden';$('fmx').focus();
+}
+function closeFm(){$('fm').classList.remove('open');document.body.style.overflow='';$('fbtn').focus()}
+$('fbtn').onclick=openFm;$('fmx').onclick=closeFm;
+$('fm').onclick=e=>{if(e.target===$('fm')){closeFm();return}const b=e.target.closest('.opt');if(!b)return;st.f=b.dataset.f;build();save();render();closeFm()};
+$('pics').onclick=()=>{st.pics=!st.pics;save();render()};
+$('strk').onclick=()=>{st.strokes=st.strokes===false;save();render()};
+$('shuf').onclick=()=>{if(st.order){st.order=null}else{const a=R.map(r=>r.id);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}st.order=a}build();save();render();closeVm()};
+$('turn').onclick=()=>{if(deck.length)flip()};
+const vm=$('vmenu'),vb=$('vbtn');
+function closeVm(f){if(vm.hidden)return;vm.hidden=true;vb.setAttribute('aria-expanded','false');if(f)vb.focus()}
+vb.onclick=e=>{e.stopPropagation();if(vm.hidden){closeCm();vm.hidden=false;vb.setAttribute('aria-expanded','true');vm.querySelector('.vi').focus()}else closeVm()};
+document.addEventListener('click',e=>{if(!vm.hidden&&!e.target.closest('.vw'))closeVm()});
+vm.addEventListener('keydown',e=>{const it=[...vm.querySelectorAll('.vi')],i=it.indexOf(document.activeElement);if(e.key==='Escape'){e.stopPropagation();closeVm(1)}else if(e.key==='ArrowDown'){e.preventDefault();it[(i+1)%it.length].focus()}else if(e.key==='ArrowUp'){e.preventDefault();it[(i-1+it.length)%it.length].focus()}});
+function openSheet(){
+  $('reset').textContent='Reset '+COL.noun+' progress';delete $('reset').dataset.c;$('gr').innerHTML=R.map(r=>'<button data-id="'+r.id+'">'+img(r,1)+(mastered(r.id)?'<i aria-label="Mastered"></i>':'')+'<b>'+r.g+'</b><span>'+r.m+'</span></button>').join('');
+  $('sheet').classList.add('open');$('close').focus();
+}
+function closeSheet(){$('sheet').classList.remove('open');$('grid').focus()}
+$('grid').onclick=openSheet;$('close').onclick=closeSheet;
+$('gr').onclick=e=>{const b=e.target.closest('button');if(!b)return;const id=+b.dataset.id;build();let i=deck.findIndex(r=>r.id===id);if(i<0){st.f='all';st.lo=false;build();i=deck.findIndex(r=>r.id===id)}st.i=i;save();render();closeSheet()};
+$('reset').onclick=()=>{if($('reset').dataset.c){known.clear();for(const i in S)delCloud(COL.cp+i);for(const mk in M)delCloud(COL.mp+mk);for(const k in S)delete S[k];for(const k in M)delete M[k];saveL();st.order=null;st.f='all';st.lo=false;build();save();render();updRb();openSheet();$('reset').textContent='Reset '+COL.noun+' progress';delete $('reset').dataset.c}else{$('reset').dataset.c=1;$('reset').textContent='Tap again to clear all progress and review history'}};
+/* ---------- spaced repetition ---------- */
+const COMP={"休":[0,21],"体":[0,21],"何":[0,3,46],"切":[1,46],"分":[1,48],"前":[1,20,48],"男":[2,24],"動":[2,47,95],"助":[2,20,46],"味":[3,21],"呼":[3],"鳴":[3,23,45],"地":[4],"場":[4,19,46],"坂":[4,53,54],"岩":[3,5,26],"島":[5,45],"峠":[5,46],"州":[6],"順":[6,25,35,42,48],"訓":[3,6,34],"姉":[7,50,63],"好":[7,8],"妹":[7,21],"学":[8,51,60],"字":[8,9,51],"孫":[8,31],"家":[9,51],"安":[7,9,51],"室":[4,9,51],"店":[3,10,53],"庭":[10,53,56,65],"広":[10,53],"行":[0,11],"待":[0,4,11,59],"後":[0,11],"道":[12,25],"近":[12,69],"遠":[3,4,12,33,50],"花":[0,13],"茶":[0,13,21],"薬":[13,19,21,52,78],"猫":[13,14,24],"犯":[14,55],"独":[3,14,88],"院":[9,15,48,49,51],"階":[15,19,78],"都":[4,15,19],"天":[16,46],"太":[16],"夫":[16],"思":[17,24],"悲":[17],"情":[17,20,97],"持":[4,18,59],"打":[18,46],"指":[18,19],"明":[19,20],"時":[4,19,59],"晴":[19,20,97],"朝":[19,20,47,87],"期":[20,47,48],"腕":[9,20,51,55,58],"林":[21],"森":[21],"机":[21],"海":[22],"池":[22],"泳":[22],"焼":[23,46,47,48,49],"灯":[23,46],"熱":[4,23,48,49],"町":[24,46],"畑":[23,24],"界":[0,24],"見":[25,49],"眠":[25],"眼":[25],"砂":[3,26,60],"研":[3,26,47,66],"確":[0,3,9,26,40,51],"神":[19,27],"社":[4,27],"祭":[20,27],"秋":[21,23,28],"私":[21,28],"秒":[21,28,60],"病":[0,29,46],"痛":[29],"疲":[29],"粉":[1,30,48],"料":[30],"精":[20,30,97],"紙":[31],"線":[19,22,31,78],"結":[3,31,65],"箱":[21,25,32],"筆":[32],"答":[0,3,32,46],"初":[1,33],"裏":[19,33,50,95],"製":[1,33,50,63,75],"話":[3,34],"語":[3,34],"読":[3,34,48,49,51,65],"買":[25,35,48,83],"財":[18,25,35,48],"費":[25,35,48,64],"転":[36],"軽":[4,36,54],"輪":[0,36,46,47],"銀":[37],"鉄":[16,37],"鏡":[19,37,49,50,82],"開":[38,47,66],"間":[19,38],"聞":[38,86],"雪":[39],"雲":[39],"電":[19,39],"集":[0,21,40],"雑":[0,21,40],"難":[0,3,13,16,40],"飲":[41,71],"飯":[41,53,54],"館":[3,9,41,51],"顔":[25,35,42,53,82],"頭":[3,25,35,42,48],"題":[0,19,25,35,42,48],"駅":[23,43,48,61],"験":[0,3,23,43,46],"騒":[3,23,43,54,88],"鮮":[23,24,44,84],"鯨":[3,23,24,44,50,60],"鮭":[4,23,24,44],"鶏":[16,23,45],"鳩":[23,45],"下":[46],"上":[46],"世":[46,47],"千":[47],"半":[47],"南":[47,66],"公":[48],"共":[48],"兵":[46,48,69],"元":[48,49],"兄":[3,48,49],"先":[48,49],"京":[3,50,60],"交":[50],"亡":[50],"写":[46,51],"冠":[48,49,51,59],"冗":[51],"冷":[0,46,52],"冬":[52],"凍":[19,21,52],"原":[19,53,60,78],"厚":[8,19,53],"厄":[53,55],"友":[54],"取":[54,86],"受":[51,54,87],"印":[55],"危":[53,55],"即":[55],"建":[56],"延":[56,72],"廷":[56,65],"国":[57,77],"回":[3,57],"図":[57,60],"外":[58],"多":[58],"夜":[0,50,58],"寺":[4,59],"対":[50,59],"射":[59],"少":[60],"尖":[16,60],"尚":[3,60],"屋":[4,61],"局":[3,61],"居":[3,47,61],"左":[62],"差":[62,84],"巧":[62],"市":[50,63,72],"布":[63],"帳":[63],"引":[64],"強":[3,64,88],"弱":[52,64],"声":[4,65],"売":[4,48,49,51,65],"壮":[65],"平":[46,47,66],"年":[47,66],"幸":[4,47,66],"成":[67],"戦":[19,46,60,67],"我":[67],"教":[4,8,68],"数":[7,30,68],"放":[50,68,70],"新":[21,50,69,82],"断":[30,69],"斥":[69],"旅":[0,50,70],"族":[16,50,70,80],"旗":[47,48,50,70],"歌":[3,46,71],"次":[52,71],"欲":[3,71],"正":[46,72],"歩":[60,72],"武":[46,72],"死":[46,58,73],"残":[46,58,67,73],"殖":[25,46,47,58,73],"段":[54,74],"殺":[21,54,74],"殿":[48,54,61,74],"物":[75],"特":[4,59,75],"牧":[68,75],"所":[69,76],"房":[50,70,76],"扉":[76],"王":[77],"球":[22,77],"理":[19,77,95],"百":[19,46,78],"的":[19,78],"皆":[19,78],"盛":[67,79],"盟":[19,20,79],"益":[48,79],"知":[3,16,80],"短":[3,16,80],"矯":[3,16,80],"空":[9,48,51,62,81],"究":[9,48,51,81],"窓":[9,17,48,51,81],"章":[19,47,50,82],"童":[19,50,82,95],"競":[3,48,49,50,82],"置":[25,47,83],"罪":[83],"署":[4,19,83],"美":[16,84],"群":[3,61,84],"義":[67,84],"習":[19,78,85],"翌":[50,82,85],"翼":[24,48,85],"職":[19,67,82,86],"聖":[3,77,86],"船":[3,48,87],"航":[50,87],"般":[54,74,87],"蚊":[3,50,88],"蛇":[3,9,51,88],"虹":[3,62,88],"街":[0,4,11,89],"術":[0,11,21,89],"衛":[0,3,11,89],"親":[21,25,49,50,82,90],"覚":[25,49,51,60,90],"観":[0,25,40,49,90],"解":[1,75,91],"触":[3,88,91],"起":[4,92],"超":[1,3,4,92],"越":[4,53,67,92],"路":[3,93],"跳":[3,48,49,52,93],"踊":[3,93],"酒":[22,46,94],"配":[46,94],"酸":[46,48,49,94],"野":[19,95],"重":[47,95],"量":[19,46,95],"赦":[4,68,96],"静":[20,97],"清":[20,22,97],"横":[21,48,98],"黙":[14,16,19,23,95,99],"墨":[4,19,23,95,99],"艶":[19,47,100]};
+const LOOK=['冫水','土士工干','日目田白月','示衣','刀力','口囗','宀冖穴','广厂疒尸戸','彳行人','辶廴走','大犬矢','木禾米','攵欠殳又','隹鳥','頁貝見目','八儿人','罒皿','艹竹','小子','夕歹','止足走','門戸','金玉','車里田','手牛','方力','赤土','青月','黄田','黒里','亠冖','卩阝','弓方','虫中','羊羽','角刀','舟丹','酉西','雨冖','巾市','玉王'];
+const LOOKK=['人入八','日目白百','土士工','大天太','右石左','木本休来','午牛年','千干十','西四','小少','万方','母毎','東車','見貝','話語読','間聞門','名夕外','先生','上下止','円内','今令','北比','天夫','金全','子学'];
+COLS.r.look=LOOK;COLS.k.look=LOOKK;
+const look=id=>{const g=R[id].g,o=new Set(),gi=COL.gi;COL.look.forEach(s=>{if(s.includes(g))[...s].forEach(c=>{if(c!==g&&gi[c]!=null)o.add(gi[c])})});return[...o]};
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const today=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4-4*36e5)/864e5);
+const dkey=d=>{const t=new Date(d*864e5);return[t.getUTCFullYear()+'-'+String(t.getUTCMonth()+1).padStart(2,'0'),String(t.getUTCDate()).padStart(2,'0')]};
+const saveL=(X=COL)=>{try{localStorage.setItem(X.sk,JSON.stringify({S:X.S,M:X.M,SET:X.SET}))}catch(e){}};
+const stOf=id=>S[id]||(known.has(id)?{n:1,ef:2.5,iv:1,due:today(),lp:0,ls:0,seed:1}:null);
+const mastered=id=>{const s=S[id];return!!s&&s.iv>=21};
+const dayLog=d=>{const[mk,dd]=dkey(d);return(M[mk]&&M[mk][dd])||[0,0,0]};
+
+/* storage: per-person cloud copy when available, this device otherwise */
+let cloud=null,uid=null,sync='local',tts=null;
+const wq={};
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+function queueWrite(docId,get){if(!cloud||!uid||sync==='off')return;const q=wq[docId]||(wq[docId]={busy:false,next:null});q.next=get;if(!q.busy)pump(docId)}
+async function pump(docId){
+  const q=wq[docId];q.busy=true;
+  while(q.next&&sync!=='off'){
+    const get=q.next;q.next=null;const ref=cloud.doc('data/users/'+uid+'/'+docId);
+    try{await ref.set(get())}catch(e){
+      const c=e&&e.code;
+      if(c==='unavailable'||c==='resource_exhausted'){await sleep(900+Math.random()*900);try{await ref.set(get())}catch(e2){}}
+      else{sync='off';showSync();break}
+    }
+  }
+  q.busy=false;
+}
+function delCloud(docId){if(!cloud||!uid||sync==='off')return Promise.resolve();return cloud.doc('data/users/'+uid+'/'+docId).delete().catch(()=>{})}
+const put=(id,s)=>{const X=COL;X.S[id]=s;saveL(X);queueWrite(X.cp+id,()=>X.S[id])};
+const putMonth=mk=>{const X=COL;saveL(X);queueWrite(X.mp+mk,()=>({d:X.M[mk]}))};
+const putSet=()=>{const X=COL;saveL(X);queueWrite(X.sp,()=>({np:X.SET.np,listen:!!X.SET.listen}))};
+function logAns(ok,fresh){const t=today(),[mk,dd]=dkey(t);const m=M[mk]||(M[mk]={});const a=(m[dd]||[0,0,0]).slice();if(ok!=null){a[0]++;if(ok)a[1]++}if(fresh)a[2]++;m[dd]=a;putMonth(mk)}
+const okState=x=>x&&typeof x.iv==='number'&&typeof x.due==='number'&&typeof x.ef==='number';
+(async()=>{
+  try{
+    if(!window.claude||!window.claude.use)return;
+    claude.use('tts').then(t=>{tts=t;if(!t)return;document.body.classList.add('tts');try{t.onState(({state})=>{if(state==='speaking'){spoke=true;clearTimeout(offTimer)}});onStateOK=true}catch(e){}if($('rv').classList.contains('open')&&view==='home')rvHome()}).catch(()=>{});
+    const[db,user]=await Promise.all([claude.use('db'),claude.use('user')]);
+    if(!db||!user)return;
+    const id=await user.id();if(!id)return;
+    cloud=db;uid=id;sync='loading';showSync();
+    const timer=setTimeout(()=>{if(sync==='loading'){sync='slow';showSync()}},10000);
+    let first=true;
+    db.collection('data/users/'+uid).onSnapshot(snap=>{
+      const remote={},chX=new Set(),XS=Object.values(COLS);
+      for(const d of snap.docs){
+        const x=d.data();if(!x)continue;const id=d.id;remote[id]=x;
+        for(const X of XS){
+          if(id[0]===X.cp&&/^.\d+$/.test(id)){const i=+id.slice(1);if(i>=X.R.length||!okState(x))continue;const l=X.S[i];if(!l||(x.ls||0)>(l.ls||0)){X.S[i]={n:+x.n||0,ef:x.ef,iv:x.iv,due:x.due,lp:+x.lp||0,ls:+x.ls||0,lt:x.lt||''};chX.add(X)}}
+          else if(id[0]===X.mp&&/^.\d{4}-\d\d$/.test(id)&&x.d&&typeof x.d==='object'){const mk=id.slice(1),m=X.M[mk]||(X.M[mk]={});for(const dd in x.d){const a=x.d[dd];if(Array.isArray(a)&&a.length===3&&(!m[dd]||a[0]>m[dd][0]||(a[0]===m[dd][0]&&a[2]>m[dd][2]))){m[dd]=a.map(v=>+v||0);chX.add(X)}}}
+          else if(id===X.sp&&first){if([5,10,15,20].includes(x.np)&&x.np!==X.SET.np){X.SET.np=x.np;chX.add(X)}if(typeof x.listen==='boolean'&&x.listen!==X.SET.listen){X.SET.listen=x.listen;chX.add(X)}}
+        }
+      }
+      if(first&&!snap.metadata.fromCache){
+        first=false;clearTimeout(timer);sync='cloud';
+        for(const X of XS){
+          for(const i in X.S){const r=remote[X.cp+i];if(!r||(r.ls||0)<(X.S[i].ls||0))queueWrite(X.cp+i,()=>X.S[i])}
+          for(const mk in X.M){const r=remote[X.mp+mk];if(!r||JSON.stringify(r.d)!==JSON.stringify(X.M[mk]))queueWrite(X.mp+mk,()=>({d:X.M[mk]}))}
+        }
+        showSync();
+      }
+      if(chX.size){chX.forEach(X=>saveL(X));refresh()}
+    },()=>{clearTimeout(timer);sync='off';showSync()});
+  }catch(e){}
+})();
+const syncText=()=>({cloud:'Progress is saved to your Claude account, so it follows you across devices.',loading:'Connecting to your saved progress…',slow:'Can’t reach your saved progress yet. Using this device’s copy for now.',off:'Saved on this device only.',local:'Saved on this device only.'})[sync];
+function showSync(){if(rv.classList.contains('open')&&view==='home'){rvHome();return}const e=$('sync');if(e)e.textContent=syncText()}
+
+/* scheduling (SM-2, Anki-style) */
+const fuzz=iv=>iv<3?iv:Math.max(2,iv+Math.round((Math.random()*2-1)*Math.max(1,iv*.05)));
+function finalize(id,easy,lapsed,type){
+  const t=today(),prev=stOf(id);let s;
+  if(!prev){s={n:1,ef:2.5,lp:0,iv:easy?3:1};logAns(null,true)}
+  else if(lapsed){s=Object.assign({},prev,{iv:1})}
+  else if(prev.seed){s={n:1,ef:2.5,lp:0,iv:easy?4:2}}
+  else{
+    const late=Math.max(0,t-prev.due);s=Object.assign({},prev,{n:(prev.n||0)+1});
+    const iv=Math.max(prev.iv+1,(prev.iv+late/2)*prev.ef*(easy?1.1:1));
+    if(easy)s.ef=Math.min(2.8,prev.ef+.05);
+    s.iv=fuzz(Math.min(365,Math.round(iv)));
+  }
+  delete s.seed;s.due=t+s.iv;s.ls=Date.now();s.lt=type;put(id,s);
+}
+function lapse(id,type){const p=stOf(id),s=Object.assign({},p,{lp:(p.lp||0)+1,ef:Math.max(1.3,p.ef-.2),iv:1,due:today(),ls:Date.now(),lt:type});delete s.seed;put(id,s)}
+
+/* stats */
+function stats(){
+  const t=today();let due=0,fresh=0,lrn=0,mat=0;const fc=[0,0,0,0,0,0,0],lch=[];
+  R.forEach(r=>{const s=stOf(r.id);if(!s){fresh++;return}if(s.iv>=21)mat++;else lrn++;if(s.due<=t){due++;fc[0]++}else if(s.due-t<7)fc[s.due-t]++;if((s.lp||0)>=4)lch.push(r)});
+  const nd=dayLog(t)[2],nl=Math.min(fresh,Math.max(0,SET.np-nd));
+  let first=t;for(const mk in M)for(const dd in M[mk])if(M[mk][dd][0]>0){const[y,m]=mk.split('-');first=Math.min(first,Math.round(Date.UTC(+y,+m-1,+dd)/864e5))}
+  let minDue=Infinity;R.forEach(r=>{const s=S[r.id];if(s&&s.due<minDue)minDue=s.due});
+  let streak=0,d=t;if(!dayLog(d)[0])d--;
+  while(d>=first){if(dayLog(d)[0]>0)streak++;else if(minDue<=d)break;d--}
+  let a=0,c=0;for(let i=0;i<30;i++){const x=dayLog(t-i);a+=x[0];c+=x[1]}
+  lch.sort((x,y)=>stOf(y.id).lp-stOf(x.id).lp);
+  return{t,due,fresh,lrn,mat,fc,lch,nl,streak,acc:a?Math.round(c/a*100):null,doneToday:dayLog(t)[0]};
+}
+
+/* review sheet */
+let view='home',sess=null,cur=null,qn=null;
+const rv=$('rv'),rb=$('rvb');
+function openRv(){view='home';rvHome();rv.classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>{const g=$('go');(g&&!g.disabled?g:$('rvx')).focus()},30)}
+function closeRv(){if(tts)try{tts.stop()}catch(e){}rv.classList.remove('open');document.body.style.overflow='';sess=null;view='home';build(true);render();rb.focus()}
+const head=(t)=>'<div class="rh"><h2 class="mc">'+t+'</h2><button class="ib" id="rvx" aria-label="Close review"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>';
+const dayName=i=>i===0?'Today':i===1?'Tmrw':new Date((today()+i)*864e5).toLocaleDateString(undefined,{weekday:'short',timeZone:'UTC'});
+function rvHome(){
+  view='home';const x=stats(),tot=x.due+x.nl;
+  const mx=Math.max(1,...x.fc);
+  let h=head('Review')+'<div class="paper hero"><div class="row"><div><b>'+x.due+'</b><span>due</span></div><div><b>'+x.nl+'</b><span>new today</span></div></div>'+
+   '<p>'+(tot?'About '+Math.max(1,Math.round((x.due*8+x.nl*25)/60))+' min. Answer from memory; the app checks you and plans the next review.':x.fresh&&x.nl===0?'All done for today. Come back tomorrow, or learn a few more now.':'All caught up. Next review '+(x.fc.slice(1).findIndex(v=>v>0)>=0?dayName(x.fc.slice(1).findIndex(v=>v>0)+1).toLowerCase():'later')+'.')+'</p>'+
+   (sync==='loading'?'<button class="go" id="go" disabled>Loading your progress…</button>':'<button class="go" id="go"'+(tot?'':' disabled')+'>Start review</button>')+
+   (x.fresh&&!x.nl?'<button class="ghost" id="more">Learn 5 more new '+COL.nouns+'</button>':'')+'</div>';
+  h+='<div class="sec"><div class="tiles"><div class="tile"><b>'+x.streak+'</b><span>day streak</span></div><div class="tile"><b>'+(x.acc==null?'–':x.acc+'%')+'</b><span>accuracy, 30 days</span></div><div class="tile"><b>'+x.mat+'</b><span>mastered</span></div></div></div>';
+  const n=R.length,pc=v=>(v/n*100)+'%';
+  h+='<div class="sec"><h3>Your '+R.length+' '+COL.nouns+'</h3><div class="sb"><i style="width:'+pc(x.mat)+';background:var(--moss)"></i><i style="width:'+pc(x.lrn)+';background:var(--shu)"></i></div>'+
+   '<div class="lg"><span style="--c:var(--moss)">Mastered '+x.mat+'</span><span style="--c:var(--shu)">Learning '+x.lrn+'</span><span style="--c:var(--line)">Not started '+x.fresh+'</span></div>'+
+   '<p class="note" style="font-size:13px;color:var(--soft);margin:8px 0 0">Mastered means you know it well enough that its next review is 3 weeks or more away.</p></div>';
+  h+='<div class="sec"><h3>Coming up</h3><div class="fc" role="img" aria-label="Reviews due over the next 7 days: '+x.fc.map((v,i)=>dayName(i)+' '+v).join(', ')+'">'+x.fc.map((v,i)=>'<div><b>'+v+'</b><i style="height:'+(v/mx*78)+'px"></i>'+dayName(i)+'</div>').join('')+'</div></div>';
+  if(x.lch.length)h+='<div class="sec"><h3>Keeps slipping</h3><div class="lch">'+x.lch.slice(0,12).map(r=>'<button data-id="'+r.id+'"><b>'+r.g+'</b>'+esc(r.m)+'</button>').join('')+'</div></div>';
+  h+='<div class="sec"><h3>Settings</h3><div class="setrow"><span>New '+COL.nouns+' a day</span></div><div class="seg" id="np" role="group" aria-label="New '+COL.nouns+' a day">'+[5,10,15,20].map(v=>'<button data-v="'+v+'" aria-pressed="'+(SET.np===v)+'">'+v+'</button>').join('')+'</div>'+
+   (tts?'<div class="setrow" style="margin-top:6px"><span>Listening questions</span><button class="sw" id="lis" role="switch" aria-checked="'+!!SET.listen+'" aria-label="Listening questions"></button></div>':'')+
+   '<p style="font-size:13px;color:var(--soft);margin:8px 0 0">New '+COL.nouns+' come in order of how common they are.</p></div>';
+  h+='<p class="sync" id="sync">'+syncText()+'</p>';
+  rv.innerHTML='<div class="rw">'+h+'</div>';
+}
+function startSession(extra){
+  const x=stats(),t=x.t;
+  const due=R.filter(r=>{const s=stOf(r.id);return s&&s.due<=t}).map(r=>r.id);
+  shuffle(due).sort((a,b)=>stOf(a).due-stOf(b).due);
+  const nl=extra?extra:x.nl;
+  const fresh=R.filter(r=>!stOf(r.id)).sort((a,b)=>a.rk-b.rk).slice(0,nl).map(r=>r.id);
+  const Q=[];let i=0,j=0;
+  while(i<due.length||j<fresh.length){for(let k=0;k<3&&i<due.length;k++)Q.push({id:due[i++],k:'q'});if(j<fresh.length)Q.push({id:fresh[j++],k:'i'})}
+  sess={Q,cards:new Set(due.concat(fresh)),fresh:new Set(fresh),fin:new Set(),fails:{},ans:0,ok:0};
+  next();
+}
+function next(){
+  if(tts)try{tts.stop()}catch(e){}
+  if(!sess.Q.length){summary();return}
+  cur=sess.Q.shift();
+  if(cur.k==='i')intro();else ask();
+}
+const pbar=()=>{const n=sess.cards.size,f=sess.fin.size;return'<div class="rh"><button class="ib" id="rvq" aria-label="End session"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="pb"><i style="width:'+(f/n*100)+'%"></i></div><span class="left">'+(n-f)+' left</span></div>'};
+const vform=r=>r.v?'<small>'+r.v+'</small>':'';
+function compact(id,ex){
+  const r=R[id];
+  return '<div class="paper cc'+(st.strokes===false?' nostroke':'')+'">'+(st.pics?'<div class="art">'+img(r)+ovl(r)+'</div>':'')+
+   '<div class="top"><div class="hl"><span class="sg mc">'+r.g+'</span>'+(COL.id==='k'?partsHTML(r,1):nmHTML(r))+'</div><div class="hr"><div class="mn mc">'+esc(r.m)+'</div>'+rdHTML(r)+'</div></div>'+
+   (ex?exHTML(r):'')+
+   '<div class="memo"><p>'+esc(r.mn)+'</p></div></div>';
+}
+function intro(){
+  view='sess';
+  rv.innerHTML='<div class="rw">'+pbar()+'<div style="text-align:center"><span class="tagn">New '+COL.noun+'</span></div>'+compact(cur.id,1)+'<div class="rspace"></div><button class="go" id="cont">Quiz me on it</button></div>';
+  $('cont').focus({preventScroll:true});
+}
+function pickType(id){
+  const r=R[id],s=stOf(id),fresh=sess.fresh.has(id),failed=sess.fails[id]>0;
+  if(fresh&&!failed&&!(id in sess.fails))return'mean';
+  if(fresh||failed)return Math.random()<.5?'mean':'glyph';
+  const pool=COL.id==='k'?[['mean',3],['glyph',3],['read',2],['word',2]]:[['mean',3],['glyph',3],['name',2]];
+  if(COL.id==='r'&&r.ex.some(([c])=>COMP[c]))pool.push(['find',2]);
+  if(tts&&SET.listen)pool.push(['listen',1]);
+  const p=pool.filter(x=>x[0]!==(s&&s.lt));const tot=p.reduce((a,x)=>a+x[1],0);let v=Math.random()*tot;
+  for(const x of p){v-=x[1];if(v<0)return x[0]}return p[0][0];
+}
+function distract(id,ok,txt){
+  const out=[],used=new Set([id]),seen=new Set([txt?txt(id):'']);
+  const add=c=>{if(out.length>=3||used.has(c)||!ok(c))return;const t=txt?txt(c):'';if(txt&&seen.has(t))return;used.add(c);seen.add(t);out.push(c)};
+  shuffle(look(id)).slice(0,2).forEach(add);
+  shuffle(R.filter(r=>Math.abs(r.s-R[id].s)<=2).map(r=>r.id)).forEach(add);
+  shuffle(R.map(r=>r.id)).forEach(add);
+  return out;
+}
+function ask(){
+  view='sess';const id=cur.id,r=R[id],type=pickType(id),N=COL.noun;let prompt,ids,glyph=true,label,kanji='',word=null;
+  const all=()=>true;
+  if(COL.id==='k'&&(type==='word'||type==='listen')){
+    word=shuffle(r.ex.slice())[0];const ws={};
+    R.forEach(q=>{if(q.id!==id){const o=shuffle(q.ex.filter(w=>w[0]!==word[0]&&w[1]!==word[1]));if(o.length)ws[q.id]=o[0]}});ws[id]=word;
+    const has=c=>!!ws[c];
+    if(type==='word'){prompt='<p class="q">How do you read this word?</p><div class="bigg bigw mc">'+word[0]+'</div>';ids=distract(id,has,c=>ws[c][1]);glyph=false;label=c=>'<span class="mc" style="font-size:19px">'+ws[c][1]+'</span>'}
+    else{prompt='<p class="q">Listen. Which word is this?</p><button class="spk" id="spk" aria-label="Play the word again"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 8.8a4.5 4.5 0 0 1 0 6.4M18.2 6.2a8.2 8.2 0 0 1 0 11.6"/></svg></button>';ids=distract(id,has,c=>ws[c][0]);label=c=>'<span class="mc">'+ws[c][0]+'</span>'}
+  }
+  else if(type==='read'){const rl=c=>{const d=RDG[c];return[d[0][0],d[1][0]].filter(Boolean).join(' · ')};prompt='<p class="q">How is it read?</p><div class="bigg">'+r.g+'</div>';ids=distract(id,all,rl);glyph=false;label=c=>'<span class="mc" style="font-size:18px">'+esc(rl(c))+'</span>'}
+  else if(type==='mean'){prompt='<p class="q">What does this '+N+' mean?</p><div class="bigg">'+r.g+vform(r)+'</div>';ids=distract(id,all,c=>R[c].m);glyph=false;label=c=>esc(R[c].m)}
+  else if(type==='name'){prompt='<p class="q">What is it called?</p><div class="bigg">'+r.g+vform(r)+'</div>';ids=distract(id,all,c=>R[c].k);glyph=false;label=c=>'<span class="mc" style="font-size:19px">'+esc(R[c].k)+'</span>'}
+  else if(type==='glyph'){prompt='<p class="q">Which '+N+' means</p><div class="mean">'+esc(r.m)+'</div>';ids=distract(id,all);label=c=>R[c].g+vform(R[c])}
+  else if(type==='listen'){prompt='<p class="q">Listen. Which '+N+' is this?</p><button class="spk" id="spk" aria-label="Play the name again"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 8.8a4.5 4.5 0 0 1 0 6.4M18.2 6.2a8.2 8.2 0 0 1 0 11.6"/></svg></button>';ids=distract(id,all);label=c=>R[c].g+vform(R[c])}
+  else{const ks=shuffle(r.ex.map(e=>e[0]).filter(c=>COMP[c]));kanji=ks[0];const inK=new Set(COMP[kanji]);prompt='<p class="q">Which radical is part of this kanji?</p><div class="bigg">'+kanji+'</div>';ids=distract(id,c=>!inK.has(c));label=c=>R[c].g+vform(R[c])}
+  const opts=shuffle([id].concat(ids));
+  qn={type,opts,kanji,word,t0:performance.now(),done:false};
+  rv.innerHTML='<div class="rw">'+pbar()+'<div class="paper qc">'+prompt+'</div><div class="ops'+(glyph?' g':'')+'" id="ops">'+opts.map((c,i)=>'<button class="op" data-i="'+i+'"><kbd>'+(i+1)+'</kbd>'+label(c)+'</button>').join('')+'</div><div class="fb" id="fb"></div></div>';
+  if(type==='listen')say();
+}
+function say(){if(!tts)return;if(qn&&qn.word){speak(qn.word[1]);return}const r=R[cur.id];speak(r.k.replace(/ · /g,'、'))}
+let sayEl=null,spoke=false,onStateOK=false,offTimer=0;
+const SOUND_OFF='Sound is off. Tap the speaker button in the corner of the screen to turn it on.';
+function toast(m){const e=$('toast');e.textContent=m;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),4500)}
+function speak(t,el){
+  if(!tts)return;if(sayEl)sayEl.classList.remove('on');sayEl=el||null;if(el)el.classList.add('on');
+  spoke=false;clearTimeout(offTimer);const t0=performance.now();
+  if(onStateOK)offTimer=setTimeout(()=>{if(!spoke)toast(SOUND_OFF)},2500);
+  tts.speak(t,{language:'ja'})
+   .then(()=>{if(!spoke&&(onStateOK||performance.now()-t0<300)){clearTimeout(offTimer);toast(SOUND_OFF)}})
+   .catch(e=>{clearTimeout(offTimer);const c=String(e&&e.code||'');if(c==='busy')toast('Sound can’t play while you’re dictating.');else if(c==='rate_limited')toast('Too many plays in a row. Try again in a moment.');else if(c==='not_granted'||/mute/i.test(c))toast(SOUND_OFF)})
+   .finally(()=>{if(el&&sayEl===el){el.classList.remove('on');sayEl=null}});
+}
+function choose(i){
+  if(!qn||qn.done)return;qn.done=true;
+  const id=cur.id,pick=qn.opts[i],ok=pick===id,fast=performance.now()-qn.t0<3000;
+  const bs=[...document.querySelectorAll('#ops .op')];
+  bs.forEach((b,k)=>{b.disabled=true;if(qn.opts[k]===id)b.classList.add('ok');else if(k===i)b.classList.add('no');else b.classList.add('dim')});
+  sess.ans++;if(ok)sess.ok++;logAns(ok,false);
+  const fresh=sess.fresh.has(id),firstTry=!(id in sess.fails);
+  if(ok){finalize(id,firstTry&&fast&&!fresh,(sess.fails[id]||0)>0&&!fresh,qn.type);sess.fin.add(id)}
+  else{sess.fails[id]=(sess.fails[id]||0)+1;if(!fresh&&sess.fails[id]===1)lapse(id,qn.type);sess.Q.splice(Math.min(3,sess.Q.length),0,{id,k:'q'})}
+  const r=R[id],kx=qn.word?(' · '+qn.word[0]+' '+qn.word[1]+' '+esc(qn.word[3])):qn.kanji?(' · '+qn.kanji+' '+esc((r.ex.find(e=>e[0]===qn.kanji)||[,''])[1])):'';
+  $('fb').innerHTML=(ok?'<div class="msg ok"><i>✓</i>'+(firstTry?'Correct':'Got it this time')+'<span>'+r.g+' '+esc(r.m)+' · '+esc(r.k)+kx+'</span></div>':
+    '<div class="msg no"><i>✕</i>Not quite<span>It will come back in a moment</span></div>'+compact(id,0))+
+    '<button class="go" id="cont">Continue</button>';
+  if(ok){$('rv').querySelector('.pb i').style.width=(sess.fin.size/sess.cards.size*100)+'%';$('rv').querySelector('.left').textContent=(sess.cards.size-sess.fin.size)+' left'}
+  const c=$('cont');c.focus({preventScroll:true});if(!ok)$('fb').scrollIntoView({behavior:rm.matches?'auto':'smooth',block:'start'});
+}
+function summary(){
+  view='sum';const x=stats(),acc=sess.ans?Math.round(sess.ok/sess.ans*100):0;
+  rv.innerHTML='<div class="rw">'+head('Review')+'<div class="paper hero"><div class="done-t">お疲れさま</div><p style="margin:4px 0 0">Session complete</p>'+
+   '<div class="sumg"><div class="tile"><b>'+sess.fin.size+'</b><span>'+COL.nouns+' reviewed</span></div><div class="tile"><b>'+acc+'%</b><span>accuracy</span></div><div class="tile"><b>'+sess.fresh.size+'</b><span>new learned</span></div><div class="tile"><b>'+x.streak+'</b><span>day streak</span></div></div>'+
+   '<p>'+(x.fc[1]?x.fc[1]+' due tomorrow.':'Nothing due tomorrow.')+'</p><button class="go" id="home">Done</button></div><p class="sync" id="sync">'+syncText()+'</p></div>';
+  $('home').focus();sess=null;
+}
+function refresh(){updRb();if(rv.classList.contains('open')&&view==='home')rvHome();else if(!rv.classList.contains('open')){build(true);render()}}
+function updRb(){const x=stats(),n=x.due+x.nl;$('rvn').textContent=n?n:'';rb.setAttribute('aria-label','Review'+(n?', '+n+' due':''))}
+rb.onclick=openRv;
+rv.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.id==='rvx')closeRv();
+  else if(b.id==='go')startSession();
+  else if(b.id==='more')startSession(5);
+  else if(b.id==='home')rvHome();
+  else if(b.id==='rvq'){sess=null;rvHome()}
+  else if(b.id==='cont'){if(view==='sess'&&cur&&cur.k==='i'){sess.Q.splice(Math.min(3,sess.Q.length),0,{id:cur.id,k:'q'})}next()}
+  else if(b.id==='spk')say();
+  else if(b.dataset.say)speak(b.dataset.say,b);
+  else if(b.classList.contains('op'))choose(+b.dataset.i);
+  else if(b.parentNode.id==='np'){SET.np=+b.dataset.v;putSet();rvHome()}
+  else if(b.id==='lis'){SET.listen=!SET.listen;putSet();rvHome()}
+  else if(b.dataset.id){const id=+b.dataset.id;closeRv();st.f='all';st.lo=false;build();st.i=deck.findIndex(q=>q.id===id);save();render()}
+});
+document.addEventListener('keydown',e=>{
+  if(!rv.classList.contains('open'))return;
+  if(e.key==='Escape'){e.preventDefault();if(view==='sess'){sess=null;rvHome()}else closeRv();return}
+  if(view==='sess'&&qn&&!qn.done&&/^[1-4]$/.test(e.key)&&$('ops')){choose(+e.key-1);return}
+},true);
+
+const cm=$('cmenu'),cb=$('colb');
+function closeCm(f){if(cm.hidden)return;cm.hidden=true;cb.setAttribute('aria-expanded','false');if(f)cb.focus()}
+cb.onclick=e=>{e.stopPropagation();if(cm.hidden){closeVm();cm.hidden=false;cb.setAttribute('aria-expanded','true');cm.querySelector('[aria-checked=true]').focus()}else closeCm()};
+document.addEventListener('click',e=>{if(!cm.hidden&&!e.target.closest('.cw'))closeCm()});
+cm.addEventListener('keydown',e=>{const it=[...cm.querySelectorAll('.vi')],i=it.indexOf(document.activeElement);if(e.key==='Escape'){e.stopPropagation();closeCm(1)}else if(e.key==='ArrowDown'){e.preventDefault();it[(i+1)%it.length].focus()}else if(e.key==='ArrowUp'){e.preventDefault();it[(i-1+it.length)%it.length].focus()}});
+cm.onclick=e=>{const b=e.target.closest('[data-col]');if(b){setCol(b.dataset.col);closeCm()}};
+function syncHead(){
+  $('seal').textContent=COL.seal;$('ctitle').textContent=COL.title;$('csub').textContent=COL.sub;
+  cb.setAttribute('aria-label','Collection: '+COL.title+'. Change collection');
+  cm.querySelectorAll('.vi').forEach(b=>b.setAttribute('aria-checked',b.dataset.col===COL.id));
+  const sh=$('sheet');sh.setAttribute('aria-label','All '+COL.nouns);sh.querySelector('h2').textContent='All '+COL.nouns;
+}
+function setCol(id){
+  if(!COLS[id]||COL.id===id)return;
+  if(tts)try{tts.stop()}catch(e){}
+  const p=st.pics,k=st.strokes;save();useCol(id);st.pics=p;st.strokes=k;
+  syncHead();build(true);save();render();
+}
+function openRad(ri){setCol('r');st.f='all';st.lo=false;build();st.i=Math.max(0,deck.findIndex(r=>r.id===ri));save();render();card.focus({preventScroll:true})}
+syncHead();
+build(true);render();
+}
+</script>
+</body>
+</html>

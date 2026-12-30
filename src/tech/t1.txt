@@ -1,0 +1,627 @@
+# dev
+スマホ|スマホ|smartphone|n
+n: Short for スマートフォン.
+q: You want one small thing that makes calls, takes photos and runs apps.
+p: a slim smartphone with a blank pale screen held up in the hand of a woman in an indigo kimono sleeve
+s: [スマホ]で写真を撮ります。= I take photos with my phone.
+s: 新しい[スマホ]がほしいです。= I want a new phone.
+携帯電話|けいたいでんわ|cell phone, mobile phone|n
+n: Often just ケータイ. Forms tend to use the full word.
+q: A form asks for the number of the phone you carry with you.
+p: an old folding flip phone standing half open on a folded indigo cloth, a tiny red tassel on its strap
+s: これは父の[携帯電話]です。= This is my father's cell phone.
+s: 電車の中で[携帯電話]を使わないでください。= Please don't use your cell phone on the train.
+パソコン|パソコン|computer, PC|n
+n: Short for パーソナルコンピューター. Apple's help pages say コンピュータ.
+q: You need a big screen, a keyboard and a mouse at your desk.
+p: a scholar in kimono kneeling at a low wooden desk, typing at a desktop computer whose monitor is blank
+s: 毎日[パソコン]で仕事をします。= I work on a computer every day.
+s: この[パソコン]は少し古いです。= This computer is a little old.
+ノートパソコン|ノートパソコン|laptop|n
+n: ノート here comes from “notebook computer.”
+q: You want a computer that folds shut and fits in your bag.
+p: an open laptop with a blank screen on a wooden veranda, a cup of green tea beside it
+s: 喫茶店で[ノートパソコン]を使います。= I use my laptop at a coffee shop.
+s: この[ノートパソコン]はとても軽いです。= This laptop is very light.
+タブレット|タブレット|tablet|n
+q: You want something flat like a phone, but big enough to draw on.
+p: a small girl in a pink kimono lying on her stomach, drawing with one finger on a flat tablet
+s: [タブレット]で本を読みます。= I read books on my tablet.
+s: 子どもが[タブレット]で遊んでいます。= The child is playing on a tablet.
+画面|がめん|screen|n
+u: rw|[画面]表示と明るさ:> // Display & Brightness, in Settings
+q: You dropped your phone, and the glass you look at is cracked.
+p: a curious tabby cat pressing one paw against the blank glowing screen of a phone that stands upright and is as tall as the cat
+s: [画面]が暗いです。= The screen is dark.
+s: [画面]をタップしてください。= Please tap the screen.
+キーボード|キーボード|keyboard|n
+u: rw|[キーボード]:> // Keyboard, in Settings › General
+q: You want to switch from English letters to Japanese ones.
+p: a computer keyboard with blank keys seen from above, two hands in kimono sleeves resting on it
+s: この[キーボード]は小さいです。= This keyboard is small.
+s: 日本語の[キーボード]を追加します。= I'll add a Japanese keyboard.
+マウス|マウス|mouse (for a computer)|n
+n: Only the computer kind. The animal is ねずみ.
+q: You want to move the arrow on a computer without touching the screen.
+p: a computer mouse with its long cord curled like a tail on a wooden desk, a tiny real mouse sniffing at it
+s: 机の上に[マウス]があります。= There is a mouse on the desk.
+s: 新しい[マウス]を買いました。= I bought a new mouse.
+プリンター|プリンター|printer|n
+q: Your letter is finished, and you need a machine that puts it on paper.
+p: a desktop printer on a low table with a sheet of paper sliding out that shows a small painted Mount Fuji
+s: [プリンター]に紙を入れてください。= Please put paper in the printer.
+s: 会社の[プリンター]は大きいです。= The printer at work is big.
+イヤホン|イヤホン|earphones|n
+q: You want to listen on the train without bothering anyone.
+p: a young man in kimono with closed eyes, smiling, wearing white earphones with thin cords
+s: [イヤホン]で音楽を聞きます。= I listen to music with earphones.
+s: 赤い[イヤホン]を忘れました。= I forgot my red earphones.
+カメラ|カメラ|camera|n
+u: ic|メール|メッセージ|[カメラ]|マップ // App names: Mail, Messages, Camera, Maps
+q: You see a beautiful sunset and want to keep it.
+p: a classic old camera with a leather strap resting on a mossy stone
+s: [カメラ]で花を撮りました。= I took a picture of the flowers with my camera.
+s: スマホの[カメラ]はとてもいいです。= The phone's camera is very good.
+充電器|じゅうでんき|charger|n
+n: 充電 (charging) + 器 (tool).
+q: You packed your phone, but not the thing that gives it power.
+p: a white phone charger plug with its cable coiled neatly beside it on a wooden floor
+s: [充電器]を貸してください。= Please lend me a charger.
+s: かばんの中に[充電器]があります。= There's a charger in my bag.
+バッテリー|バッテリー|battery|n
+n: You'll also hear 電池 (でんち), which covers ordinary batteries too.
+u: rw|[バッテリー]:>|一般:> // Settings: Battery, General
+q: Your phone dies by noon, and you want to know why.
+p: one large upright battery cell of clear glass, its lower third filled with glowing vermilion, the rest empty
+s: [バッテリー]がもうありません。= There's no battery left.
+s: この[バッテリー]は古いです。= This battery is old.
+電源|でんげん|power (on a device)|n
+n: 電源を入れる is “turn on,” and 電源を切る is “turn off.”
+u: pw|スライドで[電源]オフ // Slide to power off
+q: You want to switch the whole device off.
+p: a finger pressing one big round button on a small lacquered box, a soft glow spreading around it
+s: [電源]を切ってください。= Please turn off the power.
+s: パソコンの[電源]を入れます。= I turn on the computer.
+# app
+アプリ|アプリ|app|n
+n: Short for アプリケーション.
+u: li|[アプリ]を削除!|ホーム画面を編集 // Delete App · Edit Home Screen
+q: You want to add a game or a dictionary to your phone.
+p: a lacquered tray with nine small rounded square tiles in soft colours, each holding one tiny picture: a wave, a bird, a flower, a fish, a cloud, a pine, a sun, a boat, a leaf
+s: 新しい[アプリ]を使います。= I'm going to use a new app.
+s: この[アプリ]で漢字を勉強します。= I study kanji with this app.
+ホーム画面|ホームがめん|home screen|n
+u: li|アプリを削除!|[ホーム画面]を編集 // Delete App · Edit Home Screen
+q: You want to go back to the page with all your app icons.
+p: a phone standing upright with rows of small plain rounded coloured squares on its screen, a tiny thatched house beside it
+s: [ホーム画面]にアプリを追加します。= I'll add an app to the home screen.
+s: [ホーム画面]に戻ってください。= Please go back to the home screen.
+ロック画面|ロックがめん|lock screen|n
+u: bt|[ロック画面]|ホーム画面 // Lock Screen · Home Screen
+q: What do you call the screen you see before you unlock your phone?
+p: a phone standing upright whose screen shows one painted old padlock, closed
+s: [ロック画面]に時計があります。= There's a clock on the lock screen.
+s: 犬の写真を[ロック画面]にします。= I'll put a photo of my dog on the lock screen.
+壁紙|かべがみ|wallpaper|n
+n: 壁 (wall) + 紙 (paper). It's also the paper on a real wall.
+u: rw|[壁紙]:>|通知:> // Settings: Wallpaper, Notifications
+q: You want a photo of your cat behind your icons.
+p: a craftsman in a blue work coat brushing a long sheet of wave-patterned paper onto a plain wall
+s: スマホの[壁紙]を変えました。= I changed my phone's wallpaper.
+s: この[壁紙]はきれいですね。= This wallpaper is pretty, isn't it?
+設定|せってい|settings, to set up|sn
+u: ic|[設定]|時計|カレンダー|マップ // App names: Settings, Clock, Calendar, Maps
+q: You want to change how your phone looks and works.
+p: three interlocking wooden gears, the biggest one being turned by a hand
+s: [設定]を開いてください。= Please open Settings.
+s: アラームを六時に[設定]します。= I set the alarm for six.
+通知|つうち|notification|n
+u: rw|[通知]:>|バッテリー:> // Settings: Notifications, Battery
+q: Apps keep popping up with news, and you want fewer of them.
+p: a swallow bringing a small folded letter to an open window, a little brass bell ringing above it
+s: メールの[通知]が来ました。= I got a mail notification.
+s: 夜は[通知]をオフにします。= I turn off notifications at night.
+時計|とけい|clock, watch|n
+u: ic|設定|[時計]|カレンダー|マップ // App names: Settings, Clock, Calendar, Maps
+q: You want to see what time it is in Tokyo.
+p: a round wooden wall clock with a plain dial without any numbers and a swinging pendulum
+s: [時計]のアプリを開きます。= I open the Clock app.
+s: この[時計]は少し高いです。= This watch is a little expensive.
+アラーム|アラーム|alarm|n
+u: tb|世界時計|[アラーム]|タイマー // Clock app: World Clock, Alarms, Timers
+q: You have to wake up at six.
+p: a red alarm clock with two bells on top rattling, a sleepy boy in a futon reaching one arm out to it
+s: 六時に[アラーム]が鳴ります。= The alarm goes off at six.
+s: [アラーム]を止めてください。= Please stop the alarm.
+カレンダー|カレンダー|calendar|n
+u: ic|設定|時計|[カレンダー]|マップ // App names: Settings, Clock, Calendar, Maps
+q: You want to see what you're doing next Friday.
+p: a wall calendar page with a grid of blank squares, one square circled in red, hanging from a nail beside a plum branch
+s: [カレンダー]に予定を入れます。= I put my plans in the calendar.
+s: 来月の[カレンダー]を見ました。= I looked at next month's calendar.
+マップ|マップ|Maps (the app), map|n
+n: The app's name. A map in general is 地図 (ちず).
+u: ic|設定|時計|カレンダー|[マップ] // App names: Settings, Clock, Calendar, Maps
+q: You're lost and need the way to the station.
+p: a phone lying flat, out of whose screen rises a tiny landscape with a winding road, a red bridge and a red pin
+s: [マップ]で駅を探します。= I look for the station in Maps.
+s: [マップ]を開いて、道を見ました。= I opened Maps and checked the way.
+メモ|メモ|note, memo|n
+u: ic|ファイル|[メモ]|計算機|翻訳 // App names: Files, Notes, Calculator, Translate
+q: You want to write down a shopping list.
+p: a hand writing with a pencil on a small yellow notepad, only a few plain wavy lines on the paper
+s: 名前を[メモ]に書きます。= I write the name in a note.
+s: 買い物の[メモ]を忘れました。= I forgot my shopping list.
+連絡先|れんらくさき|contacts, contact details|n
+u: tb|履歴|[連絡先]|留守番電話 // Phone app: Recents, Contacts, Voicemail
+q: You're looking for the list of everyone you know, with their addresses.
+p: an open little address book with four small ink portraits of four different people
+s: 友達を[連絡先]に追加しました。= I added a friend to my contacts.
+s: [連絡先]を教えてください。= Please give me your contact details.
+計算機|けいさんき|calculator|n
+n: The app's name on an iPhone. One on your desk is usually called 電卓 (でんたく).
+u: ic|ファイル|メモ|[計算機]|翻訳 // App names: Files, Notes, Calculator, Translate
+q: You want to split the bill three ways.
+p: a pocket calculator with blank keys lying beside a wooden abacus
+s: [計算機]を使ってもいいですか。= May I use a calculator?
+s: [計算機]はどこにありますか。= Where is the calculator?
+動画|どうが|video|n
+n: iPhone menus also say ビデオ.
+q: You want to watch a funny clip.
+p: a film strip unrolling like a scroll, its frames showing one galloping horse step by step
+s: 猫の[動画]を見ます。= I watch cat videos.
+s: 子どもの[動画]を撮りました。= I took a video of my child.
+音楽|おんがく|music|n
+n: The iPhone app is called ミュージック.
+q: You want to hear your favorite song.
+p: a woman in kimono playing a shamisen, cherry petals drifting from its strings
+s: 歩きながら[音楽]を聞きます。= I listen to music while I walk.
+s: この[音楽]が好きです。= I like this music.
+翻訳|ほんやく|translation, to translate|sn
+u: ic|ファイル|メモ|計算機|[翻訳] // App names: Files, Notes, Calculator, Translate
+q: You have a menu in Japanese and want it in English.
+p: a man in kimono and a man in a western suit talking happily, a small arched bridge joining their two empty speech bubbles
+s: 英語を日本語に[翻訳]します。= I translate English into Japanese.
+s: この[翻訳]は少し難しいです。= This translation is a little difficult.
+# nav
+開く|ひらく|to open|v5
+n: Read ひらく for apps and files. The same kanji read あく is for things that open by themselves, like a door.
+u: st|漢字カード|[開く] // An app you already have: Open
+q: The app is on your phone. Now you want to go into it.
+p: two hands sliding open a paper door onto a bright green garden
+s: アプリを[開きます]。= I open the app.
+s: メールを[開いて]ください。= Please open the email.
+閉じる|とじる|to close|v1
+u: al|エラーが出ました|[閉じる] // An error came up. Close
+q: You've read the pop-up and want it gone.
+p: two hands closing the lid of a black lacquered box with a gold crane on it
+s: ファイルを[閉じます]。= I close the file.
+s: この画面を[閉じて]ください。= Please close this screen.
+戻る|もどる|to go back|v5
+n: On an iPhone, it's often just an arrow at the top left.
+u: br|‹ [戻る]|通知| // Back, from the Notifications page
+q: You want the page you were on before this one.
+p: a traveller in a straw hat turning round on a path and walking back towards a small house
+s: 前の画面に[戻ります]。= I go back to the previous screen.
+s: ホーム画面に[戻って]ください。= Please go back to the home screen.
+次へ|つぎへ|next|exp
+n: へ is the direction particle, so it's said “e”: tsugi e.
+u: br|キャンセル|パスワード|[次へ] // Cancel, Password, Next
+q: You've filled in page 1 of 3 and want page 2.
+p: a row of round stepping stones across a pond, a foot in a straw sandal stepping onto the next stone
+s: 「[次へ]」をタップしてください。= Please tap “Next.”
+s: 名前を書いて、「[次へ]」を押します。= I write my name and press “Next.”
+続ける|つづける|to continue|v1
+u: bt|[続ける]|あとで // Continue · Later
+q: A welcome page is in the way, and you want to go on.
+p: a woman in kimono seen from behind, climbing steadily up a long stone stairway between tall cedars
+s: 日本語の勉強を[続けます]。= I'll continue studying Japanese.
+s: このゲームを[続けて]ください。= Please continue this game.
+完了|かんりょう|done, complete|sn
+u: br|キャンセル|編集|[完了] // Cancel, Edit, Done
+q: You've finished editing, and you're happy with it.
+p: a potter proudly holding up a finished blue bowl, his wheel beside him
+s: 最後に「[完了]」をタップします。= Last, I tap “Done.”
+s: ダウンロードが[完了]しました。= The download is complete.
+キャンセル|キャンセル|cancel|sn
+u: br|[キャンセル]|編集|完了 // Cancel, Edit, Done
+q: You started something by mistake and want to drop it.
+p: a hand with a brush painting one bold vermilion cross over a blank sheet of paper
+s: ホテルを[キャンセル]しました。= I canceled the hotel.
+s: 左の「[キャンセル]」をタップしてください。= Please tap “Cancel” on the left.
+後で|あとで|later|adv
+n: Buttons usually have it in kana: あとで.
+u: bt|続ける|[あとで] // Continue · Later
+q: An app asks you to rate it, and you're busy right now.
+p: a cat asleep on top of a pile of unopened letters, an hourglass beside it
+s: [後で]もう一度見ます。= I'll look at it again later.
+s: [後で]電話します。= I'll call you later.
+検索|けんさく|search|sn
+u: sr|[検索] // The search bar
+q: You want to find one photo among thousands.
+p: a large round magnifying glass held over tall grass, showing a hidden green frog big and clear
+s: 駅の名前を[検索]します。= I search for the name of the station.
+s: [検索]のボタンはどこですか。= Where is the search button?
+確認|かくにん|check, confirm|sn
+u: bt|[確認]|キャンセル // Confirm · Cancel
+q: You want to make sure the address is right before you pay.
+p: an old shopkeeper with round glasses closely checking a row of tea bowls one by one with a raised finger
+s: 名前をもう一度[確認]してください。= Please check the name again.
+s: 今朝、メールを[確認]しました。= I checked my email this morning.
+許可|きょか|permission, to allow|sn
+n: “Allow” is 許可. “Don't Allow” is 許可しない.
+u: al|位置情報の使用を許可しますか？|[許可]|許可しない // Allow it to use your location? Allow · Don't Allow
+q: An app wants to use your microphone, and that's fine with you.
+p: a gatekeeper bowing and holding a wooden gate open for a traveller
+s: カメラの使用を[許可]します。= I allow it to use the camera.
+s: 通知を[許可]しますか。= Do you want to allow notifications?
+表示|ひょうじ|show, display|sn
+u: rw|画面[表示]と明るさ:> // Display & Brightness, in Settings
+q: Your password is just dots, and you want to see the letters.
+p: a hand pulling a cloth away to reveal a blue and white painted vase
+s: ここに天気を[表示]します。= The weather is shown here.
+s: 写真を大きく[表示]してください。= Please show the photo larger.
+選択|せんたく|select, choice|sn
+n: Sounds just like 洗濯 (laundry).
+u: mn|[選択]|すべてを選択|ペースト // Select · Select All · Paste
+q: You want to pick three photos out of the album.
+p: a hand picking the one ripe red persimmon out of a row of five pale green ones
+s: 写真を三枚[選択]します。= I select three photos.
+s: 言語を[選択]してください。= Please select a language.
+再生|さいせい|play (music or video)|sn
+u: bt|▶ [再生]|シャッフル // Play · Shuffle
+q: The video is on your screen, and you want it to start.
+p: an old gramophone with a big flower-shaped horn playing, small petals drifting out of the horn
+s: 動画を[再生]します。= I play the video.
+s: もう一度[再生]してください。= Please play it again.
+停止|ていし|stop|sn
+u: al|アラーム|[停止]|スヌーズ // Alarm: Stop · Snooze
+q: It's ringing at 6 a.m., and you're already up.
+p: a station guard in uniform holding up one white-gloved hand, an old steam locomotive standing still behind him
+s: アラームを[停止]します。= I stop the alarm.
+s: 音楽を[停止]してください。= Please stop the music.
+# edt
+入力|にゅうりょく|enter, type in|sn
+u: fd|名前を[入力] // Enter your name
+q: An empty box is waiting for your name and address.
+p: a hand setting a small blank wooden tile into the empty slot of a long wooden tray of tiles
+s: 名前を[入力]してください。= Please enter your name.
+s: 日本語で[入力]します。= I type in Japanese.
+編集|へんしゅう|edit|sn
+u: br|[編集]|アラーム|＋ // Edit, on the Alarms page
+q: You want to crop a photo and turn it a little.
+p: a hand with scissors trimming the edge of a small painted landscape, a pot of paste beside it
+s: 写真を[編集]します。= I edit the photo.
+s: 動画の[編集]は難しいです。= Editing videos is difficult.
+追加|ついか|add|sn
+u: br|キャンセル|連絡先|[追加] // Cancel, Contacts, Add
+q: You want one more city in your weather app.
+p: a hand placing one more smooth stone on top of a small stack of stones
+s: カレンダーに予定を[追加]します。= I add a plan to the calendar.
+s: 友達を連絡先に[追加]しました。= I added a friend to my contacts.
+変更|へんこう|change|sn
+u: rw|パスワードを[変更]:> // Change Password
+q: Someone knows your password, so you want a different one.
+p: a green caterpillar, a chrysalis and a blue butterfly, side by side on one branch
+s: パスワードを[変更]します。= I change my password.
+s: 時間の[変更]をお願いします。= I'd like to change the time, please.
+保存|ほぞん|save|sn
+u: br|キャンセル|アラーム|[保存] // Cancel, Alarm, Save
+q: You've written something long and don't want to lose it.
+p: two hands laying a rolled scroll inside a wooden chest with iron fittings
+s: 写真を[保存]しました。= I saved the photo.
+s: 右の「[保存]」をタップしてください。= Please tap “Save” on the right.
+削除|さくじょ|delete|sn
+n: On an iPhone, 削除 is usually in red as a warning.
+u: al|この写真を削除しますか？|キャンセル|[削除]! // Delete this photo? Cancel · Delete
+q: You want to get rid of a blurry photo.
+p: a hand dropping a crumpled sheet of paper into a woven bamboo wastebasket
+s: 古い写真を[削除]します。= I delete old photos.
+s: このアプリを[削除]しますか。= Do you want to delete this app?
+共有|きょうゆう|share|sn
+u: li|[共有]|コピー|削除! // Share · Copy · Delete
+q: You want your sister to see this photo too.
+p: two children on a veranda sharing one big slice of watermelon
+s: 写真を家族と[共有]します。= I share photos with my family.
+s: 位置情報を[共有]しますか。= Do you want to share your location?
+コピー|コピー|copy|sn
+u: mn|カット|[コピー]|ペースト // Cut · Copy · Paste
+q: You've selected an address and want the same text somewhere else.
+p: two identical paintings of the same red goldfish side by side, a hand laying down the second one
+s: この言葉を[コピー]してください。= Please copy this word.
+s: [コピー]を二枚お願いします。= Two copies, please.
+ペースト|ペースト|paste|sn
+n: Apple's word. On Android and Windows, the button says 貼り付け (はりつけ).
+u: mn|カット|コピー|[ペースト] // Cut · Copy · Paste
+q: You've copied the address. Now you want it in this message.
+p: a hand gluing a small picture of a plum blossom onto the blank page of an open album, a pot of paste beside it
+s: ここに[ペースト]してください。= Please paste it here.
+s: コピーして、メールに[ペースト]します。= I copy it and paste it into an email.
+取り消す|とりけす|to undo, to take back|v5
+u: li|送信を[取り消す]|編集|コピー // Undo Send · Edit · Copy
+q: You sent a message to the wrong person one second ago.
+p: a man in kimono leaping up to catch a letter that is flying away on the wind
+s: 送信を[取り消します]。= I unsend it.
+s: 今の変更を[取り消して]ください。= Please undo that change.
+更新|こうしん|update, refresh|sn
+u: bt|[更新]|閉じる // Refresh · Close
+q: The page is from this morning, and you want the latest one.
+p: an old torn paper lantern beside the same lantern freshly repapered and glowing, a craftsman kneeling between them
+s: ページを[更新]します。= I refresh the page.
+s: アプリを[更新]しました。= I updated the app.
+印刷|いんさつ|print|sn
+n: iPhone menus say プリント. Computers and offices use 印刷.
+u: li|[印刷]|保存|コピー // Print · Save · Copy
+q: You want this ticket on paper.
+p: a woodblock printer lifting a fresh sheet of paper off a carved block, the sheet showing a blue wave
+s: この写真を[印刷]します。= I print this photo.
+s: 五枚[印刷]してください。= Please print five copies.
+ファイル|ファイル|file|n
+u: ic|[ファイル]|メモ|計算機|翻訳 // App names: Files, Notes, Calculator, Translate
+q: Someone sends you a document as a PDF. What do you call it?
+p: an indigo cloth-bound folder with a string tie, several sheets of blank paper showing at its edge
+s: [ファイル]をメールで送ります。= I send the file by email.
+s: この[ファイル]はとても大きいです。= This file is very big.
+お気に入り|おきにいり|favorites|n
+u: rw|[お気に入り]:24|動画:8 // Photo albums: Favorites, Videos
+q: You want to see only the photos you marked with a heart.
+p: a small girl in kimono hugging a worn cloth rabbit tightly to her chest, eyes closed, smiling
+s: この写真を[お気に入り]に追加します。= I add this photo to my favorites.
+s: 私の[お気に入り]の店です。= It's my favorite shop.
+# msg
+メール|メール|email|n
+u: ic|[メール]|メッセージ|カメラ|マップ // App names: Mail, Messages, Camera, Maps
+q: You want to write to your landlord, with a subject line and a greeting.
+p: a white envelope with a pair of small bird wings flying over the blue sea
+s: 先生に[メール]を書きます。= I write an email to my teacher.
+s: 毎朝[メール]を読みます。= I read my email every morning.
+メッセージ|メッセージ|message|n
+u: ic|メール|[メッセージ]|カメラ|マップ // App names: Mail, Messages, Camera, Maps
+q: You want to send a friend one quick line.
+p: two empty speech bubbles cut from white paper hanging from a flowering plum branch
+s: 友達に[メッセージ]を送ります。= I send a message to a friend.
+s: 母から[メッセージ]が来ました。= A message came from my mother.
+送信|そうしん|send|sn
+u: br|キャンセル|メール|[送信] // Cancel, Mail, Send
+q: Your email is written, and it's ready to go.
+p: two hands releasing a white dove that carries a small letter in its beak
+s: 今、メールを[送信]しました。= I just sent the email.
+s: 上の「[送信]」をタップしてください。= Please tap “Send” at the top.
+返信|へんしん|reply|sn
+u: li|[返信]|全員に返信|転送 // Reply · Reply All · Forward
+q: You got a message and want to answer it.
+p: a woman at a low desk writing a letter with a brush, an opened letter lying beside her, the pages blank
+s: 今晩、[返信]します。= I'll reply tonight.
+s: 友達の[返信]を待っています。= I'm waiting for my friend's reply.
+転送|てんそう|forward (a message)|sn
+u: li|返信|全員に返信|[転送] // Reply · Reply All · Forward
+q: You got an email that your coworker should read too.
+p: a running courier of old Japan handing a letter on to a second runner
+s: このメールを[転送]してください。= Please forward this email.
+s: 写真を母に[転送]しました。= I forwarded the photo to my mother.
+添付|てんぷ|attach, attachment|sn
+u: li|[添付]ファイルを追加|写真を選択 // Add Attachment · Choose Photo
+q: You want a PDF to go along with your email.
+p: a letter with a small photograph of a mountain held to it by a paper clip, the letter blank
+s: 写真をメールに[添付]します。= I attach the photo to the email.
+s: [添付]のファイルを見てください。= Please look at the attached file.
+絵文字|えもじ|emoji|n
+n: 絵 (picture) + 文字 (letter). The English word comes from this one.
+u: sr|[絵文字]を検索 // Search Emoji
+q: You want to put a smiley at the end of your message.
+p: five round rice crackers in a row, each painted with one simple face: laughing, crying, surprised, sleepy, winking
+s: [絵文字]をたくさん使います。= I use a lot of emoji.
+s: この[絵文字]はかわいいです。= This emoji is cute.
+招待|しょうたい|invite, invitation|sn
+u: bt|友達を[招待] // Invite Friends
+q: You want a friend to join your group chat.
+p: a smiling girl in kimono at an open gate beckoning with one hand, lit paper lanterns behind her
+s: 友達を家に[招待]します。= I invite a friend to my house.
+s: 山田さんから[招待]が来ました。= An invitation came from Yamada.
+投稿|とうこう|post (online)|sn
+u: br|キャンセル|写真|[投稿] // Cancel, Photo, Post
+q: You want everyone who follows you to see your lunch.
+p: a man in kimono pinning a painting of a cat to a wooden notice board while two passers-by look on
+s: 猫の写真を[投稿]しました。= I posted a photo of my cat.
+s: 新しい[投稿]を読みます。= I read the new post.
+通話|つうわ|call, talking on the phone|sn
+u: bt|音声[通話]|ビデオ[通話] // Voice Call · Video Call
+q: You'd rather talk than type.
+p: a boy and a girl in two separate little houses talking through two tin cans joined by one long string
+s: 母と一時間[通話]しました。= I was on a call with my mother for an hour.
+s: [通話]が終わりました。= The call has ended.
+着信|ちゃくしん|incoming call|n
+u: rw|[着信]音:> // Ringtone, in Settings
+q: Your phone is ringing, and a name shows on the screen.
+p: an old black telephone ringing so hard that its receiver jumps off the cradle
+s: 知らない人から[着信]がありました。= There was a call from someone I don't know.
+s: [着信]の音が小さいです。= The ringing is quiet.
+留守番電話|るすばんでんわ|voicemail|n
+n: People shorten it to 留守電 (るすでん).
+u: tb|履歴|連絡先|[留守番電話] // Phone app: Recents, Contacts, Voicemail
+q: You missed a call and want to hear what they said.
+p: a quiet empty tatami room with an old telephone on a small table, a little tape recorder turning beside it
+s: [留守番電話]を聞きました。= I listened to the voicemail.
+s: [留守番電話]にメッセージがあります。= There's a message in voicemail.
+電話番号|でんわばんごう|phone number|n
+u: fd|[電話番号] // Phone number
+q: A form wants to know how to call you.
+p: a finger turning the round dial of an old black rotary telephone, the dial blank
+s: [電話番号]を教えてください。= Please tell me your phone number.
+s: ここに[電話番号]を入力します。= I enter my phone number here.
+# set
+音量|おんりょう|volume|n
+u: sl|[音量] // Volume
+q: The movie is too loud.
+p: a row of five bronze temple bells hanging from one beam, from very small on the left to very large on the right
+s: [音量]を上げてください。= Please turn up the volume.
+s: テレビの[音量]が大きいです。= The TV's volume is loud.
+明るさ|あかるさ|brightness|n
+n: 明るい (bright) with さ turns into a noun. 大きさ (size) works the same way.
+u: sl|[明るさ] // Brightness
+q: You're in bed, and the light from your phone hurts your eyes.
+p: a hand turning up a small oil lamp, warm light spreading around it in a soft round glow
+s: 画面の[明るさ]を変えます。= I change the screen brightness.
+s: この[明るさ]で大丈夫ですか。= Is this brightness okay?
+消音|しょうおん|mute, silent|n
+n: Apple's word. In conversation, people say マナーモード.
+u: rw|[消音]モード:1 // Silent Mode, switched on
+q: You're at a concert, and your phone must not ring.
+p: a woman in kimono with one finger to her lips, a bell wrapped in soft cloth beside her
+s: スマホを[消音]にしてください。= Please put your phone on silent.
+s: 映画館で[消音]にします。= I switch to silent at the movie theater.
+機内モード|きないモード|airplane mode|n
+n: 機内 means “inside the plane.”
+u: rw|[機内モード]:0|Wi-Fi:オン // Settings: Airplane Mode, Wi-Fi On
+q: Your plane is about to take off.
+p: an airplane flying above soft clouds and Mount Fuji, seen through one oval cabin window
+s: 飛行機の中で[機内モード]にします。= I switch to airplane mode on the plane.
+s: [機内モード]をオフにしてください。= Please turn off airplane mode.
+充電|じゅうでん|charge, charging|sn
+q: Your phone is at 5%, so you plug it in for the night.
+p: a phone tucked up under a tiny quilt on a small futon as if asleep, a white cable leading from it to a wall socket
+s: 夜、スマホを[充電]します。= I charge my phone at night.
+s: [充電]が終わりました。= Charging is finished.
+言語|げんご|language|n
+u: rw|[言語]と地域:> // Language & Region, in Settings › General
+q: The app is in English, and you want it in Japanese.
+p: three people in the traditional dress of three different countries chatting, each with an empty speech bubble in a different soft colour
+s: アプリの[言語]を変えます。= I change the app's language.
+s: [言語]を日本語にしました。= I set the language to Japanese.
+一般|いっぱん|general|n
+u: rw|[一般]:>|通知:> // Settings: General, Notifications
+q: In Settings, you want the menu with a bit of everything, like dates and language.
+p: a wooden chest of many small drawers, several pulled open, holding thread, keys, a brush and coins
+s: 設定の「[一般]」を開きます。= I open “General” in Settings.
+s: 「[一般]」の中に「言語」があります。= “Language” is inside “General.”
+位置情報|いちじょうほう|location (from your phone)|n
+n: 位置 (position) + 情報 (information).
+u: al|[位置情報]の使用を許可しますか？|許可|許可しない // Allow it to use your location? Allow · Don't Allow
+q: The weather app wants to know where you are.
+p: one large red map pin standing in the middle of a small village between green hills
+s: [位置情報]をオンにします。= I turn on location.
+s: このアプリは[位置情報]を使います。= This app uses your location.
+オン|オン|on|n
+u: rw|Wi-Fi:[オン]|機内モード:0 // Wi-Fi On, Airplane Mode off
+q: The switch is gray, and you want it to work.
+p: a round paper lantern shining brightly, a hand holding its pull cord
+s: 通知を[オン]にします。= I turn notifications on.
+s: アラームは[オン]ですか。= Is the alarm on?
+オフ|オフ|off|n
+u: rw|消音モード:[オフ] // Silent Mode: Off
+q: The switch is green, and you don't want that.
+p: a round paper lantern dark and unlit, a thin wisp of smoke rising from it, seen at night-blue dusk
+s: 機内モードを[オフ]にします。= I turn airplane mode off.
+s: 今、通知は[オフ]です。= Notifications are off now.
+再起動|さいきどう|restart|sn
+n: 再 means “again,” as in 再生 (play).
+u: bt|[再起動]|キャンセル // Restart · Cancel
+q: Your phone is acting strange, so you shut it down and start it again.
+p: a round red daruma doll rocking back upright, two faint traces of its tilt behind it
+s: スマホを[再起動]してください。= Please restart your phone.
+s: パソコンを[再起動]しました。= I restarted the computer.
+# net
+インターネット|インターネット|internet|n
+n: Often shortened to ネット.
+u: al|[インターネット]に接続できません|OK // Can't connect to the internet. OK
+q: News, shops and videos from all over the world: you need this to reach them.
+p: a globe wrapped in fine glowing threads like a silk temari ball
+s: [インターネット]で新聞を読みます。= I read the newspaper on the internet.
+s: ここは[インターネット]が速いです。= The internet is fast here.
+ワイファイ|ワイファイ|Wi-Fi|n
+n: On screens it's written Wi-Fi, as in English.
+u: rw|機内モード:0|[Wi-Fi]:オン // Settings: Airplane Mode, Wi-Fi On
+q: You're at a café and don't want to use up your mobile data.
+p: a small thatched house with three curved arcs rising from its roof like ripples, a cat sitting on the roof
+s: この店に[ワイファイ]はありますか。= Does this shop have Wi-Fi?
+s: [ワイファイ]のパスワードは何ですか。= What's the Wi-Fi password?
+サイト|サイト|website, site|n
+n: Short for ウェブサイト.
+u: sr|[サイト]を検索 // Search websites
+q: You want to read a shop's opening hours on its own page.
+p: an open laptop whose screen shows a small painted shop front with a plain blue curtain
+s: この[サイト]は面白いです。= This site is interesting.
+s: 学校の[サイト]を見ました。= I looked at the school's website.
+リンク|リンク|link|n
+u: li|[リンク]をコピー|共有 // Copy Link · Share
+q: A friend sends blue underlined text that takes you to a page.
+p: two thick rings joined like a chain, one of indigo rope and one of vermilion rope
+s: この[リンク]を開いてください。= Please open this link.
+s: 友達に[リンク]を送りました。= I sent my friend a link.
+ログイン|ログイン|log in|sn
+n: Apple's screens say サインイン.
+u: bt|[ログイン]|新規登録 // Log In · Sign Up
+q: You already have an account and want to get in.
+p: a man in kimono turning a large old key in a wooden door, light coming through the gap
+s: サイトに[ログイン]します。= I log in to the site.
+s: [ログイン]の画面を開きました。= I opened the log-in screen.
+パスワード|パスワード|password|n
+u: fd|[パスワード] // Password
+q: The site wants the secret word only you know.
+p: an old iron padlock with a ring of blank dials, held in two hands
+s: [パスワード]を忘れました。= I forgot my password.
+s: この[パスワード]は短いです。= This password is short.
+アカウント|アカウント|account|n
+u: rw|メール[アカウント]:> // Mail Accounts
+q: You want your own name and profile on a site.
+p: a small round framed portrait of a smiling woman in kimono above an empty wooden name plate
+s: 新しい[アカウント]を作ります。= I make a new account.
+s: この[アカウント]は私のです。= This account is mine.
+登録|とうろく|sign up, register|sn
+u: bt|ログイン|新規[登録] // Log In · Sign Up
+n: 新規登録 is “new registration,” the usual sign-up button on Japanese sites.
+q: You've never used this site and want to join.
+p: a hand writing one simple wavy line with a brush in a thick blank guest book
+s: このサイトに[登録]します。= I sign up for this site.
+s: [登録]は無料です。= Signing up is free.
+ダウンロード|ダウンロード|download|sn
+u: li|[ダウンロード]|共有|コピー // Download · Share · Copy
+q: You want to watch the movie on the plane, so you put it on your phone first.
+p: a wooden bucket being let down on a rope from a white cloud to two waiting hands
+s: アプリを[ダウンロード]します。= I download the app.
+s: [ダウンロード]が遅いです。= The download is slow.
+アップデート|アップデート|update (software)|sn
+u: st|漢字カード|[アップデート] // An app with a new version: Update
+q: Your phone's software has a new version.
+p: two carpenters adding a fresh new upper storey to a small wooden house
+s: スマホを[アップデート]しました。= I updated my phone.
+s: 新しい[アップデート]があります。= There's a new update.
+接続|せつぞく|connect, connection|sn
+u: al|インターネットに[接続]できません|OK // Can't connect to the internet. OK
+q: You want to hook your phone up to the car.
+p: two hands bringing a round plug and a socket together, small sparks between them
+s: インターネットに[接続]します。= I connect to the internet.
+s: [接続]が悪いです。= The connection is bad.
+エラー|エラー|error|n
+u: al|[エラー]が出ました|閉じる // An error came up. Close
+q: Something went wrong, and a warning pops up.
+p: a farmer scratching his head in front of a cart with one broken wheel
+s: [エラー]が出ました。= An error came up.
+s: この[エラー]は何ですか。= What is this error?
+無料|むりょう|free (no charge)|n
+n: The opposite is 有料 (ゆうりょう), paid.
+u: bt|[無料]でダウンロード // Download for Free
+q: You'd like an app, but you don't want to pay.
+p: a smiling dumpling seller giving a skewer of dumplings to a boy and waving away his coin
+s: このアプリは[無料]です。= This app is free.
+s: [無料]の音楽を聞きます。= I listen to free music.
+入手|にゅうしゅ|get (an app)|sn
+n: The “Get” button in the App Store. In conversation, ダウンロードする sounds more natural.
+u: st|漢字カード|[入手] // An app you don't have yet: Get
+q: You're in the App Store and want the app in front of you.
+p: two hands receiving a small wrapped box tied with a red cord
+s: 下の「[入手]」をタップしてください。= Please tap “Get” below.
+s: 無料のアプリを[入手]しました。= I got a free app.
+購入|こうにゅう|buy, purchase|sn
+n: The formal word for 買う. On a button, it means you're about to pay.
+u: bt|[購入]|キャンセル // Buy · Cancel
+q: You want the paid version, and your card is ready.
+p: a woman in kimono at a market stall paying with coins and receiving a small teapot
+s: 新しいゲームを[購入]しました。= I bought a new game.
+s: インターネットで切符を[購入]します。= I buy tickets on the internet.
+履歴|りれき|history, recents|n
+u: tb|[履歴]|連絡先|留守番電話 // Phone app: Recents, Contacts, Voicemail
+q: You want to find a page you were on yesterday.
+p: a long scroll unrolled on a wooden floor showing a winding line of small footprints
+s: 電話の[履歴]を見ます。= I look at the call history.
+s: 検索の[履歴]を削除しました。= I deleted my search history.

@@ -1,0 +1,28 @@
+{
+ "skill": "97be1c24.7ecc294f",
+ "harness": "1.1",
+ "name": "Word of the Day",
+ "prompt": "A Lock Screen widget from my kanji flash-card app: a JLPT N5 word of the day that changes each morning, working through the app's 300 N5 words in turn, with its meaning and reading (kana and romaji). The Home Screen sizes also show an example sentence, the word's painting from the app, and a Next button shows another word.",
+ "look": {
+  "level": 2,
+  "style": "Hanko seal",
+  "idea": "Today's N5 word with its meaning and reading",
+  "hero": "The word carved in a vermilion seal",
+  "archetype": "headline",
+  "palette": "light red ground, deep red seal, dark red ink; deep maroon ground with a pink seal in dark mode",
+  "type": "default, word bold"
+ },
+ "hosts": [
+  "raw.githubusercontent.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}

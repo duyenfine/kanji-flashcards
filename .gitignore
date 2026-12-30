@@ -1,0 +1,7 @@
+build/
+__pycache__/
+*.pyc
+cut/
+cuts.jpg
+tcuts.jpg
+.DS_Store

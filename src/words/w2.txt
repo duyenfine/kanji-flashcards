@@ -1,0 +1,324 @@
+# trv
+バス|バス|bus|n
+p: a rounded 1930s cream and red bus stopped by a country road, passengers stepping in
+s: [バス]で学校へ行きます。= I go to school by bus.
+s: [バス]がまだ来ません。= The bus hasn't come yet.
+飛行機|ひこうき|airplane|n
+p: a silver propeller airliner flying above clouds past the tip of Mount Fuji
+s: [飛行機]で北海道へ行きます。= I'm going to Hokkaido by plane.
+s: [飛行機]は速いです。= Airplanes are fast.
+タクシー|タクシー|taxi|n
+p: a black 1930s taxi with a small roof lamp, its driver holding the door open for a woman in kimono
+s: 駅から[タクシー]に乗りました。= I took a taxi from the station.
+s: [タクシー]は高いから、歩きます。= Taxis are expensive, so I'll walk.
+切符|きっぷ|ticket|n
+p: a hand holding out a small blank cardboard train ticket to a station conductor with a punch
+s: [切符]を二枚ください。= Two tickets, please.
+s: ここで[切符]を買います。= You buy tickets here.
+地図|ちず|map|n
+p: a traveller unfolding a large hand-drawn map with rivers and mountains, no writing
+s: [地図]を見ながら歩きます。= I walk while looking at a map.
+s: 駅で[地図]をもらいました。= I got a map at the station.
+道|みち|road, way|n
+p: a country road winding between rice fields towards distant blue hills
+s: [道]が分かりません。= I don't know the way.
+s: この[道]をまっすぐ行ってください。= Please go straight down this road.
+橋|はし|bridge|n
+p: an arched red wooden bridge over a stream with irises
+s: [橋]を渡ってください。= Please cross the bridge.
+s: あの[橋]は長いです。= That bridge is long.
+隣|となり|next to, next door|n
+p: two small shops side by side sharing one wall, their two owners chatting across the doorsteps, no writing
+s: 銀行の[隣]にあります。= It's next to the bank.
+s: [隣]の人は親切です。= My next-door neighbor is kind.
+近く|ちかく|nearby|n
+p: a small house right beside a train stop, a man stepping from his gate straight onto the platform
+s: 家の[近く]に公園があります。= There's a park near my house.
+s: この[近く]に病院はありますか。= Is there a hospital near here?
+まっすぐ|まっすぐ|straight ahead|adv
+p: a perfectly straight avenue lined with tall trees running to the horizon, one walker
+s: [まっすぐ]行ってください。= Please go straight.
+s: この道を[まっすぐ]歩きます。= I walk straight down this road.
+電車|でんしゃ|train|n
+p: a green electric tram-like train carriage running along a seaside track
+s: [電車]で会社へ行きます。= I go to work by train.
+s: [電車]の中で本を読みます。= I read books on the train.
+車|くるま|car|n
+p: a dark blue 1920s open motor car on a country road with a driver in goggles
+s: 父は[車]が好きです。= My father likes cars.
+s: [車]で海へ行きました。= We went to the ocean by car.
+自転車|じてんしゃ|bicycle|n
+p: an old black bicycle with a wicker basket leaning against a stone wall
+s: [自転車]に乗ることができます。= I can ride a bicycle.
+s: [自転車]で買い物に行きます。= I go shopping by bicycle.
+地下鉄|ちかてつ|subway|n
+p: an underground station with a tiled vaulted ceiling and a yellow subway train arriving
+s: [地下鉄]は便利です。= The subway is convenient.
+s: 東京で[地下鉄]に乗りました。= I took the subway in Tokyo.
+旅行|りょこう|trip, travel|n
+p: a traveller with a small trunk and a walking stick gazing at a bay with sailing boats
+s: 夏に[旅行]がしたいです。= I want to take a trip in summer.
+s: [旅行]はどうでしたか。= How was your trip?
+右|みぎ|right|n
+p: a signpost shaped like a single wooden arrow pointing right at a fork in the road, no writing
+s: [右]に曲がってください。= Please turn right.
+s: [右]の手が痛いです。= My right hand hurts.
+左|ひだり|left|n
+p: a signpost shaped like a single wooden arrow pointing left at a fork in the road, no writing
+s: [左]の道を行ってください。= Please take the road on the left.
+s: 銀行は駅の[左]です。= The bank is to the left of the station.
+前|まえ|front, before|n
+p: a cat sitting directly in front of a closed wooden gate
+s: 家の[前]に車があります。= There's a car in front of the house.
+s: 一週間[前]に来ました。= I came a week ago.
+後ろ|うしろ|behind, back|n
+p: a boy hiding behind a large tree trunk with only his face and one hand showing
+s: いすの[後ろ]に猫がいます。= There's a cat behind the chair.
+s: [後ろ]の人は聞こえますか。= Can the people in the back hear?
+中|なか|inside, middle|n
+p: a cat sitting inside an open wooden box, looking out over the edge
+s: かばんの[中]に傘があります。= There's an umbrella in the bag.
+s: 店の[中]は涼しいです。= It's cool inside the shop.
+# nat
+空|そら|sky|n
+p: a wide blue sky with white summer clouds above a thin line of green fields
+s: [空]が青いです。= The sky is blue.
+s: 鳥が[空]を飛んでいます。= Birds are flying in the sky.
+雪|ゆき|snow|n
+p: snow falling on a thatched cottage and bare trees at night
+s: [雪]が降っています。= It's snowing.
+s: 山に[雪]があります。= There's snow on the mountain.
+風|かぜ|wind|n
+p: a strong wind bending grass and blowing leaves and a man's hat away
+s: 今日は[風]が強いです。= The wind is strong today.
+s: 窓から涼しい[風]が入ります。= A cool breeze comes in through the window.
+海|うみ|ocean, sea|n
+p: long blue waves breaking on a sandy shore with a small sail far out
+s: 夏は[海]で泳ぎます。= I swim in the ocean in summer.
+s: [海]が見たいです。= I want to see the ocean.
+花|はな|flower|n
+p: three chrysanthemums and a morning glory in a slim bamboo vase
+s: きれいな[花]ですね。= What pretty flowers.
+s: 母に[花]をあげました。= I gave my mother flowers.
+犬|いぬ|dog|n
+p: a cheerful reddish Shiba dog standing with its tail curled, looking at the viewer
+s: [犬]と散歩します。= I take a walk with my dog.
+s: 家に[犬]が二匹います。= We have two dogs at home.
+猫|ねこ|cat|n
+p: a tabby cat curled up asleep on a tatami mat beside a small ceramic bowl
+s: [猫]が好きです。= I like cats.
+s: いすの下に[猫]がいます。= There's a cat under the chair.
+動物|どうぶつ|animal|n
+p: a rabbit, a deer, a tanuki and a monkey gathered together in a forest clearing
+s: どんな[動物]が好きですか。= What kind of animals do you like?
+s: 山にいろいろな[動物]がいます。= There are all kinds of animals in the mountains.
+春|はる|spring|n
+p: a cherry tree in full pink blossom beside a stream, petals drifting
+s: [春]は花がきれいです。= The flowers are pretty in spring.
+s: [春]に日本へ行きます。= I'm going to Japan in spring.
+夏|なつ|summer|n
+p: sunflowers under a blazing sun with a glass wind chime hanging from an eave
+s: [夏]は暑いです。= Summer is hot.
+s: [夏]の海が好きです。= I like the ocean in summer.
+秋|あき|autumn, fall|n
+p: red and gold maple trees around a small wooden bridge
+s: [秋]は涼しいです。= Autumn is cool.
+s: 日本の[秋]はきれいです。= Autumn in Japan is beautiful.
+冬|ふゆ|winter|n
+p: a snow-covered pine tree and a frozen pond under a pale grey sky
+s: [冬]は雪が降ります。= It snows in winter.
+s: 寒いから、[冬]は好きじゃないです。= I don't like winter because it's cold.
+晴れ|はれ|sunny weather|n
+p: bright sun in a clear sky over a line of white laundry drying in a garden
+s: 明日は[晴れ]です。= It will be sunny tomorrow.
+s: [晴れ]の日に洗濯をします。= I do laundry on sunny days.
+曇り|くもり|cloudy weather|n
+p: heavy grey clouds covering the sky above a quiet lake and low hills
+s: 今日は[曇り]です。= It's cloudy today.
+s: 朝は[曇り]でした。= It was cloudy in the morning.
+木|き|tree|n
+p: @p21
+s: 庭に大きい[木]があります。= There's a big tree in the garden.
+s: [木]の下で休みます。= I rest under a tree.
+鳥|とり|bird|n
+p: @p45
+s: [鳥]が飛んでいます。= A bird is flying.
+s: あの白い[鳥]は何ですか。= What is that white bird?
+天気|てんき|weather|n
+p: a sky divided from left to right: bright sun, then cloud, then falling rain, over one long green hill
+s: 今日はいい[天気]ですね。= Nice weather today, isn't it?
+s: 明日の[天気]はどうですか。= How will the weather be tomorrow?
+雨|あめ|rain|n
+p: people with umbrellas and straw capes hurrying across a bridge in slanting rain
+s: [雨]が降っています。= It's raining.
+s: きのうは[雨]でした。= It rained yesterday.
+山|やま|mountain|n
+p: @p05
+s: [山]に登ります。= I climb mountains.
+s: あの[山]は高いです。= That mountain is high.
+川|かわ|river|n
+p: a broad gentle river curving through green fields with a small wooden boat
+s: [川]で魚を見ました。= I saw fish in the river.
+s: この[川]の水は冷たいです。= The water in this river is cold.
+# tim
+朝|あさ|morning|n
+p: a rooster crowing on a roof ridge as the red sun rises over misty hills
+s: [朝]は七時に起きます。= In the morning I get up at seven.
+s: 日曜日の[朝]は静かです。= Sunday mornings are quiet.
+昼|ひる|noon, daytime|n
+p: the sun directly overhead above a farmer resting in the small shade of a tree
+s: [昼]は暑いです。= It's hot during the day.
+s: [昼]まで寝ていました。= I was asleep until noon.
+夜|よる|night|n
+p: a full moon over dark rooftops with a few warm lit windows
+s: [夜]、本を読みます。= I read books at night.
+s: 冬は[夜]が長いです。= Nights are long in winter.
+夕方|ゆうがた|early evening|n
+p: a red sunset behind a line of pines, crows flying home
+s: [夕方]に雨が降りました。= It rained in the early evening.
+s: [夕方]まで公園で遊びました。= We played in the park until early evening.
+明日|あした|tomorrow|n
+p: =day
+s: [明日]は休みです。= I'm off tomorrow.
+s: [明日]の朝、会いましょう。= Let's meet tomorrow morning.
+昨日|きのう|yesterday|n
+p: =day
+s: [昨日]は雨でした。= It was rainy yesterday.
+s: [昨日]、何をしましたか。= What did you do yesterday?
+今朝|けさ|this morning|n
+p: >朝
+s: [今朝]、六時に起きました。= I got up at six this morning.
+s: [今朝]は寒かったです。= It was cold this morning.
+今晩|こんばん|tonight|n
+p: >夜
+s: [今晩]、一緒に食べませんか。= Would you like to eat together tonight?
+s: [今晩]、テレビを見ます。= I'm going to watch TV tonight.
+あさって|あさって|the day after tomorrow|n
+p: =day
+s: [あさって]、国へ帰ります。= I'm going back to my country the day after tomorrow.
+s: テストは[あさって]です。= The test is the day after tomorrow.
+今週|こんしゅう|this week|n
+p: =week
+s: [今週]は忙しいです。= I'm busy this week.
+s: [今週]の土曜日に会いましょう。= Let's meet this Saturday.
+去年|きょねん|last year|n
+p: =year
+s: [去年]、日本へ行きました。= I went to Japan last year.
+s: [去年]の冬は寒かったです。= Last winter was cold.
+誕生日|たんじょうび|birthday|n
+p: a round cake with small lit candles on a table and a wrapped gift beside it
+s: [誕生日]はいつですか。= When is your birthday?
+s: 今日は母の[誕生日]です。= Today is my mother's birthday.
+今|いま|now|n
+p: =day
+s: [今]、何時ですか。= What time is it now?
+s: [今]、東京に住んでいます。= I live in Tokyo now.
+今日|きょう|today|n
+p: =day
+s: [今日]は月曜日です。= Today is Monday.
+s: [今日]は暑いですね。= It's hot today, isn't it?
+毎日|まいにち|every day|n
+p: =day
+s: [毎日]日本語を勉強します。= I study Japanese every day.
+s: [毎日]七時に起きます。= I get up at seven every day.
+時間|じかん|time, hour|n
+p: an antique wall clock with a swinging pendulum, hands but a plain face with no numerals
+s: [時間]がありません。= I don't have time.
+s: まだ[時間]があります。= We still have time.
+来週|らいしゅう|next week|n
+p: =week
+s: [来週]、テストがあります。= There's a test next week.
+s: [来週]の水曜日は暇ですか。= Are you free next Wednesday?
+先週|せんしゅう|last week|n
+p: =week
+s: [先週]、映画を見ました。= I watched a movie last week.
+s: [先週]は休みでした。= I was off last week.
+来年|らいねん|next year|n
+p: =year
+s: [来年]、結婚します。= I'm getting married next year.
+s: [来年]は大学生です。= I'll be a university student next year.
+夏休み|なつやすみ|summer vacation|n
+p: children with straw hats running along a beach with a watermelon and a bucket
+s: [夏休み]に海へ行きます。= I'm going to the ocean during summer vacation.
+s: [夏休み]は何をしますか。= What will you do over summer vacation?
+# sch
+宿題|しゅくだい|homework|n
+p: a boy bent over an exercise book at a low table under a lamp, chewing his brush, pages blank
+s: [宿題]はもうしましたか。= Have you done your homework yet?
+s: 今日は[宿題]がたくさんあります。= I have a lot of homework today.
+授業|じゅぎょう|class, lesson|n
+p: rows of pupils at wooden desks raising their hands towards a teacher at a blank board
+s: [授業]は九時からです。= Class starts at nine.
+s: 日本語の[授業]は楽しいです。= Japanese class is fun.
+教室|きょうしつ|classroom|n
+p: an empty wooden classroom with rows of desks and sunlight through tall windows
+s: [教室]に学生がいます。= There are students in the classroom.
+s: [教室]で食べてはいけません。= You must not eat in the classroom.
+テスト|テスト|test|n
+p: a worried student holding a pen over a blank sheet of paper, an hourglass on the desk
+s: 明日、漢字の[テスト]があります。= There's a kanji test tomorrow.
+s: [テスト]は難しかったです。= The test was hard.
+質問|しつもん|question|n
+p: a boy in class with his hand raised high and a puzzled look
+s: [質問]がありますか。= Do you have any questions?
+s: 先生に[質問]をしました。= I asked the teacher a question.
+言葉|ことば|word, language|n
+p: two people talking, light ribbon-like brush swirls flowing from one mouth to the other's ear
+s: この[言葉]の意味は何ですか。= What does this word mean?
+s: 新しい[言葉]を覚えます。= I learn new words.
+漢字|かんじ|kanji|n
+p: a scholar writing one large abstract brushstroke on a long sheet of paper on the floor
+s: [漢字]を読むことができます。= I can read kanji.
+s: この[漢字]は難しいです。= This kanji is difficult.
+紙|かみ|paper|n
+p: sheets of handmade washi paper drying on boards in the sun
+s: [紙]に名前を書いてください。= Please write your name on the paper.
+s: 白い[紙]が三枚あります。= There are three sheets of white paper.
+鉛筆|えんぴつ|pencil|n
+p: three wooden pencils and a small knife with curled shavings
+s: [鉛筆]で書いてください。= Please write in pencil.
+s: [鉛筆]を五本買いました。= I bought five pencils.
+ペン|ペン|pen|n
+p: a fountain pen with a gold nib beside a small bottle of blue ink
+s: [ペン]を貸してください。= Please lend me a pen.
+s: この青い[ペン]は私のです。= This blue pen is mine.
+ノート|ノート|notebook|n
+p: a stack of three stitched notebooks with plain indigo covers, one lying open and blank
+s: [ノート]に漢字を書きます。= I write kanji in my notebook.
+s: [ノート]を忘れました。= I forgot my notebook.
+手紙|てがみ|letter|n
+p: an unrolled letter with faint illegible brush lines, an envelope and a wax seal
+s: 友達に[手紙]を書きました。= I wrote a letter to a friend.
+s: 母から[手紙]が来ました。= A letter came from my mother.
+仕事|しごと|work, job|n
+p: a carpenter planing a long beam, curls of wood falling around him
+s: [仕事]は五時までです。= Work goes until five.
+s: どんな[仕事]をしていますか。= What kind of work do you do?
+会社|かいしゃ|company, office|n
+p: a 1930s office with clerks at wooden desks, a typewriter and an abacus
+s: 電車で[会社]へ行きます。= I go to the office by train.
+s: 父の[会社]は大きいです。= My father's company is big.
+本|ほん|book|n
+p: an open thick book with blank pages lying on a small stack of closed books
+s: [本]を読むのが好きです。= I like reading books.
+s: この[本]は面白いです。= This book is interesting.
+辞書|じしょ|dictionary|n
+p: a very thick leather-bound dictionary with thumb notches, a magnifying glass lying on it
+s: [辞書]を使ってもいいですか。= May I use a dictionary?
+s: 電車に[辞書]を忘れました。= I left my dictionary on the train.
+新聞|しんぶん|newspaper|n
+p: a man reading a large newspaper on a bench, its print only faint grey lines
+s: 毎朝[新聞]を読みます。= I read the newspaper every morning.
+s: これは今日の[新聞]です。= This is today's newspaper.
+英語|えいご|English|n
+p: a small red British telephone box beside a teapot and cup, no writing
+s: [英語]を話すことができます。= I can speak English.
+s: [英語]で書いてください。= Please write it in English.
+日本語|にほんご|Japanese language|n
+p: an ink stone, a brush and a paper scroll before a window with Mount Fuji in the distance
+s: [日本語]は面白いです。= Japanese is interesting.
+s: [日本語]の先生はだれですか。= Who is your Japanese teacher?
+名前|なまえ|name|n
+p: a wooden name plate beside a house gate, blank, a hand hanging it on a nail
+s: [名前]を書いてください。= Please write your name.
+s: 犬の[名前]は何ですか。= What is the dog's name?
