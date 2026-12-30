@@ -1,0 +1,271 @@
+家|house|宀 roof|豕 pig|カ
+族|family group|方 side|矢 arrow|
+頭|head|頁 head|豆 bean|トウ
+飯|cooked rice|飠 food|反 against|めし
+店|shop|广 shelter|占 occupy|テン
+空|sky, empty|穴 hole|工 craft|クウ
+朝|morning|月 moon|日 sun, 十 ten|チョウ
+宿|lodging|宀 roof|亻 person, 百 100|
+題|topic|頁 head|是 right|
+飲|drink|飠 food|欠 yawn|イン
+言|say||*|ゲン
+新|new|斤 axe|立 stand, 木 tree|シン
+私|I, private|禾 grain|厶 self|シ
+顔|face|頁 head|彦 young man|ガン
+部|section|阝 village|立 stand, 口 box|
+屋|shop, house|尸 body|至 arrive|
+病|illness|疒 sickness|丙 third|
+院|institution|阝 hill|完 complete|
+飛|fly||*|
+行|go||*|コウ
+機|machine|木 tree|幾 how many|
+雪|snow|雨 rain|彐 broom|セツ
+昼|daytime|日 sun|尺 ruler, 一 one|チュウ
+授|give, teach|扌 hand|受 receive|
+業|work, study|木 tree||
+起|get up|走 run|己 self|キ
+勉|effort|力 power|免 escape|
+強|strong|弓 bow|厶 self, 虫 insect|
+古|old|口 mouth|十 ten|コ
+甘|sweet||*|カン
+両|both|一 one|山 mountain|
+親|parent|見 see|立 stand, 木 tree|
+目|eye||*|モク
+卵|egg|卩 seal||ラン
+郵|mail|阝 village|垂 hang down|
+便|convenient|亻 person|更 again|
+局|office|尸 body|口 mouth|
+風|wind||*|フウ
+夜|night|夕 evening|亠 lid, 亻 person|ヤ
+教|teach|攵 strike|耂 old, 子 child|キョウ
+室|room|宀 roof|至 arrive|
+寝|sleep|宀 roof|丬 bed|シン
+辛|spicy, bitter||*|シン
+兄|older brother|儿 legs|口 mouth|キョウ
+口|mouth||*|コウ
+肉|meat||*|
+窓|window|穴 hole|厶 self, 心 heart|ソウ
+公|public|八 divide|厶 self|
+園|garden|囗 border|袁 robe|
+切|cut|刀 sword|七 seven|セツ
+符|token|⺮ bamboo|付 attach|
+海|sea|氵 water|毎 every|カイ
+夕|evening||*|
+方|direction, side||*|
+作|make|亻 person|乍 suddenly|サク
+帰|return|巾 cloth|刂 sword, 彐 broom|キ
+習|learn|羽 feathers|白 white|シュウ
+悪|bad|心 heart|亜 next|アク
+暑|hot|日 sun|者 person|ショ
+姉|older sister|女 woman|市 market|シ
+鼻|nose||*|ビ
+魚|fish||*|ギョ
+机|desk|木 tree|几 table|キ
+地|ground|土 earth|也 also|
+図|drawing, map|囗 border||
+花|flower|艹 grass|化 change|カ
+明|bright|日 sun|月 moon|メイ
+日|day, sun||*|
+質|quality|貝 shell|two 斤 axes|
+問|question|口 mouth|門 gate|
+洗|wash|氵 water|先 ahead|セン
+歩|walk|止 stop|少 few|ホ
+覚|remember|見 see|冖 cover|カク
+安|cheap, calm|宀 roof|女 woman|アン
+寒|cold|宀 roof|冫 ice|カン
+弟|younger brother|弓 bow||ダイ
+歯|tooth||*止 stop, 米 rice|シ
+野|field|里 village|予 beforehand|
+菜|vegetable|艹 grass|采 pick|
+喫|consume|口 mouth|契 pledge|
+茶|tea|艹 grass|人 person, 木 tree|サ
+道|road|辶 road|首 neck|ドウ
+犬|dog||*|ケン
+昨|yesterday|日 sun|乍 suddenly|
+葉|leaf|艹 grass|世 world, 木 tree|
+着|wear, arrive|目 eye|羊 sheep|チャク
+走|run||*|ソウ
+忘|forget|心 heart|亡 lost|ボウ
+短|short|矢 arrow|豆 bean|タン
+暖|warm|日 sun|爫 claw, 友 friend|ダン
+願|wish|頁 head|原 plain|ガン
+妹|younger sister|女 woman|未 not yet|マイ
+果|fruit|木 tree|田 rice field|
+物|thing|牛 cow|勿 must not|
+橋|bridge|木 tree|喬 tall|キョウ
+猫|cat|犭 animal|苗 seedling|ビョウ
+今|now|人 person||コン
+漢|China|氵 water|艹 grass|
+字|letter|子 child|宀 roof|
+脱|take off|月 flesh|兌 exchange|ダツ
+乗|ride|丿 slash||ジョウ
+知|know|矢 arrow|口 mouth|チ
+重|heavy|里 village|千 thousand|ジュウ
+涼|cool|氵 water|京 capital|リョウ
+医|medicine|匚 box|矢 arrow|
+者|person|耂 old|日 sun|
+足|foot, leg||*|ソク
+冷|cold|冫 ice|令 order|レイ
+蔵|storehouse|艹 grass|臣 servant|
+庫|warehouse|广 shelter|車 cart|
+隣|next door|阝 hill|米 rice, 舛 feet|リン
+動|move|力 power|重 heavy|
+晩|evening|日 sun|免 escape|
+紙|paper|糸 thread|氏 clan|シ
+開|open|門 gate|廾 hands|カイ
+降|go down|阝 hill|夂 slow feet|コウ
+気|spirit, air|气 steam||
+呂|backbone|口 mouth|another 口 mouth|
+近|near|辶 road|斤 axe|キン
+春|spring|日 sun|三 three, 人 person|シュン
+鉛|lead (metal)|金 metal|八 eight, 口 mouth|
+筆|brush|⺮ bamboo|聿 brush|
+閉|close|門 gate|才 talent|ヘイ
+座|sit|广 shelter|two 人 people, 土 earth|ザ
+暗|dark|日 sun|音 sound|アン
+楽|fun, music|木 tree|白 white|ガク
+薬|medicine|艹 grass|楽 fun|ヤク
+映|reflect|日 sun|央 center|
+画|picture|田 rice field|凵 open box|
+館|hall|飠 food|官 official|
+夏|summer|夂 slow feet|自 self|カ
+週|week|辶 road|周 around|
+立|stand||*|リツ
+貸|lend|貝 shell|代 replace|タイ
+赤|red||*|セキ
+忙|busy|忄 heart|亡 lost|ボウ
+少|a little|小 small|丿 slash|ショウ
+友|friend|又 hand|ナ hand|
+達|reach|辶 road|土 earth, 羊 sheep|
+服|clothes|月 moon|卩 seal, 又 hand|
+牛|cow||*|
+乳|milk|乚 hook|爫 claw, 子 child|
+台|stand|口 mouth|厶 self|
+所|place|戸 door|斤 axe|
+交|exchange|亠 lid|父 father|
+番|turn, number|田 rice field|釆 sort out|
+電|electricity|雨 rain|申 lightning|
+車|car, cart||*|シャ
+秋|autumn|禾 grain|火 fire|シュウ
+去|past, leave|厶 self|土 earth|
+年|year|干 dry||
+消|erase, put out|氵 water|肖 resemble|ショウ
+待|wait|彳 going|寺 temple|タイ
+借|borrow|亻 person|昔 long ago|シャク
+青|blue||*|セイ
+難|difficult|隹 small bird|艹 grass, 夫 man|ナン
+子|child||*|シ
+靴|shoes|革 leather|化 change|カ
+酒|alcohol|酉 sake jar|氵 water|シュ
+庭|garden|广 shelter|廷 court|テイ
+駅|station|馬 horse|尺 ruler|
+冬|winter|冫 ice|夂 slow feet|トウ
+誕|birth|言 words|延 extend|
+生|life, birth||*|
+手|hand||*|シュ
+掃|sweep|扌 hand|帚 broom|
+除|remove|阝 hill|余 surplus|
+撮|take a photo|扌 hand|最 most|サツ
+早|early|日 sun|十 ten|ソウ
+痛|pain|疒 sickness|甬 path|ツウ
+母|mother||*|ボ
+帽|hat|巾 cloth|冒 risk|
+料|materials, fee|斗 scoop|米 rice|
+理|reason|王 jewel|里 village|
+階|floor, story|阝 hill|皆 everyone|
+段|step|殳 strike||
+町|town|田 rice field|丁 nail|チョウ
+自|oneself||*|
+転|turn, roll|車 cart|云 say|
+晴|clear up|日 sun|青 blue|セイ
+仕|serve|亻 person|士 warrior|
+事|thing, matter|亅 hook|口 mouth|
+濯|rinse|氵 water|羽 wings, 隹 bird|
+泳|swim|氵 water|永 eternity|エイ
+始|begin|女 woman|台 stand|シ
+遠|far|辶 road|袁 robe|エン
+父|father||*|フ
+眼|eye|目 eye|艮 stubborn|
+鏡|mirror|金 metal|竟 end|
+弁|speech|廾 hands|厶 self|
+当|hit, right|⺌ small|彐 broom|
+建|build|廴 stride|聿 brush|
+下|below|一 one|卜 divining|
+鉄|iron|金 metal|失 lose|
+曇|cloudy|日 sun|雲 cloud|ドン
+会|meet|人 person|云 say|カイ
+社|company|礻 altar|土 earth|
+住|live|亻 person|主 master|ジュウ
+遊|play|辶 road|方 side, 子 child|ユウ
+終|end|糸 thread|冬 winter|シュウ
+好|like|女 woman|子 child|コウ
+男|man|田 rice field|力 power|
+人|person||*|
+傘|umbrella|人 person|four more 人, 十 ten|サン
+菓|sweets|艹 grass|果 fruit|
+写|copy|冖 cover|与 give|
+真|true|目 eye|十 ten, 八 eight|
+書|write|曰 say|聿 brush|ショ
+旅|trip|方 side||
+鳥|bird||*|チョウ
+毎|every|母 mother||
+本|book, origin|木 tree|一 one|もと
+使|use|亻 person|吏 official|シ
+働|work|亻 person|動 move|ドウ
+見|see||*目 eye, 儿 legs|ケン
+静|quiet|青 blue|争 conflict|セイ
+嫌|dislike|女 woman|兼 combine|ケン
+女|woman||*|
+砂|sand|石 stone|少 few|
+糖|sugar|米 rice|唐 Tang China|
+箱|box|⺮ bamboo|相 each other|
+学|study|子 child|冖 cover|
+校|school|木 tree|交 exchange|
+右|right|口 mouth|ナ hand|ウ
+木|tree, wood||*|モク
+時|time|日 sun|寺 temple|
+間|between|門 gate|日 sun|
+辞|word|辛 bitter|舌 tongue|
+買|buy|貝 shell|罒 net|バイ
+聞|hear, ask|耳 ear|門 gate|ブン
+大|big||*|ダイ
+丈|length|一 one||
+夫|man, husband|大 big|一 one|
+皿|plate||*|
+銀|silver|金 metal|艮 stubborn|
+左|left|工 craft|ナ hand|サ
+天|sky, heaven|大 big|一 one|
+来|come|木 tree||ライ
+売|sell|士 warrior|冖 cover, 儿 legs|バイ
+話|talk|言 words|舌 tongue|ワ
+小|small||*|ショウ
+暇|free time|日 sun||カ
+一|one||*|
+緒|cord|糸 thread|者 person|
+国|country|囗 border|玉 jewel|コク
+前|front, before|刂 sword|月 moon|ゼン
+雨|rain||*|ウ
+先|ahead, before|儿 legs||
+英|England|艹 grass|央 center|
+語|language|言 words|五 five, 口 mouth|
+読|read|言 words|売 sell|ドク
+高|tall, expensive||*|コウ
+面|face, surface||*|
+白|white||*|ハク
+耳|ear||*|ジ
+入|enter||*|ニュウ
+後|behind, after|彳 going|幺 thread, 夂 slow feet|ゴ
+山|mountain||*|サン
+食|eat||*|ショク
+長|long||*|チョウ
+上|above|一 one|卜 divining|
+全|all, whole|入 enter|王 king|
+金|gold, money||*|キン
+水|water||*|スイ
+出|go out|凵 open box|山 mountain|シュツ
+中|inside, middle|丨 line|口 mouth|チュウ
+川|river||*|セン
+休|rest|亻 person|木 tree|キュウ
+名|name|口 mouth|夕 evening|
+分|divide|刀 sword|八 divide|ブン
+元|origin|儿 legs|二 two|

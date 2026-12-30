@@ -1,0 +1,300 @@
+家族|写真を家族と共有します。=Shashin o kazoku to kyōyū shimasu.=I share photos with my family.
+頭|頭が痛いから、医者に行きます。=Atama ga itai kara, isha ni ikimasu.=My head hurts, so I'm going to the doctor.
+ご飯|父はご飯を作っています。=Chichi wa gohan o tsukutte imasu.=My father is cooking a meal.
+家|友達を家に招待します。=Tomodachi o ie ni shōtai shimasu.=I invite a friend to my house.
+店|あの店は静かでしょう。=Ano mise wa shizuka deshō.=That place is probably quiet.
+バス|電車はバスより速いです。=Densha wa basu yori hayai desu.=Trains are faster than buses.
+空|どうして空は青いですか。=Dōshite sora wa aoi desu ka.=Why is the sky blue?
+朝|朝ごはんを食べません。=Asagohan o tabemasen.=I don't eat breakfast.
+宿題|宿題はもう終わりました。=Shukudai wa mō owarimashita.=My homework is already finished.
+飲む|コーヒーを飲みますか。=Kōhī o nomimasu ka.=Will you have some coffee?
+する|毎日散歩をします。=Mainichi sanpo o shimasu.=I take a walk every day.
+言う|母に「ありがとう」と言いました。=Haha ni arigatō to iimashita.=I said “thank you” to my mother.
+新しい|新しい本を買いました。=Atarashii hon o kaimashita.=I bought a new book.
+おいしい|この店のすしはおいしいですよ。=Kono mise no sushi wa oishii desu yo.=The sushi at this shop is good, you know.
+おはようございます|みなさん、おはようございます。=Minasan, ohayō gozaimasu.=Good morning, everyone.
+私|私のお気に入りの店です。=Watashi no okiniiri no mise desu.=It's my favorite shop.
+顔|朝起きて、顔を洗います。=Asa okite, kao o araimasu.=In the morning I get up and wash my face.
+パン|パンとたまごを食べました。=Pan to tamago o tabemashita.=I ate bread and eggs.
+部屋|部屋から出てください。=Heya kara dete kudasai.=Please leave the room.
+病院|この近くに病院はありますか。=Kono chikaku ni byōin wa arimasu ka.=Is there a hospital near here?
+飛行機|飛行機が空を飛んでいます。=Hikōki ga sora o tonde imasu.=A plane is flying in the sky.
+雪|冬は雪が降ります。=Fuyu wa yuki ga furimasu.=It snows in winter.
+昼|もう昼ごはんを食べましたか。=Mō hirugohan o tabemashita ka.=Did you eat lunch already?
+授業|授業の時、寝てはいけません。=Jugyō no toki, nete wa ikemasen.=You must not sleep in class.
+起きる|あしたは早く起きます。=Ashita wa hayaku okimasu.=I'll get up early tomorrow.
+ある|駅の前に銀行があります。=Eki no mae ni ginkō ga arimasu.=There's a bank in front of the station.
+勉強する|毎日日本語を勉強します。=Mainichi Nihongo o benkyō shimasu.=I study Japanese every day.
+古い|古い写真を削除します。=Furui shashin o sakujo shimasu.=I delete old photos.
+甘い|このりんごは甘いです。=Kono ringo wa amai desu.=This apple is sweet.
+こんにちは|こんにちは。いい天気ですね。=Konnichiwa. Ii tenki desu ne.=Hello. Nice weather, isn't it?
+両親|両親に電話をかけます。=Ryōshin ni denwa o kakemasu.=I call my parents.
+目|目を閉じてください。=Me o tojite kudasai.=Please close your eyes.
+卵|朝、卵を一つ食べます。=Asa, tamago o hitotsu tabemasu.=I eat one egg in the morning.
+ドア|ドアのかぎを忘れました。=Doa no kagi o wasuremashita.=I forgot the door key.
+郵便局|郵便局は五時に閉まります。=Yūbinkyoku wa goji ni shimarimasu.=The post office closes at five.
+タクシー|駅までタクシーで行きましょうか。=Eki made takushī de ikimashō ka.=Shall we go to the station by taxi?
+風|涼しい風が入ります。=Suzushii kaze ga hairimasu.=A cool breeze is coming in.
+夜|夜は通知をオフにします。=Yoru wa tsūchi o ofu ni shimasu.=I turn off notifications at night.
+教室|教室に先生がいます。=Kyōshitsu ni sensei ga imasu.=There is a teacher in the classroom.
+寝る|本を読んで、寝ます。=Hon o yonde, nemasu.=I read a book and then go to bed.
+いる|兄は今、家にいます。=Ani wa ima, ie ni imasu.=My older brother is at home now.
+教える|母は英語を教えています。=Haha wa eigo o oshiete imasu.=My mother teaches English.
+いい|この本を借りてもいいですか。=Kono hon o karite mo ii desu ka.=May I borrow this book?
+辛い|辛い食べ物が好きです。=Karai tabemono ga suki desu.=I like spicy food.
+こんばんは|みなさん、こんばんは。=Minasan, konbanwa.=Good evening, everyone.
+お兄さん|お兄さんはどこにいますか。=Oniisan wa doko ni imasu ka.=Where is your older brother?
+口|口の中が痛いです。=Kuchi no naka ga itai desu.=The inside of my mouth hurts.
+肉|スーパーで肉を買います。=Sūpā de niku o kaimasu.=I'm going to buy meat at the supermarket.
+窓|寒いですから、窓を閉めます。=Samui desu kara, mado o shimemasu.=It's cold, so I'll close the window.
+公園|公園に犬やねこがいます。=Kōen ni inu ya neko ga imasu.=There are dogs, cats and such in the park.
+切符|インターネットで切符を購入します。=Intānetto de kippu o kōnyū shimasu.=I buy tickets on the internet.
+海|海にはだれもいません。=Umi ni wa dare mo imasen.=There is nobody at the beach.
+夕方|夕方、犬と散歩します。=Yūgata, inu to sanpo shimasu.=I walk my dog in the early evening.
+テスト|テストは簡単じゃなかった。=Tesuto wa kantan ja nakatta.=The test wasn't easy.
+作る|紙で鳥を作りました。=Kami de tori o tsukurimashita.=I made a bird out of paper.
+帰る|何時にうちに帰りますか。=Nanji ni uchi ni kaerimasu ka.=What time will you go home?
+習う|姉は料理を習っています。=Ane wa ryōri o naratte imasu.=My older sister is taking cooking lessons.
+悪い|接続が悪いです。=Setsuzoku ga warui desu.=The connection is bad.
+暑い|今日はとても暑いです。=Kyō wa totemo atsui desu.=It's very hot today.
+ありがとうございます|プレゼントをありがとうございます。=Purezento o arigatō gozaimasu.=Thank you for the present.
+お姉さん|お姉さんはどこにいますか。=Oneesan wa doko ni imasu ka.=Where is your older sister?
+鼻|犬は鼻がいいです。=Inu wa hana ga ii desu.=Dogs have a good sense of smell.
+魚|わたしは魚が好きです。=Watashi wa sakana ga suki desu.=I like fish.
+机|机の上にマウスがあります。=Tsukue no ue ni mausu ga arimasu.=There is a mouse on the desk.
+レストラン|家族とレストランに行きます。=Kazoku to resutoran ni ikimasu.=I go to a restaurant with my family.
+地図|駅で地図をもらいます。=Eki de chizu o moraimasu.=I'll get a map at the station.
+花|母は花が大好きです。=Haha wa hana ga daisuki desu.=My mother loves flowers.
+明日|明日、京都へ行きます。=Ashita, Kyōto e ikimasu.=I'm going to Kyoto tomorrow.
+質問|先生に質問しました。=Sensei ni shitsumon shimashita.=I asked the teacher a question.
+洗う|食事の前に、手を洗います。=Shokuji no mae ni, te o araimasu.=I wash my hands before meals.
+歩く|母と川のそばを歩きます。=Haha to kawa no soba o arukimasu.=I walk by the river with my mother.
+覚える|新しい言葉を覚えます。=Atarashii kotoba o oboemasu.=I learn new words.
+安い|電車のほうが安いです。=Densha no hō ga yasui desu.=The train is cheaper.
+寒い|今日はあまり寒くないです。=Kyō wa amari samukunai desu.=It isn't very cold today.
+すみません|すみません、お水をください。=Sumimasen, omizu o kudasai.=Excuse me, some water please.
+弟|弟は医者になりたいです。=Otōto wa isha ni naritai desu.=My little brother wants to become a doctor.
+歯|寝る前に、歯をみがきます。=Neru mae ni, ha o migakimasu.=I brush my teeth before I go to bed.
+野菜|弟は野菜が嫌いです。=Otōto wa yasai ga kirai desu.=My younger brother hates vegetables.
+いす|いすの下に猫がいます。=Isu no shita ni neko ga imasu.=There's a cat under the chair.
+喫茶店|喫茶店でお茶を飲みます。=Kissaten de ocha o nomimasu.=I drink tea at a coffee shop.
+道|交番で道を聞きました。=Kōban de michi o kikimashita.=I asked for directions at the police box.
+犬|犬のほうが好きです。=Inu no hō ga suki desu.=I like dogs more.
+昨日|昨日は忙しかったです。=Kinō wa isogashikatta desu.=I was busy yesterday.
+言葉|この言葉が分かりません。=Kono kotoba ga wakarimasen.=I don't understand this word.
+着る|青いシャツを着ています。=Aoi shatsu o kite imasu.=I'm wearing a blue shirt.
+走る|男の子が走っています。=Otoko no ko ga hashitte imasu.=A boy is running.
+忘れる|忘れないでください。=Wasurenaide kudasai.=Please don't forget.
+短い|このパスワードは短いです。=Kono pasuwādo wa mijikai desu.=This password is short.
+暖かい|暖かい服を着てください。=Atatakai fuku o kite kudasai.=Please wear warm clothes.
+お願いします|時間の変更をお願いします。=Jikan no henkō o onegai shimasu.=I'd like to change the time, please.
+妹|妹はまだ寝ています。=Imōto wa mada nete imasu.=My little sister is still sleeping.
+おなか|おなかがいっぱいです。=Onaka ga ippai desu.=I'm full.
+果物|母は果物を買いました。=Haha wa kudamono o kaimashita.=My mother bought some fruit.
+テレビ|テレビの音量が大きいです。=Terebi no onryō ga ōkii desu.=The TV's volume is loud.
+デパート|デパートで何を買いましたか。=Depāto de nani o kaimashita ka.=What did you buy at the department store?
+橋|長い橋を渡りました。=Nagai hashi o watarimashita.=I crossed a long bridge.
+猫|猫の写真を投稿しました。=Neko no shashin o tōkō shimashita.=I posted a photo of my cat.
+今朝|今朝、メールを確認しました。=Kesa, mēru o kakunin shimashita.=I checked my email this morning.
+漢字|漢字を小さく書きます。=Kanji o chiisaku kakimasu.=I write the kanji small.
+脱ぐ|帽子を脱ぎました。=Bōshi o nugimashita.=I took off my hat.
+乗る|東京で地下鉄に乗りました。=Tōkyō de chikatetsu ni norimashita.=I took the subway in Tokyo.
+知る|田中さんを知っていますか。=Tanaka-san o shitte imasu ka.=Do you know Mr. Tanaka?
+重い|重いかばんですね。=Omoi kaban desu ne.=That's a heavy bag, isn't it?
+涼しい|店の中は涼しいです。=Mise no naka wa suzushii desu.=It's cool inside the shop.
+はい|はい、これは私のかばんです。=Hai, kore wa watashi no kaban desu.=Yes, this is my bag.
+医者|兄は医者じゃありません。=Ani wa isha ja arimasen.=My older brother is not a doctor.
+足|足を洗います。=Ashi o araimasu.=I wash my feet.
+りんご|りんごは百円です。=Ringo wa hyakuen desu.=The apples are 100 yen.
+冷蔵庫|冷蔵庫に水を入れます。=Reizōko ni mizu o iremasu.=I put water in the refrigerator.
+スーパー|スーパーで肉を買いました。=Sūpā de niku o kaimashita.=I bought meat at the supermarket.
+隣|郵便局は銀行の隣です。=Yūbinkyoku wa ginkō no tonari desu.=The post office is next to the bank.
+動物|動物の写真を撮ります。=Dōbutsu no shashin o torimasu.=I take photos of animals.
+今晩|今晩、返信します。=Konban, henshin shimasu.=I'll reply tonight.
+紙|紙を二枚ください。=Kami o nimai kudasai.=Two sheets of paper, please.
+開ける|まどを開けましょうか。=Mado o akemashō ka.=Shall I open the window?
+降りる|次の駅で降りてください。=Tsugi no eki de orite kudasai.=Please get off at the next station.
+あげる|妹にお菓子をあげました。=Imōto ni okashi o agemashita.=I gave my younger sister some sweets.
+明るい|明るい色が好きです。=Akarui iro ga suki desu.=I like bright colors.
+冷たい|この川の水は冷たいです。=Kono kawa no mizu wa tsumetai desu.=The water in this river is cold.
+いいえ|いいえ、まだ食べていません。=Iie, mada tabete imasen.=No, I haven't eaten yet.
+みなさん|みなさん、こんにちは。=Minasan, konnichiwa.=Hello, everyone.
+病気|病気の時は休みます。=Byōki no toki wa yasumimasu.=When I'm sick, I rest.
+お茶|これは日本のお茶です。=Kore wa Nihon no ocha desu.=This is Japanese tea.
+お風呂|先にお風呂に入ります。=Saki ni ofuro ni hairimasu.=I'll take a bath first.
+ホテル|ホテルをキャンセルしました。=Hoteru o kyanseru shimashita.=I canceled the hotel.
+近く|近くのスーパーで買いました。=Chikaku no sūpā de kaimashita.=I bought it at a nearby supermarket.
+春|春は暖かいです。=Haru wa atatakai desu.=Spring is warm.
+あさって|あさって、友達に会います。=Asatte, tomodachi ni aimasu.=I'll meet a friend the day after tomorrow.
+鉛筆|赤い鉛筆はどこですか。=Akai enpitsu wa doko desu ka.=Where is the red pencil?
+閉める|寒いから、窓を閉めてください。=Samui kara, mado o shimete kudasai.=It's cold, so please close the window.
+座る|木のいすに座ります。=Ki no isu ni suwarimasu.=I sit on a wooden chair.
+もらう|病院で薬をもらいました。=Byōin de kusuri o moraimashita.=I got medicine at the hospital.
+暗い|画面が暗いです。=Gamen ga kurai desu.=The screen is dark.
+楽しい|お祭りはとても楽しかったです。=Omatsuri wa totemo tanoshikatta desu.=The festival was a lot of fun.
+とても|この山はとても高いです。=Kono yama wa totemo takai desu.=This mountain is very tall.
+あなた|あなたのかさはどれですか。=Anata no kasa wa dore desu ka.=Which one is your umbrella?
+薬|薬を飲んでください。=Kusuri o nonde kudasai.=Please take the medicine.
+コーヒー|朝はパンとコーヒーです。=Asa wa pan to kōhī desu.=In the morning I have bread and coffee.
+トイレ|トイレを借りてもいいですか。=Toire o karite mo ii desu ka.=May I use your bathroom?
+映画館|映画館で消音にします。=Eigakan de shōon ni shimasu.=I switch to silent at the movie theater.
+まっすぐ|この道をまっすぐ行ってください。=Kono michi o massugu itte kudasai.=Please go straight down this road.
+夏|夏は帽子をかぶります。=Natsu wa bōshi o kaburimasu.=I wear a hat in summer.
+今週|今週はとても忙しいです。=Konshū wa totemo isogashii desu.=I'm very busy this week.
+ペン|ペンで名前を書きます。=Pen de namae o kakimasu.=I write my name with a pen.
+つける|暑いから、エアコンをつけます。=Atsui kara, eakon o tsukemasu.=It's hot, so I'll turn on the AC.
+立つ|兄は窓のそばに立っています。=Ani wa mado no soba ni tatte imasu.=My brother is standing by the window.
+貸す|充電器を貸してください。=Jūdenki o kashite kudasai.=Please lend me a charger.
+赤い|あの赤いたこがほしいです。=Ano akai tako ga hoshii desu.=I want that red kite.
+忙しい|仕事が忙しくなりました。=Shigoto ga isogashiku narimashita.=Work has gotten busy.
+少し|この時計は少し高いです。=Kono tokei wa sukoshi takai desu.=This watch is a little expensive.
+友達|友達の返信を待っています。=Tomodachi no henshin o matte imasu.=I'm waiting for my friend's reply.
+服|服を洗濯してください。=Fuku o sentaku shite kudasai.=Please wash the clothes.
+牛乳|冷蔵庫に牛乳があります。=Reizōko ni gyūnyū ga arimasu.=There's milk in the refrigerator.
+台所|台所を掃除しました。=Daidokoro o sōji shimashita.=I cleaned the kitchen.
+交番|交番はどこですか。=Kōban wa doko desu ka.=Where is the police box?
+電車|電車に傘を忘れました。=Densha ni kasa o wasuremashita.=I left my umbrella on the train.
+秋|秋になって、葉が赤くなりました。=Aki ni natte, ha ga akaku narimashita.=Autumn came and the leaves turned red.
+去年|去年、大学に入りました。=Kyonen, daigaku ni hairimashita.=I started college last year.
+ノート|新しいノートを買いました。=Atarashii nōto o kaimashita.=I bought a new notebook.
+消す|名前を消してください。=Namae o keshite kudasai.=Please erase the name.
+待つ|駅の前で待っています。=Eki no mae de matte imasu.=I'm waiting in front of the station.
+借りる|図書館の本を借りました。=Toshokan no hon o karimashita.=I borrowed a library book.
+青い|この青いペンは私のです。=Kono aoi pen wa watashi no desu.=This blue pen is mine.
+難しい|日本語は難しいですね。=Nihongo wa muzukashii desu ne.=Japanese is difficult, isn't it?
+たくさん|絵文字をたくさん使います。=Emoji o takusan tsukaimasu.=I use a lot of emoji.
+子ども|子どもの動画を撮りました。=Kodomo no dōga o torimashita.=I took a video of my child.
+靴|新しい靴を買いました。=Atarashii kutsu o kaimashita.=I bought new shoes.
+お酒|わたしはお酒を飲みません。=Watashi wa osake o nomimasen.=I don't drink alcohol.
+庭|庭にねこがいます。=Niwa ni neko ga imasu.=There is a cat in the garden.
+駅|駅までどう行きますか。=Eki made dō ikimasu ka.=How do I get to the station?
+車|あれはだれの車ですか。=Are wa dare no kuruma desu ka.=Whose car is that?
+冬|去年の冬は寒かったです。=Kyonen no fuyu wa samukatta desu.=Last winter was cold.
+誕生日|誕生日に何がほしいですか。=Tanjōbi ni nani ga hoshii desu ka.=What do you want for your birthday?
+手紙|友だちに手紙を書いた。=Tomodachi ni tegami o kaita.=I wrote a letter to a friend.
+掃除する|毎週、部屋を掃除します。=Maishū, heya o sōji shimasu.=I clean my room every week.
+着く|東京に着きましたか。=Tōkyō ni tsukimashita ka.=Did you arrive in Tokyo?
+撮る|スマホで写真を撮ります。=Sumaho de shashin o torimasu.=I take photos with my phone.
+早い|きのうは早く寝ました。=Kinō wa hayaku nemashita.=I went to bed early yesterday.
+痛い|きのうから歯が痛いです。=Kinō kara ha ga itai desu.=My tooth has hurt since yesterday.
+もう|お金はもうありません。=Okane wa mō arimasen.=There is no money left.
+お母さん|お母さんはどこですか。=Okāsan wa doko desu ka.=Where is your mother?
+帽子|かわいい帽子ですね。=Kawaii bōshi desu ne.=That's a cute hat.
+料理|父は料理ができます。=Chichi wa ryōri ga dekimasu.=My father can cook.
+階段|階段の前で待っています。=Kaidan no mae de matte imasu.=I'm waiting by the stairs.
+町|ここは静かな町です。=Koko wa shizuka na machi desu.=This place is a quiet town.
+自転車|新しい自転車がほしいです。=Atarashii jitensha ga hoshii desu.=I want a new bicycle.
+晴れ|昨日は晴れでした。=Kinō wa hare deshita.=It was sunny yesterday.
+今|今、雨が降っています。=Ima, ame ga futte imasu.=It's raining now.
+仕事|仕事の後で、ジムへ行きます。=Shigoto no ato de, jimu e ikimasu.=I go to the gym after work.
+洗濯する|晴れの日に洗濯をします。=Hare no hi ni sentaku o shimasu.=I do laundry on sunny days.
+泳ぐ|一週間に二回泳ぎます。=Isshūkan ni nikai oyogimasu.=I swim twice a week.
+始まる|学校は四月に始まります。=Gakkō wa shigatsu ni hajimarimasu.=School starts in April.
+遠い|駅はここから遠いですか。=Eki wa koko kara tōi desu ka.=Is the station far from here?
+かわいい|この絵文字はかわいいです。=Kono emoji wa kawaii desu.=This emoji is cute.
+まだ|まだ時間があります。=Mada jikan ga arimasu.=There's still time.
+お父さん|お父さんは何時に帰りますか。=Otōsan wa nanji ni kaerimasu ka.=What time does your father come home?
+眼鏡|新しい眼鏡を買いました。=Atarashii megane o kaimashita.=I bought new glasses.
+お弁当|このお弁当はおいしいです。=Kono obentō wa oishii desu.=This boxed lunch is delicious.
+かぎ|かばんにかぎを入れました。=Kaban ni kagi o iremashita.=I put the key in my bag.
+建物|この建物は新しいです。=Kono tatemono wa atarashii desu.=This building is new.
+地下鉄|地下鉄の駅はどこですか。=Chikatetsu no eki wa doko desu ka.=Where is the subway station?
+曇り|明日は曇りでしょう。=Ashita wa kumori deshō.=It will probably be cloudy tomorrow.
+今日|今日は天気がいいです。=Kyō wa tenki ga ii desu.=The weather is nice today.
+会社|会社のプリンターは大きいです。=Kaisha no purintā wa ōkii desu.=The printer at work is big.
+住む|姉は大阪に住んでいます。=Ane wa Ōsaka ni sunde imasu.=My older sister lives in Osaka.
+遊ぶ|友だちが遊びに来ました。=Tomodachi ga asobi ni kimashita.=A friend came over to hang out.
+終わる|通話が終わりました。=Tsūwa ga owarimashita.=The call has ended.
+きれい|この公園はきれいだ。=Kono kōen wa kirei da.=This park is pretty.
+好き|どんな音楽が好きですか。=Donna ongaku ga suki desu ka.=What kind of music do you like?
+いつも|父はいつも忙しいです。=Chichi wa itsumo isogashii desu.=My father is always busy.
+男の人|男の人が傘を買いました。=Otoko no hito ga kasa o kaimashita.=A man bought an umbrella.
+傘|あの店で傘を買いました。=Ano mise de kasa o kaimashita.=I bought an umbrella at that shop.
+お菓子|このお菓子は甘いです。=Kono okashi wa amai desu.=These sweets are sweet.
+写真|写真を三枚選択します。=Shashin o sanmai sentaku shimasu.=I select three photos.
+図書館|図書館で本を読みます。=Toshokan de hon o yomimasu.=I read books at the library.
+旅行|旅行は楽しいです。=Ryokō wa tanoshii desu.=Traveling is fun.
+鳥|鳥が空を飛んでいます。=Tori ga sora o tonde imasu.=Birds are flying in the sky.
+毎日|毎日パソコンで仕事をします。=Mainichi pasokon de shigoto o shimasu.=I work on a computer every day.
+本|この本はよくないです。=Kono hon wa yokunai desu.=This book isn't good.
+使う|新しいアプリを使います。=Atarashii apuri o tsukaimasu.=I'm going to use a new app.
+働く|土曜日は働きません。=Doyōbi wa hatarakimasen.=I don't work on Saturdays.
+見る|山へ月を見に行きます。=Yama e tsuki o mi ni ikimasu.=I go up the mountain to look at the moon.
+静か|静かにしてください。=Shizuka ni shite kudasai.=Please be quiet.
+嫌い|私は冬が嫌いです。=Watashi wa fuyu ga kirai desu.=I don't like winter.
+よく|友達とよく話します。=Tomodachi to yoku hanashimasu.=I often talk with my friends.
+女の人|あの女の人は医者です。=Ano onna no hito wa isha desu.=That woman is a doctor.
+シャツ|青いシャツを買いました。=Aoi shatsu o kaimashita.=I bought a blue shirt.
+砂糖|コーヒーに砂糖を入れます。=Kōhī ni satō o iremasu.=I put sugar in my coffee.
+箱|重い箱を持ちました。=Omoi hako o mochimashita.=I carried a heavy box.
+学校|バスで学校へ行きます。=Basu de gakkō e ikimasu.=I go to school by bus.
+右|階段は右にあります。=Kaidan wa migi ni arimasu.=The stairs are on the right.
+木|この木に登らないでください。=Kono ki ni noboranaide kudasai.=Please don't climb this tree.
+時間|日曜日は時間があります。=Nichiyōbi wa jikan ga arimasu.=I have time on Sunday.
+辞書|辞書を貸してください。=Jisho o kashite kudasai.=Please lend me your dictionary.
+買う|かきを三つ買いました。=Kaki o mittsu kaimashita.=I bought three persimmons.
+会う|日曜日に友だちと会います。=Nichiyōbi ni tomodachi to aimasu.=I meet a friend on Sunday.
+聞く|無料の音楽を聞きます。=Muryō no ongaku o kikimasu.=I listen to free music.
+大きい|きのう大きい魚をつった。=Kinō ōkii sakana o tsutta.=I caught a big fish yesterday.
+大丈夫|この明るさで大丈夫ですか。=Kono akarusa de daijōbu desu ka.=Is this brightness okay?
+時々|時々母に電話をします。=Tokidoki haha ni denwa o shimasu.=I call my mother sometimes.
+男の子|男の子は公園で遊びます。=Otokonoko wa kōen de asobimasu.=The boy plays in the park.
+かばん|かばんの中に充電器があります。=Kaban no naka ni jūdenki ga arimasu.=There's a charger in my bag.
+朝ご飯|朝ご飯にパンを食べます。=Asagohan ni pan o tabemasu.=I eat bread for breakfast.
+皿|このお皿はいくらですか。=Kono osara wa ikura desu ka.=How much is this plate?
+銀行|駅は銀行の前にあります。=Eki wa ginkō no mae ni arimasu.=The station is in front of the bank.
+左|左の手で書きます。=Hidari no te de kakimasu.=I write with my left hand.
+天気|ここに天気を表示します。=Koko ni tenki o hyōji shimasu.=The weather is shown here.
+来週|来週、友達が来ます。=Raishū, tomodachi ga kimasu.=A friend is coming next week.
+新聞|父は新聞を読んでいます。=Chichi wa shinbun o yonde imasu.=My father is reading the newspaper.
+売る|切符はどこで売っていますか。=Kippu wa doko de utte imasu ka.=Where do they sell tickets?
+行く|三月に日本へ行きます。=Sangatsu ni Nihon e ikimasu.=I go to Japan in March.
+話す|日本語で話してください。=Nihongo de hanashite kudasai.=Please speak in Japanese.
+小さい|着信の音が小さいです。=Chakushin no oto ga chiisai desu.=The ringing is quiet.
+暇|来週の水曜日は暇ですか。=Raishū no suiyōbi wa hima desu ka.=Are you free next Wednesday?
+一緒に|一緒にご飯を食べませんか。=Issho ni gohan o tabemasen ka.=Would you like to have a meal together?
+女の子|女の子は犬が好きです。=Onnanoko wa inu ga suki desu.=The girl likes dogs.
+手|右の手が痛いです。=Migi no te ga itai desu.=My right hand hurts.
+昼ご飯|昼ご飯をまだ食べていません。=Hirugohan o mada tabete imasen.=I haven't eaten lunch yet.
+はし|はしでそばを食べます。=Hashi de soba o tabemasu.=I eat soba with chopsticks.
+国|遠い国へ行きたいです。=Tōi kuni e ikitai desu.=I want to go to a faraway country.
+前|前の画面に戻ります。=Mae no gamen ni modorimasu.=I go back to the previous screen.
+雨|雨が降っていますよ。=Ame ga futte imasu yo.=It's raining, you know.
+先週|先週は寒かったです。=Senshū wa samukatta desu.=It was cold last week.
+英語|英語を日本語に翻訳します。=Eigo o Nihongo ni hon'yaku shimasu.=I translate English into Japanese.
+切る|電源を切ってください。=Dengen o kitte kudasai.=Please turn off the power.
+来る|田中さんは来るでしょうか。=Tanaka-san wa kuru deshō ka.=Do you think Mr. Tanaka will come?
+読む|新しい投稿を読みます。=Atarashii tōkō o yomimasu.=I read the new post.
+高い|あの山は高いですね。=Ano yama wa takai desu ne.=That mountain over there is tall, isn't it?
+面白い|このサイトは面白いです。=Kono saito wa omoshiroi desu.=This site is interesting.
+ちょっと|ちょっと高いですね。=Chotto takai desu ne.=It's a little expensive.
+先生|きのう先生と話した。=Kinō sensei to hanashita.=I talked with the teacher yesterday.
+耳|耳が痛いです。=Mimi ga itai desu.=My ear hurts.
+晩ご飯|晩ご飯を作ります。=Bangohan o tsukurimasu.=I'm going to make dinner.
+電気|電気をつけてください。=Denki o tsukete kudasai.=Please turn on the light.
+入口|駅の入口で待っています。=Eki no iriguchi de matte imasu.=I'm waiting at the station entrance.
+後ろ|私の後ろに座ってください。=Watashi no ushiro ni suwatte kudasai.=Please sit behind me.
+山|あした山に登ります。=Ashita yama ni noborimasu.=I will climb a mountain tomorrow.
+来年|来年、日本へ行きます。=Rainen, Nihon e ikimasu.=I'm going to Japan next year.
+日本語|日本語の勉強を続けます。=Nihongo no benkyō o tsuzukemasu.=I'll continue studying Japanese.
+食べる|さあ、食べましょう。=Sā, tabemashō.=Come on, let's eat.
+入る|はい、入ってもいいです。=Hai, haitte mo ii desu.=Yes, you may come in.
+書く|名前をメモに書きます。=Namae o memo ni kakimasu.=I write the name in a note.
+長い|うさぎは耳が長いです。=Usagi wa mimi ga nagai desu.=Rabbits have long ears.
+上手|姉は歌うのが上手です。=Ane wa utau no ga jōzu desu.=My older sister is good at singing.
+全部|全部でいくらですか。=Zenbu de ikura desu ka.=How much is it in total?
+学生|教室に学生が五人います。=Kyōshitsu ni gakusei ga gonin imasu.=There are five students in the classroom.
+お金|お金はほしくないです。=Okane wa hoshikunai desu.=I don't want money.
+水|水を飲んでください。=Mizu o nonde kudasai.=Please drink some water.
+電話|電話の履歴を見ます。=Denwa no rireki o mimasu.=I look at the call history.
+出口|ここは出口ではありません。=Koko wa deguchi de wa arimasen.=This place is not the exit.
+中|箱の中に何がありますか。=Hako no naka ni nani ga arimasu ka.=What's in the box?
+川|川に魚がいます。=Kawa ni sakana ga imasu.=There are fish in the river.
+夏休み|夏休みは七月からです。=Natsuyasumi wa shichigatsu kara desu.=The summer holidays start in July.
+名前|名前を教えてください。=Namae o oshiete kudasai.=Please tell me your name.
+休む|病気で仕事を休みました。=Byōki de shigoto o yasumimashita.=I was sick and took the day off work.
+出る|エラーが出ました。=Erā ga demashita.=An error came up.
+分かる|はい、分かりました。=Hai, wakarimashita.=Yes, I understand.
+白い|あの白い鳥は何ですか。=Ano shiroi tori wa nan desu ka.=What is that white bird?
+元気|元気な時、山に登ります。=Genki na toki, yama ni noborimasu.=When I'm feeling well, I climb mountains.
+でも|忙しいです。でも、楽しいです。=Isogashii desu. Demo, tanoshii desu.=I'm busy. But it's fun.

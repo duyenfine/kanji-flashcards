@@ -1,25 +1,31 @@
-# Packs words.txt into widget.src.js and writes ../widget.js (the size limit is 64 KB).
-import os
-from collections import Counter
-HERE=os.path.dirname(os.path.abspath(__file__))+'/'
-d=open(HERE+'words.txt',encoding='utf-8').read().replace('\n','~'); orig=d
-s=open(HERE+'widget.src.js',encoding='utf-8').read(); assert s.count('@DATA@')==1 and s.count('@KEY@')==1
-codes=[c for c in '!#%&*+/:;<>@QX[]_' if c not in d]+[chr(x) for x in list(range(0x410,0x450))]
-bl=lambda t:len(t.encode()); target=64300-(bl(s)-len('@DATA@@KEY@'))
-key=[]
-for c in codes:
-    cnt=Counter()
-    for n in range(2,19):
-        seen={}
-        for i in range(len(d)-n+1):
-            t=d[i:i+n]
-            if '~' in t: continue
-            if i>=seen.get(t,-1): cnt[t]+=1; seen[t]=i+n
-    best=max(cnt.items(),key=lambda q:(bl(q[0])-bl(c))*q[1]-bl(q[0])-bl(c)-1)
-    d=d.replace(best[0],c); key.append(c+best[0])
-    if bl(d)+bl('~'.join(key))<=target: break
-x=d
-for k in reversed(key): x=x.replace(k[0],k[1:])
-assert x==orig
-out=s.replace('@DATA@',d).replace('@KEY@','~'.join(key))
-open(HERE+'../widget.js','w',encoding='utf-8').write(out); print(len(key),'pieces',bl(out),'bytes',[k[1:] for k in key[:12]])
+# Packs words.txt, third.txt, kanji.txt and notes.txt into widget.src.js and writes ../widget.js (the size limit is 64 KB).
+import base64, os, subprocess, zlib
+HERE = os.path.dirname(os.path.abspath(__file__)) + '/'
+read = lambda f: open(HERE + f, encoding='utf-8').read().strip()
+
+def text():
+    words = [l.split('|') for l in read('words.txt').split('\n')]
+    third = [l.split('|', 1) for l in read('third.txt').split('\n')]
+    assert [w[0] for w in words] == [t[0] for t in third], 'third.txt has other words than words.txt'
+    ex = [e.split('=') for w, t in zip(words, third) for e in w[5].split('^') + [t[1]]]
+    assert len(ex) == 3 * len(words) and all(len(e) == 3 for e in ex)
+    cols = ['\n'.join('|'.join(w[:5]) for w in words)] + ['\n'.join(e[i] for e in ex) for i in range(3)] + [read('kanji.txt'), read('notes.txt')]
+    return '\n\n'.join(cols)
+
+def pack(t):
+    best = None
+    for level in (8, 9):
+        c = zlib.compressobj(9, zlib.DEFLATED, -15, level); d = c.compress(t.encode()) + c.flush()
+        if best is None or len(d) < len(best): best = d
+    assert zlib.decompress(best, -15).decode() == t
+    return base64.b64encode(best).decode().rstrip('=')
+
+if __name__ == '__main__':
+    t = text(); s = read('widget.src.js') + '\n'; assert s.count('@DATA@') == 1
+    out = s.replace('@DATA@', pack(t)); size = len(out.encode())
+    # the widget's own unpack() has to give the same text back
+    js = out[out.index('const unpack ='):out.index('const [WORDS')]
+    got = subprocess.run(['node', '-e', js + 'process.stdout.write(unpack(require("fs").readFileSync(0, "utf8")))'], input=pack(t), capture_output=True, text=True, encoding='utf-8', check=True).stdout
+    assert got == t, 'unpack() gives other text'
+    assert size <= 65000, f'{size} bytes is over the limit'
+    open(HERE + '../widget.js', 'w', encoding='utf-8').write(out); print(size, 'bytes')
