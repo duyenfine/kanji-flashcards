@@ -796,5 +796,15 @@ rep("rv.classList.contains('open')?'at the top right':'on the corner of the card
 rep("e.textContent=m;e.classList.add('on');clearTimeout(toast.t)", "e.textContent=m;e.classList.toggle('mut',/^Sound is off/.test(m));e.classList.add('on');clearTimeout(toast.t)")
 rep(".toast.on{opacity:1;transform:translate(-50%,0)}", '''.toast.on{opacity:1;transform:translate(-50%,0)}
 .toast.mut{display:flex;align-items:center;gap:12px;max-width:min(92vw,350px);text-align:left;text-wrap:balance}.toast.mut::before{content:"";flex:none;width:24px;height:24px;background:currentColor;-webkit-mask:var(--mut) center/contain no-repeat;mask:var(--mut) center/contain no-repeat;--mut:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 9.5h3.5L12 5.5v13l-4.5-4H4zM16 9.5l5 5M21 9.5l-5 5'/%3E%3C/svg%3E")}''')
+# on a tall screen (an iPad held upright) the card fills the height, a little wider to keep its shape, so the sound button fits in its corner
+rep(".app{min-height:100%;box-sizing:border-box;display:flex;flex-direction:column;max-width:520px;", ":root{--col:max(520px,min(50vh,660px))}\n.app{min-height:100%;box-sizing:border-box;display:flex;flex-direction:column;max-width:var(--col);")
+rep(".cdw{position:relative;width:100%;flex:1 1 auto;min-height:400px;max-height:760px;", ".cdw{position:relative;width:100%;flex:1 1 auto;min-height:400px;")
+rep(".rw{max-width:520px;", ".rw{max-width:var(--col);")
+rep("max-width:min(100%,380px);aspect-ratio:1;margin:-4px auto 0;", "max-width:min(100%,max(380px,var(--col) - 100px));aspect-ratio:1;margin:-4px auto 0;")
+# in a review, the button to go on gives way to the sound button only where the two would meet
+rep(".sndlow .rv #cont,.sndlow .rv #bchk{", ".sndcut .rv #cont,.sndcut .rv #bchk{")
+rep("c.toggle('sndlow',away&&open);", "c.toggle('sndlow',away&&open);{const g=away&&open&&($('cont')||$('bchk')),q=g&&g.getBoundingClientRect();c.toggle('sndcut',!!q&&q.bottom>at.top-4&&q.top<at.top+40)}")
+rep("for(const e of[rv,$('sheet'),", "new MutationObserver(sndPlace).observe(rv,{childList:true,subtree:true});\nif(typeof MutationObserver!=='undefined')for(const e of[rv,$('sheet'),")
+rep("if(typeof MutationObserver!=='undefined')new MutationObserver(sndPlace).observe(rv,{childList:true,subtree:true});", "if(typeof MutationObserver!=='undefined')new MutationObserver(sndPlace).observe(rv,{childList:true,subtree:true});")
 open(ROOT + 'app/index.html', 'w', encoding='utf-8').write(s)
 print('ok', len(s))

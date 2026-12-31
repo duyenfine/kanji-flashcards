@@ -35,7 +35,8 @@ button:focus-visible{outline:2px solid var(--shu);outline-offset:3px}
 </head>
 <body>
 <style>
-.app{min-height:100%;box-sizing:border-box;display:flex;flex-direction:column;max-width:520px;margin:0 auto;padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+:root{--col:max(520px,min(50vh,660px))}
+.app{min-height:100%;box-sizing:border-box;display:flex;flex-direction:column;max-width:var(--col);margin:0 auto;padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
 header{display:flex;align-items:center;gap:12px}
 .seal{width:40px;height:40px;flex:none;border-radius:6px;background:var(--shu);color:#f6efe4;display:grid;place-items:center;font-size:22px;font-weight:800;transform:rotate(-4deg)}
 h1{margin:0;font-size:32px;line-height:1.05;font-weight:700;flex:1;min-width:0}
@@ -120,7 +121,7 @@ h1 small{display:block;font:500 13px/1.3 "Zen Kaku Gothic New",sans-serif;color:
 .face{position:absolute;inset:0;background:var(--card);border-radius:22px 26px 20px 24px;box-shadow:0 1px 0 var(--line),0 18px 40px -22px rgba(40,30,20,.45);padding:22px;display:flex;flex-direction:column;overflow:hidden}
 
 .card,.gr button{--card:#f3eee4;--ink:#23201c;--soft:#6b645a;--wash:#ddd4c3;--line:#d6cebf;--shu:#b5402c;color:var(--ink)}
-.art{position:relative;flex:1 1 0;min-height:120px;max-width:min(100%,380px);aspect-ratio:1;margin:-4px auto 0;display:flex;flex-direction:column;justify-content:center}
+.art{position:relative;flex:1 1 0;min-height:120px;max-width:min(100%,max(380px,var(--col) - 100px));aspect-ratio:1;margin:-4px auto 0;display:flex;flex-direction:column;justify-content:center}
 .art img{display:block;width:100%;height:auto;aspect-ratio:1;flex:none;object-fit:contain}
 .art img:not(.ov),.art .pic{-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(transparent,#000 6%,#000 94%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(transparent,#000 6%,#000 94%,transparent);mask-composite:intersect}
 .art>svg{display:block;width:100%;height:auto;aspect-ratio:1;flex:none}
@@ -287,7 +288,7 @@ em.gp rt{color:var(--shu)}
 .prog{display:flex;align-items:center;gap:10px;font-size:13px;line-height:18px;color:var(--soft);margin:10px 2px 0;white-space:nowrap}
 .prog .bar{flex:1}
 .stage{padding:8px 0}
-.cdw{position:relative;width:100%;flex:1 1 auto;min-height:400px;max-height:760px;display:flex}
+.cdw{position:relative;width:100%;flex:1 1 auto;min-height:400px;display:flex}
 .cdw::after{content:"";position:absolute;left:0;right:0;bottom:0;height:72px;border-radius:0 0 20px 24px;background:linear-gradient(rgba(243,238,228,0),rgba(243,238,228,.94) 70%,#f3eee4);opacity:0;transition:opacity .18s;pointer-events:none}
 .cdw.more::after{opacity:1}
 .cdw .snd{z-index:1}
@@ -315,7 +316,7 @@ em.gp rt{color:var(--shu)}
 #sndp svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 #sndp::after{content:"";position:absolute;right:1px;top:3px;width:8px;height:8px;border-radius:50%;background:#5b7f45}
 .sndb .qc .q{padding:0 32px;margin-bottom:8px;text-wrap:balance}
-.sndlow .rv #cont,.sndlow .rv #bchk{width:calc(100% - 56px)}
+.sndcut .rv #cont,.sndcut .rv #bchk{width:calc(100% - 56px)}
 .sndgap .fbar{padding-right:68px}.sndgap .sndf{width:60px;height:44px;border-radius:22px;border:1px solid var(--line);background:var(--bg)}.sndgap .sndf::after{right:7px;top:4px}.sndgap .fbtn>svg:first-child,.sndgap .fbtn em{display:none}.sndb .rh:has(.pb){margin-bottom:8px}.sndgap .gr{margin-top:70px}.sndgap #vmenu{right:68px}@media(max-width:460px){.fbtn>svg:first-child{display:none}.sndgap .lrn i{display:none}.sndgap .lrn{text-transform:capitalize}}@media(max-width:345px){.sndgap .fbtn{justify-content:space-between}.sndgap .fbtn>svg:first-child{display:block}.sndgap .fbtn b,.sndgap .fbtn>svg:last-child{display:none}.sndgap .fbtn{justify-content:center;padding:0}}.col-g:not(.col-v) #ctitle{font-size:.88em}@media(min-width:421px){.ct{min-height:34px}}@media(max-width:460px){.sndgap .fbtn b{font-size:14px}}.sndgap .srr{padding-top:58px}.sndgap .fm{padding-top:calc(var(--sndc,97px) + 30px)}.sndgap .fm .fp{max-height:100%}body:has(#fm.open) .sndf{z-index:4}@media(min-width:560px){.sndgap .fm{padding-bottom:16px}}.sndgap .brj{margin-left:max(0px,calc(50% - 296px));margin-right:calc(100% - var(--sndl,100%) + 8px);padding-right:14px;padding-top:max(8px,calc(var(--sndc,88px) - 80px));-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 16px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 16px),transparent)}@media(max-width:420px){.sndb .rh:has(.pb){margin-bottom:4px}.sndgap .fbtn{font-size:14px;gap:4px;padding:0 8px 0 12px}.sndgap .lrn i{display:none}.sndgap .lrn{text-transform:capitalize}}@media(min-width:421px){.fbar{margin-top:8px}h1 small{margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 .sndon .snd::after,.sndon .paper .qs::after{background:#5b7f45}
 .sndon .qs::after{background:light-dark(#5b7f45,#8fb573)}
@@ -451,7 +452,7 @@ em.gp rt{color:var(--shu)}
 <style>
 .rv{position:fixed;inset:0;background:var(--bg);overflow-y:auto;display:none;z-index:5;overscroll-behavior:contain;padding:max(14px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
 .rv.open{display:block}
-.rw{max-width:520px;margin:0 auto;min-height:100%;display:flex;flex-direction:column}
+.rw{max-width:var(--col);margin:0 auto;min-height:100%;display:flex;flex-direction:column}
 .rh{display:flex;align-items:center;gap:10px;margin-bottom:14px}
 .rh h2{margin:0;font-size:32px;line-height:1.05;flex:1}
 .rh .pb{flex:1;height:4px;background:var(--line);border-radius:2px;overflow:hidden}
@@ -1612,7 +1613,7 @@ function sndPlace(){
   const away=sndOn&&!here&&!!sndAt&&sndAt.k!=='x'&&(open?sndAt.k==='c'&&!!rv.querySelector('.pb'):sndAt.k==='q');
   if(away){f.style.left=at.left-(open?0:12)+'px';f.style.top=at.top-(open?0:4)+'px';document.body.style.setProperty('--sndl',at.left-12+'px');document.body.style.setProperty('--sndc',at.top+18+'px')}
   const ask=away&&open&&!!w&&!!rv.querySelector('#spk');
-  c.toggle('sndaway',away);c.toggle('sndgap',away&&!open);c.toggle('sndlow',away&&open);c.toggle('sndask',ask);
+  c.toggle('sndaway',away);c.toggle('sndgap',away&&!open);c.toggle('sndlow',away&&open);{const g=away&&open&&($('cont')||$('bchk')),q=g&&g.getBoundingClientRect();c.toggle('sndcut',!!q&&q.bottom>at.top-4&&q.top<at.top+40)}c.toggle('sndask',ask);
   let p=$('sndp');if(ask&&!p){p=document.createElement('button');p.id='sndp';p.type='button';p.setAttribute('aria-label','Turn sound off');p.innerHTML=SPKB;w.e.after(p)}else if(!ask&&p)p.remove();
   const light=here&&!(w.k==='q'&&!w.e.closest('.paper'))||(!here&&!away&&!!w&&w.k!=='q'),key=(w?w.k:'-')+light;
   if(key===sndKey&&w&&w.e===sndPlace.e||!w&&sndPlace.e===null)return;sndKey=key;sndPlace.e=w?w.e:null;
@@ -1630,6 +1631,7 @@ document.addEventListener('click',e=>{if(!e.target.closest||!e.target.closest('#
 /* when the width changes the app looks for the spot again for a moment, even with sound on */
 let sndW=innerWidth;const sndAgain=()=>{const w=sndOn&&sndWant();if(w&&w.k!=='x')sndAt=sndMark(w);sndPlace()};
 addEventListener('resize',()=>{if(!sndb)return;if(innerWidth!==sndW){sndW=innerWidth;sndTurn=performance.now()+2700;[0,300,1000,2300].forEach(d=>setTimeout(sndAgain,d));setTimeout(sndPlace,2800)}sndPlace()});addEventListener('scroll',()=>{if(sndb)sndPlace()},{passive:true,capture:true});
+if(typeof MutationObserver!=='undefined')new MutationObserver(sndPlace).observe(rv,{childList:true,subtree:true});
 if(typeof MutationObserver!=='undefined')for(const e of[rv,$('sheet'),$('fm'),$('srch'),$('byr')])new MutationObserver(sndPlace).observe(e,{childList:e===rv,attributes:true,attributeFilter:['class']});
 function toast(m){const e=$('toast');e.textContent=m;e.classList.toggle('mut',/^Sound is off/.test(m));e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),4500)}
 /* ---------- each character lights up as it is said ----------
