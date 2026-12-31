@@ -806,5 +806,32 @@ rep(".sndlow .rv #cont,.sndlow .rv #bchk{", ".sndcut .rv #cont,.sndcut .rv #bchk
 rep("c.toggle('sndlow',away&&open);", "c.toggle('sndlow',away&&open);{const g=away&&open&&($('cont')||$('bchk')),q=g&&g.getBoundingClientRect();c.toggle('sndcut',!!q&&q.bottom>at.top-4&&q.top<at.top+40)}")
 rep("for(const e of[rv,$('sheet'),", "new MutationObserver(sndPlace).observe(rv,{childList:true,subtree:true});\nif(typeof MutationObserver!=='undefined')for(const e of[rv,$('sheet'),")
 rep("if(typeof MutationObserver!=='undefined')new MutationObserver(sndPlace).observe(rv,{childList:true,subtree:true});", "if(typeof MutationObserver!=='undefined')new MutationObserver(sndPlace).observe(rv,{childList:true,subtree:true});")
+# --- the sound button can be moved by hand: a marker is dragged, and the app is asked for that spot on every screen ---
+rep("<i class=\"qs\" id=\"sndh\" aria-hidden=\"true\"></i>", """<div class="sndm" id="sndm" role="dialog" aria-modal="true" aria-labelledby="sndmt"><div class="zs" id="sndzs" aria-hidden="true"></div><div class="sndmp"><h2 id="sndmt">Move the sound button</h2><p>Drag the speaker into any outlined spot. It will stay there on every screen.</p><button class="go" id="sndmd">Done</button><button class="ghost" id="sndmr">Put it back where it was</button></div><button class="sndmk" id="sndmk" aria-label="Sound button. Drag it, or use the arrow keys."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4zM15.5 8.8a4.5 4.5 0 0 1 0 6.4M18.2 6.2a8.2 8.2 0 0 1 0 11.6"/></svg></button></div>
+<i class="qs" id="sndu" aria-hidden="true"></i><i class="qs" id="sndh" aria-hidden="true"></i>""")
+rep("<span id=\"shufl\">Shuffle cards</span></button>", """<span id="shufl">Shuffle cards</span></button>
+      <button class="vi" id="sndmv" role="menuitem"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M9.5 5.5L12 3l2.5 2.5M9.5 18.5L12 21l2.5-2.5M5.5 9.5L3 12l2.5 2.5M18.5 9.5L21 12l-2.5 2.5"/></svg><span>Move sound button</span></button>""")
+rep("const it=[...vm.querySelectorAll('.vi')],i=", "const it=[...vm.querySelectorAll('.vi')].filter(x=>x.offsetParent),i=")
+rep(".sndaway .sndf{visibility:visible;background:light-dark(#dfd2b7,#000)}", ".sndaway .sndf{visibility:visible;background:light-dark(#dfd2b7,#000)}\n" + open(ROOT + 'src/sound-move.css', encoding='utf-8').read().rstrip())
+rep("b:innerHeight-w.r.top}:{k:'x',r:0,top:0,b:0},sndXY=()=>({left:innerWidth-sndAt.r,top:sndAt.k==='c'?", "b:innerHeight-w.r.top,low:w.k==='c'||w.k==='u'&&w.r.top>innerHeight/2}:{k:'x',r:0,top:0,b:0},sndXY=()=>({left:innerWidth-sndAt.r,top:sndAt.low?")
+rep("  if(document.body.classList.contains('opening'))return null;\n", """  if(sndMv||document.body.classList.contains('opening'))return null;
+  /* a spot chosen by hand holds on every screen; the end of the filter row has its own place inside a review */
+  if(sndU&&!(sndU.q&&rv.classList.contains('open'))){const p=sndPos(),e=$('sndu');e.style.left=Math.round(p.x-18)+'px';e.style.top=Math.round(p.y-18)+'px';return{e,k:p.q?'q':'u',r:e.getBoundingClientRect(),u:1}}
+""")
+rep("const at=sndAt&&sndXY(),here=", "const at=sndAt?sndXY():w&&w.u?{left:w.r.left,top:w.r.top}:null,here=")
+rep("if(here&&sndb)w.e.classList.add('lit');", "if(here&&sndb&&!w.u)w.e.classList.add('lit');")
+rep("const away=sndOn&&!here&&", "const own=here&&!!w.u&&sndb,gap=!open&&(own?w.k:sndAt&&sndAt.k)==='q',away=own||sndOn&&!here&&")
+rep("(open?sndAt.k==='c'&&!!rv.querySelector('.pb'):sndAt.k==='q')", "(open?sndAt.k!=='q'&&!!rv.querySelector('.pb'):sndAt.k==='q')")
+rep("if(away){f.style.left=at.left-(open?0:12)+'px';f.style.top=at.top-(open?0:4)+'px';", "c.toggle('sndu',own&&w.k==='u');c.toggle('sndlowc',own&&w.k==='u'&&at.top>innerHeight/2);\n  if(away){f.style.left=at.left-(gap?12:0)+'px';f.style.top=at.top-(gap?4:0)+'px';")
+rep("const ask=away&&open&&!!w&&", "const ask=away&&open&&!own&&!!w&&")
+rep("c.toggle('sndgap',away&&!open);", "c.toggle('sndgap',away&&gap);")
+rep("const light=here&&!(w.k==='q'", "const light=!own&&here&&!(w.k==='q'")
+rep("(!here&&!away&&!!w&&w.k!=='q')", "(!here&&!away&&!!w&&!w.u&&w.k!=='q')")
+rep("function toast(m){const e=$('toast');", open(ROOT + 'src/sound-move.js', encoding='utf-8').read().rstrip() + "\nfunction toast(m){const e=$('toast');")
+rep("const sndMsg=()=>'Sound is off. Tap the speaker button '+(!sndb?", "const sndSide=w=>w.r.top<innerHeight/2?'at the top of the screen':'at the bottom of the screen';\nconst sndMsg=()=>'Sound is off. Tap the speaker button '+(sndb&&(sndWant()||{}).u?sndSide(sndWant()):!sndb?")
+rep("tap the speaker button '+(sndb?'at the top right of the question.'", "tap the speaker button '+(sndb&&(sndWant()||{}).u?sndSide(sndWant())+'.':sndb?'at the top right of the question.'")
+# in a review, the button to go on steps below the sound button where the two would meet
+rep("{const g=away&&open&&($('cont')||$('bchk')),q=g&&g.getBoundingClientRect();c.toggle('sndcut',!!q&&q.bottom>at.top-4&&q.top<at.top+40)}", "{const g=open&&($('cont')||$('bchk'));if(g){g.style.translate='';const q=away&&g.getBoundingClientRect();if(q&&q.bottom>at.top-4&&q.top<at.top+42&&q.right>at.left-4&&q.left<at.left+40)g.style.translate='0 '+(at.top+42-q.top)+'px'}}")
+rep(".sndcut .rv #cont,.sndcut .rv #bchk{width:calc(100% - 56px)}", "")
 open(ROOT + 'app/index.html', 'w', encoding='utf-8').write(s)
 print('ok', len(s))

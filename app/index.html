@@ -102,6 +102,7 @@ h1 small{display:block;font:500 13px/1.3 "Zen Kaku Gothic New",sans-serif;color:
       <button class="vi" id="strk" role="menuitemcheckbox" aria-checked="true"><svg viewBox="0 0 24 24"><path d="M4 20c3 0 4-1.5 4-3.5S9.5 13 11 13s3 1.5 3 3-1.5 3.5-4 4M11 13l8.5-8.5a1.6 1.6 0 0 1 2.3 2.3L13.3 15.3"/></svg><span>Brushstrokes</span><i class="sw2" aria-hidden="true"></i></button>
       <button class="vi" id="pics" role="menuitemcheckbox" aria-checked="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M3.5 16l5-5 4 4 3-3 5 5"/><circle cx="15.5" cy="9" r="1.4"/></svg><span>Pictures</span><i class="sw2" aria-hidden="true"></i></button>
       <button class="vi" id="shuf" role="menuitem"><svg viewBox="0 0 24 24"><path d="M4 7h3c4 0 6 10 10 10h3M4 17h3c1.6 0 2.8-1.5 3.9-3.3M13.1 10.3C14.2 8.5 15.4 7 17 7h3M18 4l3 3-3 3M18 14l3 3-3 3"/></svg><span id="shufl">Shuffle cards</span></button>
+      <button class="vi" id="sndmv" role="menuitem"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M9.5 5.5L12 3l2.5 2.5M9.5 18.5L12 21l2.5-2.5M5.5 9.5L3 12l2.5 2.5M18.5 9.5L21 12l-2.5 2.5"/></svg><span>Move sound button</span></button>
     </div>
   </div>
 </header>
@@ -279,7 +280,8 @@ em.gp rt{color:var(--shu)}
 <main class="stage">
   <div class="cdw"><div class="card" id="card" role="button" tabindex="0" aria-label="Flash card, tap to turn"></div><i class="snd" id="snd" aria-hidden="true"></i></div>
 </main>
-<i class="qs" id="sndh" aria-hidden="true"></i><i class="sndf" id="sndf" aria-hidden="true"></i>
+<div class="sndm" id="sndm" role="dialog" aria-modal="true" aria-labelledby="sndmt"><div class="zs" id="sndzs" aria-hidden="true"></div><div class="sndmp"><h2 id="sndmt">Move the sound button</h2><p>Drag the speaker into any outlined spot. It will stay there on every screen.</p><button class="go" id="sndmd">Done</button><button class="ghost" id="sndmr">Put it back where it was</button></div><button class="sndmk" id="sndmk" aria-label="Sound button. Drag it, or use the arrow keys."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4zM15.5 8.8a4.5 4.5 0 0 1 0 6.4M18.2 6.2a8.2 8.2 0 0 1 0 11.6"/></svg></button></div>
+<i class="qs" id="sndu" aria-hidden="true"></i><i class="qs" id="sndh" aria-hidden="true"></i><i class="sndf" id="sndf" aria-hidden="true"></i>
 <div class="cover" aria-hidden="true"><i class="mc">部</i></div>
 
 <style>
@@ -305,6 +307,14 @@ em.gp rt{color:var(--shu)}
 .snd::after,.sndf::after{content:"";position:absolute;right:-4px;top:-4px;width:8px;height:8px;border-radius:50%;background:#b5402c}
 .sndf::after{background:light-dark(#b5402c,#d9674f)}
 .sndaway .sndf{visibility:visible;background:light-dark(#dfd2b7,#000)}
+#sndmv{display:none}.sndb #sndmv{display:flex}
+.sndu .sndf{background:var(--bg);border:1px solid var(--line);box-sizing:border-box}
+.sndu.sndlowc .card .face{padding-bottom:58px}
+.sndm{position:fixed;inset:0;z-index:12;display:none;background:color-mix(in srgb,var(--bg) 90%,transparent);touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.sndm.open{display:block}
+.sndm .zs i{position:absolute;box-sizing:border-box;border-radius:23px;border:1.5px dashed color-mix(in srgb,var(--shu) 60%,var(--line));transition:background .15s}.sndm .zs i.near{border-style:solid;border-color:var(--shu);background:color-mix(in srgb,var(--shu) 14%,transparent)}
+.sndmp{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);width:min(84vw,350px);text-align:center}.sndmp h2{margin:0 0 8px;font:800 25px/1.2 "Shippori Mincho B1",serif}.sndmp p{margin:0 0 20px;font-size:15px;line-height:1.5;color:var(--soft);text-wrap:balance}
+.sndmk{position:absolute;width:54px;height:54px;margin:-27px 0 0 -27px;padding:0;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--bg);box-shadow:0 8px 22px -6px rgba(0,0,0,.45);touch-action:none;cursor:grab}.sndmk.fly{transition:left .18s ease-out,top .18s ease-out}.sndmk.held{cursor:grabbing;transform:scale(1.1)}.sndmk svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.sndmk.fly{transition:none}}
 .sndask .sndf::after{display:none}
 .tagr{text-align:center;position:relative}.sndb .tagr{min-height:50px}
 .qs{position:fixed;right:12px;top:80px;z-index:2;width:36px;height:36px;border-radius:50%;visibility:hidden;pointer-events:none}
@@ -316,7 +326,7 @@ em.gp rt{color:var(--shu)}
 #sndp svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 #sndp::after{content:"";position:absolute;right:1px;top:3px;width:8px;height:8px;border-radius:50%;background:#5b7f45}
 .sndb .qc .q{padding:0 32px;margin-bottom:8px;text-wrap:balance}
-.sndcut .rv #cont,.sndcut .rv #bchk{width:calc(100% - 56px)}
+
 .sndgap .fbar{padding-right:68px}.sndgap .sndf{width:60px;height:44px;border-radius:22px;border:1px solid var(--line);background:var(--bg)}.sndgap .sndf::after{right:7px;top:4px}.sndgap .fbtn>svg:first-child,.sndgap .fbtn em{display:none}.sndb .rh:has(.pb){margin-bottom:8px}.sndgap .gr{margin-top:70px}.sndgap #vmenu{right:68px}@media(max-width:460px){.fbtn>svg:first-child{display:none}.sndgap .lrn i{display:none}.sndgap .lrn{text-transform:capitalize}}@media(max-width:345px){.sndgap .fbtn{justify-content:space-between}.sndgap .fbtn>svg:first-child{display:block}.sndgap .fbtn b,.sndgap .fbtn>svg:last-child{display:none}.sndgap .fbtn{justify-content:center;padding:0}}.col-g:not(.col-v) #ctitle{font-size:.88em}@media(min-width:421px){.ct{min-height:34px}}@media(max-width:460px){.sndgap .fbtn b{font-size:14px}}.sndgap .srr{padding-top:58px}.sndgap .fm{padding-top:calc(var(--sndc,97px) + 30px)}.sndgap .fm .fp{max-height:100%}body:has(#fm.open) .sndf{z-index:4}@media(min-width:560px){.sndgap .fm{padding-bottom:16px}}.sndgap .brj{margin-left:max(0px,calc(50% - 296px));margin-right:calc(100% - var(--sndl,100%) + 8px);padding-right:14px;padding-top:max(8px,calc(var(--sndc,88px) - 80px));-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 16px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 16px),transparent)}@media(max-width:420px){.sndb .rh:has(.pb){margin-bottom:4px}.sndgap .fbtn{font-size:14px;gap:4px;padding:0 8px 0 12px}.sndgap .lrn i{display:none}.sndgap .lrn{text-transform:capitalize}}@media(min-width:421px){.fbar{margin-top:8px}h1 small{margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 .sndon .snd::after,.sndon .paper .qs::after{background:#5b7f45}
 .sndon .qs::after{background:light-dark(#5b7f45,#8fb573)}
@@ -1164,7 +1174,7 @@ const vm=$('vmenu'),vb=$('vbtn');
 function closeVm(f){if(vm.hidden)return;vm.hidden=true;vb.setAttribute('aria-expanded','false');if(f)vb.focus()}
 vb.onclick=e=>{e.stopPropagation();if(vm.hidden){closeCm();vm.hidden=false;vb.setAttribute('aria-expanded','true');vm.querySelector('.vi').focus()}else closeVm()};
 document.addEventListener('click',e=>{if(!vm.hidden&&!e.target.closest('.vw'))closeVm()});
-vm.addEventListener('keydown',e=>{const it=[...vm.querySelectorAll('.vi')],i=it.indexOf(document.activeElement);if(e.key==='Escape'){e.stopPropagation();closeVm(1)}else if(e.key==='ArrowDown'){e.preventDefault();it[(i+1)%it.length].focus()}else if(e.key==='ArrowUp'){e.preventDefault();it[(i-1+it.length)%it.length].focus()}});
+vm.addEventListener('keydown',e=>{const it=[...vm.querySelectorAll('.vi')].filter(x=>x.offsetParent),i=it.indexOf(document.activeElement);if(e.key==='Escape'){e.stopPropagation();closeVm(1)}else if(e.key==='ArrowDown'){e.preventDefault();it[(i+1)%it.length].focus()}else if(e.key==='ArrowUp'){e.preventDefault();it[(i-1+it.length)%it.length].focus()}});
 function openSheet(){
   $('reset').textContent='Reset '+COL.noun+' progress';delete $('reset').dataset.c;$('gr').innerHTML=R.map(r=>'<button data-id="'+r.id+'">'+img(r,1)+(mastered(r.id)?'<i aria-label="Mastered"></i>':'')+'<b>'+(COL.id==='g'?patH(r.g):r.g)+'</b><span>'+r.m+'</span></button>').join('');
   $('sheet').classList.add('open');$('close').focus();
@@ -1582,11 +1592,12 @@ function ask(){
 }
 function say(){if(!tts)return;if(qn&&qn.said){speak(qn.said);return}if(qn&&qn.word){speak(qn.word[1]);return}const r=R[cur.id];speak(r.k.replace(/ · /g,'、'))}
 let sayEl=null,spoke=false,onStateOK=false,offTimer=0;
-const sndMsg=()=>'Sound is off. Tap the speaker button '+(!sndb?'in the corner of the screen':rv.classList.contains('open')?'at the top right':(sndWant()||{}).k==='c'?'on the corner of the card':'in the corner of the screen')+' to turn it on.';
+const sndSide=w=>w.r.top<innerHeight/2?'at the top of the screen':'at the bottom of the screen';
+const sndMsg=()=>'Sound is off. Tap the speaker button '+(sndb&&(sndWant()||{}).u?sndSide(sndWant()):!sndb?'in the corner of the screen':rv.classList.contains('open')?'at the top right':(sndWant()||{}).k==='c'?'on the corner of the card':'in the corner of the screen')+' to turn it on.';
 /* The app draws its own sound button on phones; .snd (card) and .qs (question) are the spots it is asked to use.
    While sound is on the app keeps the button where it was turned on, so that place is remembered in sndAt. */
 const told=new Set(),once=m=>{if(!told.has(m)){told.add(m);toast(m)}};
-const sndHint=auto=>{if(!sndOn){if(auto)once('Sound is off. To hear each answer, tap the speaker button '+(sndb?'at the top right of the question.':'in the corner of the screen.'));else toast(sndMsg())}};
+const sndHint=auto=>{if(!sndOn){if(auto)once('Sound is off. To hear each answer, tap the speaker button '+(sndb&&(sndWant()||{}).u?sndSide(sndWant())+'.':sndb?'at the top right of the question.':'in the corner of the screen.'));else toast(sndMsg())}};
 let sayN=0;
 const hush=()=>{sayN++;syOff();clearTimeout(offTimer);if(tts)try{tts.stop()}catch(e){}};
 const QS='<i class="qs" aria-hidden="true"></i>';
@@ -1594,11 +1605,13 @@ let sndb=false,sndNo=false,sndKey='',sndOn=false,sndAt=null;
 /* where the button goes in a review: level with the filter row behind it, at its right end (the app allows no lower than 102) */
 function sndSpot(){const f=document.querySelector('.fbar').getBoundingClientRect(),y=f.top+(document.scrollingElement||document.documentElement).scrollTop+f.height/2;return{left:Math.round(f.right-48),top:Math.round(Math.min(y,101)-18)}}
 /* while sound is on the button keeps its distance from the right and from the nearer of top and foot */
-const sndMark=w=>w?{k:w.k,r:innerWidth-w.r.left,top:w.r.top,b:innerHeight-w.r.top}:{k:'x',r:0,top:0,b:0},sndXY=()=>({left:innerWidth-sndAt.r,top:sndAt.k==='c'?innerHeight-sndAt.b:sndAt.top});
+const sndMark=w=>w?{k:w.k,r:innerWidth-w.r.left,top:w.r.top,b:innerHeight-w.r.top,low:w.k==='c'||w.k==='u'&&w.r.top>innerHeight/2}:{k:'x',r:0,top:0,b:0},sndXY=()=>({left:innerWidth-sndAt.r,top:sndAt.low?innerHeight-sndAt.b:sndAt.top});
 const sndSafe=()=>Math.max(0,parseFloat(getComputedStyle(document.querySelector('.app')).paddingBottom)-14)||0;
 let sndTurn=0;
 function sndWant(){
-  if(document.body.classList.contains('opening'))return null;
+  if(sndMv||document.body.classList.contains('opening'))return null;
+  /* a spot chosen by hand holds on every screen; the end of the filter row has its own place inside a review */
+  if(sndU&&!(sndU.q&&rv.classList.contains('open'))){const p=sndPos(),e=$('sndu');e.style.left=Math.round(p.x-18)+'px';e.style.top=Math.round(p.y-18)+'px';return{e,k:p.q?'q':'u',r:e.getBoundingClientRect(),u:1}}
   if(sndOn&&sndAt&&sndAt.k==='q'&&performance.now()<sndTurn&&!rv.classList.contains('open')){const e=$('sndh'),p=sndSpot();e.style.left=p.left+'px';e.style.top=p.top+'px';return{e,k:'q',r:e.getBoundingClientRect(),h:1}}
   if(rv.classList.contains('open')){const e=rv.querySelector('.qs');if(!e||!sndOn&&e.classList.contains('hs'))return null;const p=sndSpot();e.style.left=p.left+'px';e.style.top=p.top+'px';const r=e.getBoundingClientRect();return r.top>=0&&r.bottom<=120?{e,k:'q',r}:null}
   if($('sheet').classList.contains('open')||$('fm').classList.contains('open')||$('srch').classList.contains('open')||$('byr').classList.contains('open'))return null;
@@ -1607,15 +1620,16 @@ function sndWant(){
 function sndPlace(){
   if(!tts||!tts.soundButton||sndNo)return;
   const w=sndWant(),c=document.body.classList,open=rv.classList.contains('open'),f=$('sndf');
-  const at=sndAt&&sndXY(),here=!!w&&!w.h&&w.k!=='x'&&(!sndOn||(!!at&&sndAt.k===w.k&&Math.abs(at.top-w.r.top)<4&&Math.abs(at.left-w.r.left)<4));
-  document.querySelectorAll('.lit').forEach(x=>{if(!here||x!==w.e)x.classList.remove('lit')});if(here&&sndb)w.e.classList.add('lit');
+  const at=sndAt?sndXY():w&&w.u?{left:w.r.left,top:w.r.top}:null,here=!!w&&!w.h&&w.k!=='x'&&(!sndOn||(!!at&&sndAt.k===w.k&&Math.abs(at.top-w.r.top)<4&&Math.abs(at.left-w.r.left)<4));
+  document.querySelectorAll('.lit').forEach(x=>{if(!here||x!==w.e)x.classList.remove('lit')});if(here&&sndb&&!w.u)w.e.classList.add('lit');
   /* sound is on and the button was left at the other spot */
-  const away=sndOn&&!here&&!!sndAt&&sndAt.k!=='x'&&(open?sndAt.k==='c'&&!!rv.querySelector('.pb'):sndAt.k==='q');
-  if(away){f.style.left=at.left-(open?0:12)+'px';f.style.top=at.top-(open?0:4)+'px';document.body.style.setProperty('--sndl',at.left-12+'px');document.body.style.setProperty('--sndc',at.top+18+'px')}
-  const ask=away&&open&&!!w&&!!rv.querySelector('#spk');
-  c.toggle('sndaway',away);c.toggle('sndgap',away&&!open);c.toggle('sndlow',away&&open);{const g=away&&open&&($('cont')||$('bchk')),q=g&&g.getBoundingClientRect();c.toggle('sndcut',!!q&&q.bottom>at.top-4&&q.top<at.top+40)}c.toggle('sndask',ask);
+  const own=here&&!!w.u&&sndb,gap=!open&&(own?w.k:sndAt&&sndAt.k)==='q',away=own||sndOn&&!here&&!!sndAt&&sndAt.k!=='x'&&(open?sndAt.k!=='q'&&!!rv.querySelector('.pb'):sndAt.k==='q');
+  c.toggle('sndu',own&&w.k==='u');c.toggle('sndlowc',own&&w.k==='u'&&at.top>innerHeight/2);
+  if(away){f.style.left=at.left-(gap?12:0)+'px';f.style.top=at.top-(gap?4:0)+'px';document.body.style.setProperty('--sndl',at.left-12+'px');document.body.style.setProperty('--sndc',at.top+18+'px')}
+  const ask=away&&open&&!own&&!!w&&!!rv.querySelector('#spk');
+  c.toggle('sndaway',away);c.toggle('sndgap',away&&gap);c.toggle('sndlow',away&&open);{const g=open&&($('cont')||$('bchk'));if(g){g.style.translate='';const q=away&&g.getBoundingClientRect();if(q&&q.bottom>at.top-4&&q.top<at.top+42&&q.right>at.left-4&&q.left<at.left+40)g.style.translate='0 '+(at.top+42-q.top)+'px'}}c.toggle('sndask',ask);
   let p=$('sndp');if(ask&&!p){p=document.createElement('button');p.id='sndp';p.type='button';p.setAttribute('aria-label','Turn sound off');p.innerHTML=SPKB;w.e.after(p)}else if(!ask&&p)p.remove();
-  const light=here&&!(w.k==='q'&&!w.e.closest('.paper'))||(!here&&!away&&!!w&&w.k!=='q'),key=(w?w.k:'-')+light;
+  const light=!own&&here&&!(w.k==='q'&&!w.e.closest('.paper'))||(!here&&!away&&!!w&&!w.u&&w.k!=='q'),key=(w?w.k:'-')+light;
   if(key===sndKey&&w&&w.e===sndPlace.e||!w&&sndPlace.e===null)return;sndKey=key;sndPlace.e=w?w.e:null;
   tts.soundButton(sndPlace.e,light?{tone:'light'}:{}).then(d=>{if(!d){sndNo=true;return}if(!sndb){sndb=true;c.add('sndb');fitBack();sndPlace()}}).catch(()=>{});
 }
@@ -1633,6 +1647,61 @@ let sndW=innerWidth;const sndAgain=()=>{const w=sndOn&&sndWant();if(w&&w.k!=='x'
 addEventListener('resize',()=>{if(!sndb)return;if(innerWidth!==sndW){sndW=innerWidth;sndTurn=performance.now()+2700;[0,300,1000,2300].forEach(d=>setTimeout(sndAgain,d));setTimeout(sndPlace,2800)}sndPlace()});addEventListener('scroll',()=>{if(sndb)sndPlace()},{passive:true,capture:true});
 if(typeof MutationObserver!=='undefined')new MutationObserver(sndPlace).observe(rv,{childList:true,subtree:true});
 if(typeof MutationObserver!=='undefined')for(const e of[rv,$('sheet'),$('fm'),$('srch'),$('byr')])new MutationObserver(sndPlace).observe(e,{childList:e===rv,attributes:true,attributeFilter:['class']});
+/* ---------- a place for the sound button, chosen by dragging ----------
+   The app draws the button and takes the touches on it, so the page can't be dragged by it. Here a marker is dragged
+   instead, and the app is then asked for that spot on every screen. It allows only the top and the foot of the screen;
+   within that, the spots that cover no button of the page are offered. The choice is kept on this device. */
+let sndU=null,sndMv=false;
+try{const u=JSON.parse(localStorage.getItem('kr-sndpos'));if(u&&(u.q||u.y>0&&[u.c,u.l,u.r].some(v=>typeof v==='number')))sndU=u}catch(e){}
+/* spots for the button's centre: [left, top, right, bottom], and 1 for the end of the filter row */
+function sndZones(){
+  const W=innerWidth,H=innerHeight,s=sndSafe(),c=document.querySelector('.cdw').getBoundingClientRect(),L=c.left,R=c.right,p=sndSpot(),foot=H-102-s;
+  const y=c.bottom>H||c.bottom-26<foot?foot+2:Math.min(c.bottom-26,H-26-s),z=[[L+28,y,R-30,y],[p.left+18,p.top+18,p.left+18,p.top+18,1]];
+  if(L>=60)z.push([26,y,L-32,H-26-s]);
+  if(W-R>=60)z.push([R+32,y,W-26,Math.max(y,H-88-s)]); /* Claude's own chat button is in that corner on an iPad */
+  const h=W/2-318;if(h>=40)z.push([26,80,h,100],[W-h,80,W-26,100]);
+  return z;
+}
+function sndFit(x,y){
+  let b=null;for(const z of sndZones()){const X=Math.max(z[0],Math.min(z[2],x)),Y=Math.max(z[1],Math.min(z[3],y)),d=Math.hypot(X-x,Y-y);if(!b||d<b.d)b={x:X,y:Y,q:!!z[4],d,z}}
+  return b;
+}
+/* kept as a share of the card's width, or as a distance from the side of the screen, so that it holds when the screen turns */
+function sndKeep(f){
+  const c=document.querySelector('.cdw').getBoundingClientRect(),m=c.left+c.width/2,low=f.y>innerHeight/2,o={low,y:Math.round(low?innerHeight-f.y:f.y)};
+  if(f.q)return{q:1};
+  if(f.x>=c.left&&f.x<=c.right)o.c=+((f.x-m)/(c.width/2)).toFixed(3);else if(f.x<m)o.l=Math.round(f.x);else o.r=Math.round(innerWidth-f.x);
+  return o;
+}
+function sndPos(){
+  if(!sndU)return null;if(sndU.q){const p=sndSpot();return{x:p.left+18,y:p.top+18,q:true}}
+  const c=document.querySelector('.cdw').getBoundingClientRect(),y=sndU.low?innerHeight-sndU.y:sndU.y;
+  return sndFit(sndU.c!=null?c.left+c.width/2+sndU.c*c.width/2:sndU.l!=null?sndU.l:innerWidth-(sndU.r||0),y||0);
+}
+function sndSave(){try{if(sndU)localStorage.setItem('kr-sndpos',JSON.stringify(sndU));else localStorage.removeItem('kr-sndpos')}catch(e){}}
+(()=>{
+  const box=$('sndm'),mk=$('sndmk'),zs=$('sndzs');let was=false,at=null,grab=null;
+  const put=(x,y,fly)=>{mk.classList.toggle('fly',!!fly);mk.style.left=x+'px';mk.style.top=y+'px'};
+  const near=f=>{const z=sndZones();[...zs.children].forEach((e,i)=>e.classList.toggle('near',!!f&&z[i]&&f.z.every((v,k)=>v===z[i][k])))};
+  const draw=()=>{zs.innerHTML=sndZones().map(z=>'<i style="left:'+(z[0]-23)+'px;top:'+(z[1]-23)+'px;width:'+(z[2]-z[0]+46)+'px;height:'+(z[3]-z[1]+46)+'px"></i>').join('')};
+  const drop=(x,y)=>{at=sndFit(x,y);put(at.x,at.y,1);near(at);sndU=sndKeep(at);sndSave()};
+  const start=()=>{
+    const U=sndPos(),s=$('snd').getBoundingClientRect();was=sndOn;
+    if(sndOn&&tts&&tts.mute)tts.mute().catch(()=>{}); /* while sound is on the app leaves the button where it is */
+    closeVm();sndMv=true;box.classList.add('open');draw();at=U||sndFit(s.left+18,s.top+18);at=sndFit(at.x,at.y);put(at.x,at.y);near(at);sndPlace();mk.focus({preventScroll:true});
+  };
+  const end=()=>{if(!sndMv)return;sndMv=false;grab=null;box.classList.remove('open');sndPlace();vb.focus({preventScroll:true});setTimeout(()=>{if(was&&!sndOn)toast('Sound is off now. Tap the speaker button to turn it back on.')},250)};
+  $('sndmv').onclick=start;$('sndmd').onclick=end;
+  $('sndmr').onclick=()=>{sndU=null;sndSave();end()};
+  mk.addEventListener('pointerdown',e=>{e.preventDefault();const r=mk.getBoundingClientRect();grab={dx:r.left+r.width/2-e.clientX,dy:r.top+r.height/2-e.clientY};mk.classList.add('held');try{mk.setPointerCapture(e.pointerId)}catch(x){}});
+  mk.addEventListener('pointermove',e=>{if(!grab)return;const x=Math.max(26,Math.min(innerWidth-26,e.clientX+grab.dx)),y=Math.max(26,Math.min(innerHeight-26,e.clientY+grab.dy));put(x,y);near(sndFit(x,y))});
+  const up=e=>{if(!grab)return;const x=parseFloat(mk.style.left),y=parseFloat(mk.style.top);grab=null;mk.classList.remove('held');drop(x,y)};
+  mk.addEventListener('pointerup',up);mk.addEventListener('pointercancel',up);
+  mk.addEventListener('keydown',e=>{const k={ArrowLeft:[-12,0],ArrowRight:[12,0],ArrowUp:[0,-innerHeight],ArrowDown:[0,innerHeight]}[e.key];if(k){e.preventDefault();drop(at.x+k[0],at.y+k[1])}});
+  box.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();end()}});
+  box.addEventListener('touchmove',e=>e.preventDefault(),{passive:false});
+  addEventListener('resize',()=>{if(!sndMv)return;draw();const U=sndPos()||sndFit(innerWidth,innerHeight);at=sndFit(U.x,U.y);put(at.x,at.y);near(at)});
+})();
 function toast(m){const e=$('toast');e.textContent=m;e.classList.toggle('mut',/^Sound is off/.test(m));e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),4500)}
 /* ---------- each character lights up as it is said ----------
    The voice reports how much of a phrase has been heard, not which character is being said. Japanese is spoken in

@@ -1,0 +1,8 @@
+#sndmv{display:none}.sndb #sndmv{display:flex}
+.sndu .sndf{background:var(--bg);border:1px solid var(--line);box-sizing:border-box}
+.sndu.sndlowc .card .face{padding-bottom:58px}
+.sndm{position:fixed;inset:0;z-index:12;display:none;background:color-mix(in srgb,var(--bg) 90%,transparent);touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.sndm.open{display:block}
+.sndm .zs i{position:absolute;box-sizing:border-box;border-radius:23px;border:1.5px dashed color-mix(in srgb,var(--shu) 60%,var(--line));transition:background .15s}.sndm .zs i.near{border-style:solid;border-color:var(--shu);background:color-mix(in srgb,var(--shu) 14%,transparent)}
+.sndmp{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);width:min(84vw,350px);text-align:center}.sndmp h2{margin:0 0 8px;font:800 25px/1.2 "Shippori Mincho B1",serif}.sndmp p{margin:0 0 20px;font-size:15px;line-height:1.5;color:var(--soft);text-wrap:balance}
+.sndmk{position:absolute;width:54px;height:54px;margin:-27px 0 0 -27px;padding:0;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--bg);box-shadow:0 8px 22px -6px rgba(0,0,0,.45);touch-action:none;cursor:grab}.sndmk.fly{transition:left .18s ease-out,top .18s ease-out}.sndmk.held{cursor:grabbing;transform:scale(1.1)}.sndmk svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.sndmk.fly{transition:none}}
