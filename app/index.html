@@ -530,6 +530,7 @@ em.gp rt{color:var(--shu)}
 .done-t{font:700 30px/1.15 "Shippori Mincho B1",serif;margin:8px 0 2px}
 .toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));transform:translate(-50%,8px);z-index:9;max-width:min(92vw,400px);width:max-content;padding:11px 16px;border-radius:14px;background:var(--ink);color:var(--bg);font-size:14px;line-height:1.4;text-align:center;box-shadow:0 10px 30px -10px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
 .toast.on{opacity:1;transform:translate(-50%,0)}
+.toast.mut{display:flex;align-items:center;gap:12px;max-width:min(92vw,350px);text-align:left;text-wrap:balance}.toast.mut::before{content:"";flex:none;width:24px;height:24px;background:currentColor;-webkit-mask:var(--mut) center/contain no-repeat;mask:var(--mut) center/contain no-repeat;--mut:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 9.5h3.5L12 5.5v13l-4.5-4H4zM16 9.5l5 5M21 9.5l-5 5'/%3E%3C/svg%3E")}
 @media (prefers-reduced-motion:reduce){.toast{transition:none}}
 .tagn{display:inline-block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--shu);border:1px solid currentColor;border-radius:10px;padding:2px 8px;margin:0 0 10px}
 
@@ -1580,7 +1581,7 @@ function ask(){
 }
 function say(){if(!tts)return;if(qn&&qn.said){speak(qn.said);return}if(qn&&qn.word){speak(qn.word[1]);return}const r=R[cur.id];speak(r.k.replace(/ · /g,'、'))}
 let sayEl=null,spoke=false,onStateOK=false,offTimer=0;
-const sndMsg=()=>'Sound is off. Tap the speaker button '+(!sndb?'in the corner of the screen':rv.classList.contains('open')?'at the top right':'on the corner of the card')+' to turn it on.';
+const sndMsg=()=>'Sound is off. Tap the speaker button '+(!sndb?'in the corner of the screen':rv.classList.contains('open')?'at the top right':(sndWant()||{}).k==='c'?'on the corner of the card':'in the corner of the screen')+' to turn it on.';
 /* The app draws its own sound button on phones; .snd (card) and .qs (question) are the spots it is asked to use.
    While sound is on the app keeps the button where it was turned on, so that place is remembered in sndAt. */
 const told=new Set(),once=m=>{if(!told.has(m)){told.add(m);toast(m)}};
@@ -1630,7 +1631,7 @@ document.addEventListener('click',e=>{if(!e.target.closest||!e.target.closest('#
 let sndW=innerWidth;const sndAgain=()=>{const w=sndOn&&sndWant();if(w&&w.k!=='x')sndAt=sndMark(w);sndPlace()};
 addEventListener('resize',()=>{if(!sndb)return;if(innerWidth!==sndW){sndW=innerWidth;sndTurn=performance.now()+2700;[0,300,1000,2300].forEach(d=>setTimeout(sndAgain,d));setTimeout(sndPlace,2800)}sndPlace()});addEventListener('scroll',()=>{if(sndb)sndPlace()},{passive:true,capture:true});
 if(typeof MutationObserver!=='undefined')for(const e of[rv,$('sheet'),$('fm'),$('srch'),$('byr')])new MutationObserver(sndPlace).observe(e,{childList:e===rv,attributes:true,attributeFilter:['class']});
-function toast(m){const e=$('toast');e.textContent=m;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),4500)}
+function toast(m){const e=$('toast');e.textContent=m;e.classList.toggle('mut',/^Sound is off/.test(m));e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),4500)}
 /* ---------- each character lights up as it is said ----------
    The voice reports how much of a phrase has been heard, not which character is being said. Japanese is spoken in
    even beats (one kana, one beat), so the place is worked out from the beats, and the pace is learned from what has played. */
@@ -1738,10 +1739,11 @@ function syStep(){
 function speak(t,el,auto){
   if(!tts)return;if(sayEl)sayEl.classList.remove('on');sayEl=el||null;if(el)el.classList.add('on');syStart(t,el);
   const note=auto?once:toast,my=++sayN;spoke=false;clearTimeout(offTimer);const t0=performance.now();
+  if(sndb&&!sndOn)sndHint(auto);
   if(onStateOK)offTimer=setTimeout(()=>{if(!spoke&&my===sayN)sndHint(auto)},2500);
   tts.speak(t,{language:'ja'})
    .then(r=>{if(my===sayN&&r)syLearn(t,r.playedMs);if(my===sayN&&!spoke&&(onStateOK||performance.now()-t0<300)){clearTimeout(offTimer);sndHint(auto)}})
-   .catch(e=>{if(my!==sayN)return;clearTimeout(offTimer);const c=String(e&&e.code||'');if(c==='busy')note('Sound can’t play while you’re dictating.');else if(c==='rate_limited')note('Too many plays in a row. Try again in a moment.');else if(c==='not_granted'||/mute/i.test(c))sndHint(auto)})
+   .catch(e=>{if(my!==sayN)return;clearTimeout(offTimer);const c=String(e&&e.code||'');if(c==='busy')note('Sound can’t play while you’re dictating.');else if(c==='rate_limited')note('Too many plays in a row. Try again in a moment.');else if(c==='not_granted'||/mute/i.test(c)||c==='stopped'&&!spoke&&!sndOn)sndHint(auto);else if(c==='unavailable'||c==='upstream_error')note('The sound didn’t load. Try again in a moment.')})
    .finally(()=>{if(my===sayN)syOff();if(el&&sayEl===el&&my===sayN){el.classList.remove('on');sayEl=null}});
 }
 function choose(i){

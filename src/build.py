@@ -789,5 +789,12 @@ rep("card.addEventListener('keydown',e=>{if(e.key==='Enter'", "card.addEventList
 # Back returns to the side of the card that you left
 rep("{col:COL.id,c:deck[st.i].id,f:st.f,lo:st.lo}:null,from=ret||now;", "{col:COL.id,c:deck[st.i].id,f:st.f,lo:st.lo,on:card.classList.contains('on')}:null,from=ret||now;")
 rep("save();render();if(q.pg!=null)openBr(q.pg);else softFocus();", "save();render();if(q.pg!=null)openBr(q.pg);else{if(q.on){card.classList.add('on');fitBack()}softFocus()}")
+# a tap on any sound button while sound is off says so at once, and where the button to turn it on is
+rep("if(onStateOK)offTimer=setTimeout(", "if(sndb&&!sndOn)sndHint(auto);\n  if(onStateOK)offTimer=setTimeout(")
+rep("else if(c==='not_granted'||/mute/i.test(c))sndHint(auto)})", "else if(c==='not_granted'||/mute/i.test(c)||c==='stopped'&&!spoke&&!sndOn)sndHint(auto);else if(c==='unavailable'||c==='upstream_error')note('The sound didn’t load. Try again in a moment.')})")
+rep("rv.classList.contains('open')?'at the top right':'on the corner of the card')", "rv.classList.contains('open')?'at the top right':(sndWant()||{}).k==='c'?'on the corner of the card':'in the corner of the screen')")
+rep("e.textContent=m;e.classList.add('on');clearTimeout(toast.t)", "e.textContent=m;e.classList.toggle('mut',/^Sound is off/.test(m));e.classList.add('on');clearTimeout(toast.t)")
+rep(".toast.on{opacity:1;transform:translate(-50%,0)}", '''.toast.on{opacity:1;transform:translate(-50%,0)}
+.toast.mut{display:flex;align-items:center;gap:12px;max-width:min(92vw,350px);text-align:left;text-wrap:balance}.toast.mut::before{content:"";flex:none;width:24px;height:24px;background:currentColor;-webkit-mask:var(--mut) center/contain no-repeat;mask:var(--mut) center/contain no-repeat;--mut:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 9.5h3.5L12 5.5v13l-4.5-4H4zM16 9.5l5 5M21 9.5l-5 5'/%3E%3C/svg%3E")}''')
 open(ROOT + 'app/index.html', 'w', encoding='utf-8').write(s)
 print('ok', len(s))
