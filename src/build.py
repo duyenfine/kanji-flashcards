@@ -667,7 +667,7 @@ rep("(tts?'<div class=\"setrow\" style=\"margin-top:6px\"><span>Listening questi
 # --- the N5 kanji grouped by radical: a full-screen list opened from the section menu ---
 import importlib.util as _iu
 _sp = _iu.spec_from_file_location('brdata', ROOT + 'src/byrad/data.py'); _bd = _iu.module_from_spec(_sp); _sp.loader.exec_module(_bd)
-_bg, _bo, _ba, _bk, _ = _bd.build(s); _js = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':'))
+_bg, _bo, _ba, _bk, _bd_KD = _bd.build(s); _js = lambda x: json.dumps(x, ensure_ascii=False, separators=(',', ':'))
 rep("$('srb').onclick=openFind;", "const BRG=" + _js(_bg) + ",BRO=" + _js(_bo) + ",BRA=" + _js(_ba) + ",BRK=" + _js([_bk[i] for i in range(80)]) + ";\n" + open(ROOT + 'src/byrad.js', encoding='utf-8').read() + "$('srb').onclick=openFind;")
 _kb = re.search(r'\n      <button class="vi" role="menuitemradio" data-col="k".*?</button>', s)[0]
 rep(_kb, _kb + '\n      <button class="vi" role="menuitem" id="cmbr"><span class="cs mc" aria-hidden="true">組</span><span>Kanji by radical<small>80 N5 kanji, grouped</small></span></button>')
@@ -775,5 +775,19 @@ rep(".sndgap .gr{margin-top:50px}", ".sndgap .gr{margin-top:70px}")
 rep(".sndgap .srr{padding-top:46px}", ".sndgap .srr{padding-top:58px}")
 # the filter window opens below the button, which dims with the page behind it
 rep(".sndgap .srr{padding-top:58px}", ".sndgap .srr{padding-top:58px}.sndgap .fm{padding-top:calc(var(--sndc,97px) + 30px)}.sndgap .fm .fp{max-height:100%}body:has(#fm.open) .sndf{z-index:4}@media(min-width:560px){.sndgap .fm{padding-bottom:16px}}")
+# --- the kanji of a word, each with its radical and parts, right under the word ---
+_sp = _iu.spec_from_file_location('breakdown', ROOT + 'src/words/breakdown.py'); _wb = _iu.module_from_spec(_sp); _sp.loader.exec_module(_wb)
+_wk = _wb.build(ROOT, s, [o['g'] for o in _V] + [o['g'] for o in _T], _bk, _bd_KD, check.rom)
+_i = s.index("const vKan="); _j = s.index("\n", _i)
+s = s[:_i] + "const WK=" + _js(_wk) + ";\n" + open(ROOT + 'src/kanji.js', encoding='utf-8').read().strip() + s[_j:]
+rep("</span></div></div>'+(n===0||COL.id!=='t'?'':tSeen(r))+vForms(r)", "</span></div></div>'+(n===0?'':vKan(r))+(n===0||COL.id!=='t'?'':tSeen(r))+vForms(r)")
+rep("+gExs(r,n)+(n===0?'':vKan(r));", "+gExs(r,n);")
+_i = s.index("\n.vkj{"); _j = s.index("\n", _i + 1)
+s = s[:_i] + "\n" + open(ROOT + 'src/kanji.css', encoding='utf-8').read().rstrip() + s[_j:]
+# Enter on a button inside the card presses that button instead of turning the card
+rep("card.addEventListener('keydown',e=>{if(e.key==='Enter'", "card.addEventListener('keydown',e=>{if(e.target!==card)return;if(e.key==='Enter'")
+# Back returns to the side of the card that you left
+rep("{col:COL.id,c:deck[st.i].id,f:st.f,lo:st.lo}:null,from=ret||now;", "{col:COL.id,c:deck[st.i].id,f:st.f,lo:st.lo,on:card.classList.contains('on')}:null,from=ret||now;")
+rep("save();render();if(q.pg!=null)openBr(q.pg);else softFocus();", "save();render();if(q.pg!=null)openBr(q.pg);else{if(q.on){card.classList.add('on');fitBack()}softFocus()}")
 open(ROOT + 'app/index.html', 'w', encoding='utf-8').write(s)
 print('ok', len(s))

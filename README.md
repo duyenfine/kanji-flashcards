@@ -9,9 +9,9 @@ Flash cards for beginning Japanese, with ink-and-watercolor paintings in the sty
 | Folder | What it holds |
 | --- | --- |
 | `app/` | The app as it runs: one HTML page and its pictures |
-| `src/` | The sources that `app/index.html` is built from |
+| `src/` | The sources that `app/index.html` is built from. `src/kanji.txt` lists the meaning, radical and parts of each kanji in the words, for the app and the widget |
 | `src/words/`, `src/tech/` | Word lists, example sentences, painting prompts, and the scripts that cut the paintings |
-| `widget/` | The Word of the Day widget. Its sources are in `widget/src/`: the words, a third sentence for each, the kanji with their radicals and parts, and notes on words in kana |
+| `widget/` | The Word of the Day widget. Its sources are in `widget/src/`: the words, a third sentence for each, and notes on words in kana |
 | `paintings/originals/` | The original paintings, as high-quality WebP copies |
 | `paintings/words/` | One small picture per word, loaded by the widget |
 | `strokes/` | Stroke drawings, and the brushstrokes made from them |
@@ -47,5 +47,5 @@ The widget loads these pictures straight from this repository, at one fixed comm
 ## Credits
 
 - **Stroke data:** [KanjiVG](https://kanjivg.tagaini.net) by Ulrich Apel, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The brushstrokes in `strokes/overlays/` and `app/img/os*.webp` are made from it and carry the same license.
-- **Kanji readings and radicals** in the widget were checked against [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project) by the EDRDG, and their parts against KanjiVG.
+- **Kanji readings and radicals** in `src/kanji.txt` were checked against [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project) by the EDRDG, and their parts against KanjiVG.
 - **Paintings:** made with Google Gemini.
