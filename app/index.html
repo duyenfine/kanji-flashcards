@@ -244,6 +244,9 @@ em.gp rt{color:var(--shu)}
 .wkm{font-size:16px;line-height:1.35;font-weight:600}.wkm span{display:inline-block;margin-left:10px;font-size:13px;font-weight:400;color:var(--soft)}
 .wkp{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}.wkp .chip{max-width:100%}.wkp small{font-size:11.5px;color:var(--shu)}.wkp .rm:not(:has(b)){padding-left:10px}
 .wk+.memo,.wk+.gex{margin-top:11px;border-top:1px solid var(--line)}
+.gcc .wk,.gcc .wk+*{margin-top:0}.gcc .wk+.memo{padding-top:11px}
+/* on a long card in a review, the button to go on stays in view at the foot of the screen */
+.rw #cont{position:sticky;bottom:0;z-index:2;flex:none;box-shadow:0 0 14px 10px var(--bg),0 30px 0 14px var(--bg)}
 .qc .gq rt{font-size:.3em}.op .gop rt{font-size:.55em}
 .mkw{margin-top:12px;text-align:left}.mkw .lb{font-size:11.5px;color:var(--soft)}.mkw p{margin:6px 0 0;font-size:13.5px;line-height:1.4;color:var(--soft)}
 .mock{margin-top:5px;font-size:16px;line-height:1.35;color:#23211d;text-align:left}.qc .mock{margin:14px auto 2px;max-width:310px}
@@ -812,16 +815,17 @@ const WK={"家":["house",-1,"カ","ka",null,[["宀","roof",1,"r9"],["豕","pig",
 const wkLink=c=>c?(c[0]==='r'?' data-rad="':' data-kan="')+c.slice(1)+'"':'';
 /* a chip with an outline opens a card */
 const wkChip=(link,html,label,cls)=>'<'+(link?'button type="button"'+wkLink(link)+' aria-label="'+esc(label+', open its card')+'"':'span')+' class="chip'+(link?' rl':'')+(cls||'')+'">'+html+'</'+(link?'button':'span')+'>';
-function vKan(r){
+/* plain: on a card inside a review nothing is a button, so nothing leads away from it */
+function vKan(r,plain){
   const ks=[...new Set(r.g)].filter(c=>WK[c]);if(!ks.length)return'';
   return'<div class="wk"><span class="lb">Kanji</span>'+ks.map(c=>{
-    const[m,ki,also,ro,own,ps]=WK[c],g='<b class="mc">'+c+'</b>';
+    const[m,k,also,ro,own,ps]=WK[c],ki=plain?-1:k,g='<b class="mc">'+c+'</b>';
     return'<div class="wkr">'+(ki<0?'<span class="wkk">'+g+'</span>':'<button type="button" class="wkk rl" data-kan="'+ki+'" aria-label="'+esc(c+', '+m+', open the kanji card')+'">'+g+'</button>')+
       '<div class="wkm">'+esc(m)+(ks.length===1&&also?'<span>also read '+also+' '+ro+'</span>':'')+'</div><div class="wkp">'+
-      (own==null?'':wkChip(own,'A radical itself',c+', a radical itself',' rm'))+
-      ps.map(([p,t,main,link])=>wkChip(link,(main?'<small>Radical</small>':'')+'<b class="mc">'+p+'</b>'+esc(t),(main?'Radical ':'')+p+', '+t,main?' rm':'')).join('')+'</div></div>'}).join('')+'</div>';
+      (own==null?'':wkChip(plain?'':own,'A radical itself',c+', a radical itself',' rm'))+
+      ps.map(([p,t,main,link])=>wkChip(plain?'':link,(main?'<small>Radical</small>':'')+'<b class="mc">'+p+'</b>'+esc(t),(main?'Radical ':'')+p+', '+t,main?' rm':'')).join('')+'</div></div>'}).join('')+'</div>';
 }
-const vBack=(r,n)=>'<div class="gtop"><div class="gpb mc vwd" style="--vs:'+Math.min(32,Math.floor(262/[...r.g].length))+'px">'+rbx(r.mk)+sayBtn(bare(r.k),'Play the word')+'</div><div class="mn mc">'+esc(r.m)+'</div><div class="vro">'+r.ro+'<span>'+r.p+'</span></div></div>'+(n===0?'':vKan(r))+(n===0||COL.id!=='t'?'':tSeen(r))+vForms(r)+(r.mn?'<div class="memo gmemo"><p>'+esc(r.mn)+'</p></div>':'')+gExs(r,n);
+const vBack=(r,n)=>'<div class="gtop"><div class="gpb mc vwd" style="--vs:'+Math.min(32,Math.floor(262/[...r.g].length))+'px">'+rbx(r.mk)+sayBtn(bare(r.k),'Play the word')+'</div><div class="mn mc">'+esc(r.m)+'</div><div class="vro">'+r.ro+'<span>'+r.p+'</span></div></div>'+vKan(r,n===0)+(n===0||COL.id!=='t'?'':tSeen(r))+vForms(r)+(r.mn?'<div class="memo gmemo"><p>'+esc(r.mn)+'</p></div>':'')+gExs(r,n);
 /* ---------- N5 words: questions ---------- */
 const DAK={か:'が',き:'ぎ',く:'ぐ',け:'げ',こ:'ご',さ:'ざ',し:'じ',す:'ず',せ:'ぜ',そ:'ぞ',た:'だ',て:'で',と:'ど',は:'ば',ひ:'び',ふ:'ぶ',へ:'べ',ほ:'ぼ',カ:'ガ',コ:'ゴ',タ:'ダ',テ:'デ',ト:'ド',ハ:'パ',ス:'ズ',シ:'ツ',ツ:'シ',ン:'ソ',ヒ:'ピ',バ:'パ',デ:'テ',パ:'バ',ビ:'ピ',タ:'ダ'};
 Object.entries(DAK).forEach(([a,b])=>{if(!DAK[b])DAK[b]=a});

@@ -780,7 +780,7 @@ _sp = _iu.spec_from_file_location('breakdown', ROOT + 'src/words/breakdown.py');
 _wk = _wb.build(ROOT, s, [o['g'] for o in _V] + [o['g'] for o in _T], _bk, _bd_KD, check.rom)
 _i = s.index("const vKan="); _j = s.index("\n", _i)
 s = s[:_i] + "const WK=" + _js(_wk) + ";\n" + open(ROOT + 'src/kanji.js', encoding='utf-8').read().strip() + s[_j:]
-rep("</span></div></div>'+(n===0||COL.id!=='t'?'':tSeen(r))+vForms(r)", "</span></div></div>'+(n===0?'':vKan(r))+(n===0||COL.id!=='t'?'':tSeen(r))+vForms(r)")
+rep("</span></div></div>'+(n===0||COL.id!=='t'?'':tSeen(r))+vForms(r)", "</span></div></div>'+vKan(r,n===0)+(n===0||COL.id!=='t'?'':tSeen(r))+vForms(r)")
 rep("+gExs(r,n)+(n===0?'':vKan(r));", "+gExs(r,n);")
 _i = s.index("\n.vkj{"); _j = s.index("\n", _i + 1)
 s = s[:_i] + "\n" + open(ROOT + 'src/kanji.css', encoding='utf-8').read().rstrip() + s[_j:]
